@@ -1,6 +1,38 @@
 {
- "updated": 1795922568257,
+ "updated": 1795926792212,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1795919285000,
+   "cat": "Infraestructura",
+   "sev": 2,
+   "title": "Google frena construcción ilegal de centro de datos de IA en Bélgica",
+   "summary": "Google suspendió las obras de su centro de datos debido a un conflicto legal generado por crecientes preocupaciones ambientales.",
+   "place": "Bélgica",
+   "lat": 50.8503,
+   "lon": 4.3517,
+   "affected": null,
+   "loss": null,
+   "ai": "El centro de datos está diseñado específicamente para albergar infraestructura de inteligencia artificial."
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1795911948000,
+   "cat": "Transporte",
+   "sev": 3,
+   "title": "Terremoto en Los Ángeles obliga a abortar aterrizaje en LAX",
+   "summary": "Un sismo de magnitud 5.0 sacudió la zona y obligó a los controladores a interrumpir el aterrizaje de un vuelo de Delta Air Lines.",
+   "place": "Los Ángeles, Estados Unidos",
+   "lat": 33.9416,
+   "lon": -118.4085,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Nfc291cmNlPXJzcw",
    "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
@@ -928,38 +960,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/elon-musk-gets-the-greenlight-from-the-us-to-launch-one-million-satellites?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795798445000,
-   "cat": "Infraestructura",
-   "sev": 2,
-   "title": "EE. UU. aprueba el lanzamiento de un millón de satélites para Elon Musk",
-   "summary": "Elon Musk recibió luz verde para lanzar una gran constelación de satélites, con planes de mover centros de datos de IA al espacio.",
-   "place": "Washington D.C., Estados Unidos",
-   "lat": 38.8951,
-   "lon": -77.0364,
-   "affected": null,
-   "loss": null,
-   "ai": "Elon Musk planea trasladar centros de datos de IA al espacio para aprovechar energía solar casi constante."
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/economy/2026/11/27/norse-atlantic-files-for-bankruptcy-halts-flights-and-ticket-sales?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795797080000,
-   "cat": "Finanzas",
-   "sev": 3,
-   "title": "Norse Atlantic se declara en quiebra",
-   "summary": "La aerolínea Norse Atlantic se ha declarado en quiebra, deteniendo todos sus vuelos y la venta de boletos. Afecta a los pasajeros que ahora deben buscar reembolsos a través del proceso de bancarrota.",
-   "place": "Oslo, Noruega",
-   "lat": 59.9139,
-   "lon": 10.7522,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -1123,10 +1123,10 @@
    },
    "live": null,
    "news": {
-    "place": "Kiev, Ucrania",
-    "lat": 50.4501,
-    "lon": 30.5234,
-    "t": 1795819150981
+    "place": "Ucrania",
+    "lat": 48.3794,
+    "lon": 31.1656,
+    "t": 1795926792212
    }
   },
   {
