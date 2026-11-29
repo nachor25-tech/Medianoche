@@ -1,5 +1,5 @@
 {
- "updated": 1795930743143,
+ "updated": 1795934154890,
  "events": [
   {
    "id": "NhbXBhaWduPXJzcw",
@@ -1123,10 +1123,10 @@
    },
    "live": null,
    "news": {
-    "place": "Ucrania",
-    "lat": 48.3794,
-    "lon": 31.1656,
-    "t": 1795926792212
+    "place": "Kiev, Ucrania",
+    "lat": 50.4501,
+    "lon": 30.5234,
+    "t": 1795934154890
    }
   },
   {
