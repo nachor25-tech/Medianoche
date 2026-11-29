@@ -1,5 +1,5 @@
 {
- "updated": 1795969300850,
+ "updated": 1795972669995,
  "events": [
   {
    "id": "Y19zb3VyY2U9cnNz",
@@ -14,6 +14,22 @@
    "lat": -4.4419,
    "lon": 15.2663,
    "affected": 6000,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jdWxvc2lzLmh0bWw",
+   "url": "https://www.nytimes.com/video/world/africa/100000011274986/how-demand-for-gold-is-fueling-tuberculosis.html",
+   "source": "NYT",
+   "t": 1795964741000,
+   "cat": "Desastre",
+   "sev": 2,
+   "title": "Fiebre del oro impulsa brotes de tuberculosis en minas de Madagascar",
+   "summary": "La creciente demanda de oro genera un auge de minas ilegales que provoca un brote de tuberculosis entre los mineros en Madagascar.",
+   "place": "Madagascar",
+   "lat": -18.766947,
+   "lon": 46.869107,
+   "affected": null,
    "loss": null,
    "ai": null
   },
@@ -125,6 +141,22 @@
    "place": "Madagascar",
    "lat": -18.7669,
    "lon": 46.8691,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/flames-rise-from-burning-ship-near-strait-of-hormuz?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1795956900000,
+   "cat": "Transporte",
+   "sev": 3,
+   "title": "Buque en llamas cerca del estrecho de Ormuz",
+   "summary": "Videos muestran llamas elevándose desde un barco en llamas frente a la costa de Omán, cerca de una ruta marítima clave.",
+   "place": "Estrecho de Ormuz, Omán",
+   "lat": 26.566667,
+   "lon": 56.25,
    "affected": null,
    "loss": null,
    "ai": null
@@ -928,38 +960,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/israel-kills-two-msf-staff-in-targeted-strike-on-gaza-clinic?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795830903000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataque israelí a clínica de Médicos Sin Fronteras en Gaza deja muertos",
-   "summary": "Un ataque israelí contra una clínica operada por Médicos Sin Fronteras en Gaza mató a dos vigilantes. El hecho afecta al personal humanitario y a los servicios de salud locales.",
-   "place": "Gaza, Palestina",
-   "lat": 31.5,
-   "lon": 34.4667,
-   "affected": 2,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "2aWdpYS1zdHVkeS8",
-   "url": "https://www.riotimesonline.com/brazil-election-ai-deepfakes-lupa-vigia-study/",
-   "source": "riotimesonline.com",
-   "t": 1795830300000,
-   "cat": "IA",
-   "sev": 3,
-   "title": "Elecciones en Brasil inundadas de contenido falso generado por IA",
-   "summary": "Las elecciones en Brasil se vieron afectadas por una masiva circulación de contenido falso y desinformación generada mediante inteligencia artificial.",
-   "place": "Brasilia, Brasil",
-   "lat": -15.8267,
-   "lon": -47.9218,
-   "affected": null,
-   "loss": null,
-   "ai": "El proceso electoral brasileño fue impactado por la difusión generalizada de manipulaciones y contenidos creados con inteligencia artificial."
   }
  ],
  "leaders": [
