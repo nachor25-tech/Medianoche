@@ -1,6 +1,22 @@
 {
- "updated": 1795987135732,
+ "updated": 1795990716147,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1795987549000,
+   "cat": "Infraestructura",
+   "sev": 4,
+   "title": "Ataques de hutíes a instalaciones de gas saudíes y puerto de Yeda",
+   "summary": "Fuerzas hutíes atacaron instalaciones de gas en Arabia Saudita y el puerto de Yeda, intensificando el conflicto regional y afectando infraestructura energética.",
+   "place": "Yeda, Arabia Saudita",
+   "lat": 21.5433,
+   "lon": 39.1728,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Nfc291cmNlPXJzcw",
    "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
@@ -942,22 +958,6 @@
    "lat": -9.19,
    "lon": -75.0152,
    "affected": 8,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795837558000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataque israelí a clínica de Médicos Sin Fronteras en Gaza deja muertos",
-   "summary": "Un impacto directo en una clínica claramente identificada mató a dos miembros del personal de Médicos Sin Fronteras.",
-   "place": "Gaza, Palestina",
-   "lat": 31.5,
-   "lon": 34.4667,
-   "affected": null,
    "loss": null,
    "ai": null
   }
