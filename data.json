@@ -1,6 +1,22 @@
 {
- "updated": 1795910385408,
+ "updated": 1795914378432,
  "events": [
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1795910447000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Petrolero en llamas tras impactar mina naval en el estrecho de Ormuz",
+   "summary": "Un petrolero se incendió al este del estrecho de Ormuz tras golpear una mina naval, en medio de la escalada en la región. Afecta a la tripulación del buque y al suministro energético global.",
+   "place": "Estrecho de Ormuz",
+   "lat": 26.5667,
+   "lon": 56.25,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
@@ -942,22 +958,6 @@
    "lat": 59.9139,
    "lon": 10.7522,
    "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1795795597000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Líder de secta en Kenia condenado por 123 muertes adicionales",
-   "summary": "Paul Mackenzie fue declarado culpable de la muerte de sus seguidores, sumando 123 nuevas muertes a su condena previa por el asesinato masivo de niños en Kenia.",
-   "place": "Malindi, Kenia",
-   "lat": -3.2192,
-   "lon": 40.1169,
-   "affected": 123,
    "loss": null,
    "ai": null
   }
