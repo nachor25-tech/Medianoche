@@ -1,6 +1,22 @@
 {
- "updated": 1795983567793,
+ "updated": 1795987135732,
  "events": [
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1795983467000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Hombres armados matan a 11 mineros de carbón en Pakistán",
+   "summary": "Hombres armados asesinaron a 11 mineros de carbón en la provincia de Balochistan, en el marco de una ola de violencia contra trabajadores de la región.",
+   "place": "Balochistan, Pakistán",
+   "lat": 28.4922,
+   "lon": 65.0958,
+   "affected": 11,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
@@ -941,22 +957,6 @@
    "place": "Gaza, Palestina",
    "lat": 31.5,
    "lon": 34.4667,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/11/28/parts-of-us-clean-up-after-thanksgiving-storm-lashes-east-coast?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795834800000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Tormenta invernal en la costa este de EE. UU.",
-   "summary": "Una severa tormenta de viento, lluvia y nieve afectó la costa este de Estados Unidos, dejando sin energía a cientos de miles de clientes.",
-   "place": "Costa Este, Estados Unidos",
-   "lat": 38.8951,
-   "lon": -77.0364,
    "affected": null,
    "loss": null,
    "ai": null
