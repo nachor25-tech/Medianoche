@@ -1,6 +1,22 @@
 {
- "updated": 1795949347306,
+ "updated": 1795952691135,
  "events": [
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1795949438000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataques rusos en Ucrania matan a tres personas",
+   "summary": "Bombardeos aéreos rusos impactaron el centro de la ciudad de Zaporiyia, matando a tres personas, mientras Moscú reclama la captura de una aldea.",
+   "place": "Zaporiyia, Ucrania",
+   "lat": 47.8388,
+   "lon": 35.1396,
+   "affected": 3,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "ib3J0LWxhbmRpbmc",
    "url": "https://www.omanobserver.om/article/1200374/world/asia/earthquake-in-la-forces-plane-to-abort-landing",
@@ -941,22 +957,6 @@
    "place": "Ibiza, España",
    "lat": 38.9067,
    "lon": 1.4206,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/aje-onl-nf_-hamas-chiefs-son-escapes-israeli-strike-gaza-271126?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795810725000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Hijo del jefe de Hamás sobrevive a ataque israelí en Gaza",
-   "summary": "Izzeldeen, el último hijo sobreviviente del líder de Hamás Khalil al-Hayya, sobrevivió a un intento de asesinato por parte de fuerzas israelíes en Gaza.",
-   "place": "Gaza, Territorios Palestinos",
-   "lat": 31.5,
-   "lon": 34.4667,
    "affected": null,
    "loss": null,
    "ai": null
