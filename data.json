@@ -1,6 +1,22 @@
 {
- "updated": 1795956038314,
+ "updated": 1795960298877,
  "events": [
+  {
+   "id": "hLWVib2xhLmh0bWw",
+   "url": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
+   "source": "NYT",
+   "t": 1795958615000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Fiebre del oro impulsa brotes mortales de enfermedades",
+   "summary": "La minería ilegal en auge para satisfacer la demanda de oro actúa como incubadora de enfermedades mortales, afectando a mineros y comunidades locales.",
+   "place": "Madagascar",
+   "lat": -18.7669,
+   "lon": 46.8691,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
@@ -941,22 +957,6 @@
    "place": "Moscú, Rusia",
    "lat": 55.7558,
    "lon": 37.6173,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1795811685000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Temen derrame de petróleo por buque encallado en Ibiza",
-   "summary": "Un buque cisterna con 7.000 toneladas de diésel encalló frente a las costas de Ibiza, generando temores de un desastre ambiental aunque los tanques permanecen intactos.",
-   "place": "Ibiza, España",
-   "lat": 38.9067,
-   "lon": 1.4206,
    "affected": null,
    "loss": null,
    "ai": null
