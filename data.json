@@ -1,5 +1,5 @@
 {
- "updated": 1795926792212,
+ "updated": 1795930743143,
  "events": [
   {
    "id": "NhbXBhaWduPXJzcw",
@@ -16,6 +16,22 @@
    "affected": null,
    "loss": null,
    "ai": "El centro de datos está diseñado específicamente para albergar infraestructura de inteligencia artificial."
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1795916877000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Policía incendiado durante protestas estudiantiles en Albania",
+   "summary": "Manifestantes estudiantiles anti gubernamentales se enfrentaron a la policía y un oficial fue prendido fuego en Tirana.",
+   "place": "Tirana, Albania",
+   "lat": 41.3275,
+   "lon": 19.8187,
+   "affected": null,
+   "loss": null,
+   "ai": null
   },
   {
    "id": "Y19zb3VyY2U9cnNz",
@@ -942,22 +958,6 @@
    "lat": 36.7213,
    "lon": -4.4214,
    "affected": 5,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/11/27/kyiv-offers-black-sea-ceasefire-as-putin-expands-russias-navy?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795801473000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ucrania ofrece alto el fuego en el Mar Negro para proteger exportaciones de grano",
-   "summary": "Kiev propuso un alto el fuego en el Mar Negro con el fin de resguardar el transporte de grano ucraniano. La medida busca mitigar la crisis alimentaria que afecta a múltiples países importadores.",
-   "place": "Kiev, Ucrania",
-   "lat": 50.4501,
-   "lon": 30.5234,
-   "affected": null,
    "loss": null,
    "ai": null
   }
