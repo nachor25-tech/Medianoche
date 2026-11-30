@@ -1,5 +1,5 @@
 {
- "updated": 1796046769150,
+ "updated": 1796050728045,
  "events": [
   {
    "id": "NhbXBhaWduPXJzcw",
@@ -14,6 +14,22 @@
    "lat": 5.6037,
    "lon": -0.187,
    "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796040549000,
+   "cat": "Desastre",
+   "sev": 2,
+   "title": "Turista rusa muere en ataque de hipopótamo en Sudáfrica",
+   "summary": "Una turista rusa falleció tras ser atacada por un hipopótamo en Sudáfrica, presenciado por su esposo que resultó ileso.",
+   "place": "Sudáfrica",
+   "lat": -30.5595,
+   "lon": 22.9375,
+   "affected": 1,
    "loss": null,
    "ai": null
   },
@@ -768,86 +784,6 @@
    "affected": 21,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "yeS1hbGxpYW5jZS8",
-   "url": "https://www.thenationalnews.com/business/2026/11/28/binance-founder-acknowledges-security-complacency-on-63-hack-and-calls-for-crypto-industry-alliance/",
-   "source": "thenationalnews.com",
-   "t": 1795877100000,
-   "cat": "Finanzas",
-   "sev": 5,
-   "title": "Hackeo masivo a Binance resulta en pérdidas de 6.300 millones de dólares",
-   "summary": "El fundador de Binance sugirió que hubo complacencia en la seguridad antes de un hackeo que afectó a la plataforma por 6.300 millones de dólares.",
-   "place": "Global",
-   "lat": 0,
-   "lon": 0,
-   "affected": null,
-   "loss": 6300000000,
-   "ai": null
-  },
-  {
-   "id": "hMjUxYWE1Lmh0bWw",
-   "url": "https://www.news8000.com/news/national-world/american-airlines-jets-clip-wings-at-washington-dc-area-airport/article_9319df55-b7e1-5669-a0a9-aae6ba251aa5.html",
-   "source": "news8000.com",
-   "t": 1795877100000,
-   "cat": "Transporte",
-   "sev": 2,
-   "title": "Colisión de alas entre aviones de American Airlines en DC",
-   "summary": "Dos aeronaves de American Airlines colisionaron levemente sus alas en un aeropuerto del área de Washington D.C.",
-   "place": "Washington D.C., Estados Unidos",
-   "lat": 38.8951,
-   "lon": -77.0364,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "9zcy1wYWtpc3Rhbg",
-   "url": "https://tribune.com.pk/story/2642820/pta-fixes-submarine-cable-fault-as-internet-connectivity-returns-to-normal-across-pakistan",
-   "source": "tribune.com.pk",
-   "t": 1795877100000,
-   "cat": "Infraestructura",
-   "sev": 3,
-   "title": "PTA repara falla en cable submarino y restablece internet en Pakistán",
-   "summary": "La Autoridad de Telecomunicaciones de Pakistán solucionó un fallo en un cable submarino, devolviendo la conectividad a la normalidad en todo el país.",
-   "place": "Islamabad, Pakistán",
-   "lat": 33.6844,
-   "lon": 73.0479,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "tY2xpbmljLmh0bWw",
-   "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
-   "source": "NYT",
-   "t": 1795875926000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataque israelí a clínica de Médicos Sin Fronteras en Gaza deja dos muertos",
-   "summary": "Un ataque israelí contra una instalación médica en Gaza mató a dos personas, incluidos guardias de seguridad a quienes Israel acusó de ser operativos de Hamás. El hecho afecta al personal y pacientes de la clínica y genera condena internacional.",
-   "place": "Gaza, Territorios Palestinos",
-   "lat": 31.5,
-   "lon": 34.4667,
-   "affected": 2,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "RlZC83NDU1Mzg3Nw",
-   "url": "https://www.wdsu.com/article/slidell-power-outage-more-than-500-cleco-customers-impacted/74553877",
-   "source": "wdsu.com",
-   "t": 1795875300000,
-   "cat": "Infraestructura",
-   "sev": 2,
-   "title": "Corte de energía en Slidell afecta a clientes de Cleco",
-   "summary": "Un apagón en Slidell dejó a más de 500 clientes de la empresa Cleco sin suministro eléctrico.",
-   "place": "Slidell, Estados Unidos",
-   "lat": 30.2752,
-   "lon": -89.7812,
-   "affected": 500,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -868,10 +804,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Estados Unidos",
+    "place": "Washington D.C., Estados Unidos",
     "lat": 38.8951,
     "lon": -77.0364,
-    "t": 1795997090266
+    "t": 1796050728045
    }
   },
   {
@@ -922,7 +858,7 @@
     "place": "Nueva Delhi, India",
     "lat": 28.6139,
     "lon": 77.209,
-    "t": 1795477465304
+    "t": 1796050728045
    }
   },
   {
@@ -1138,10 +1074,10 @@
    },
    "live": null,
    "news": {
-    "place": "Washington D. C., Estados Unidos",
+    "place": "Washington D.C., Estados Unidos",
     "lat": 38.8951,
     "lon": -77.0364,
-    "t": 1796046769150
+    "t": 1796050728045
    }
   },
   {
