@@ -1,6 +1,22 @@
 {
- "updated": 1796041431647,
+ "updated": 1796046769150,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796042713000,
+   "cat": "Ciber",
+   "sev": 3,
+   "title": "Ghana limita retiros bancarios por ciberataque",
+   "summary": "Un ciberataque afectó al sistema financiero de Ghana, interrumpiendo los pagos digitales y obligando a limitar los retiros bancarios. Afecta a los usuarios de la banca nacional.",
+   "place": "Acra, Ghana",
+   "lat": 5.6037,
+   "lon": -0.187,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
@@ -832,54 +848,6 @@
    "affected": 500,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795873373000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataque con dron en Kuwait mata a ciudadanos italianos",
-   "summary": "Ciudadanos italianos murieron en un ataque con dron en Kuwait, vinculado por Italia y Kuwait a un dron iraní. Teherán sugirió que Estados Unidos e Israel podrían buscar escalar el conflicto.",
-   "place": "Kuwait, Kuwait",
-   "lat": 29.3759,
-   "lon": 47.9774,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795871576000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Envenenamiento masivo por alcohol adulterado en Irán",
-   "summary": "Una serie de intoxicaciones por alcohol de contrabando deja decenas de muertos y heridos graves en Irán, incluyendo casos de ceguera.",
-   "place": "Teherán, Irán",
-   "lat": 35.6892,
-   "lon": 51.389,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795870613000,
-   "cat": "Transporte",
-   "sev": 3,
-   "title": "Aerolínea Norse Atlantic suspende vuelos por crisis en el estrecho de Ormuz",
-   "summary": "La aerolínea noruega de bajo costo cesa sus operaciones debido al encarecimiento del combustible provocado por el conflicto en el estrecho de Ormuz.",
-   "place": "Oslo, Noruega",
-   "lat": 59.9139,
-   "lon": 10.7522,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -1173,7 +1141,7 @@
     "place": "Washington D. C., Estados Unidos",
     "lat": 38.8951,
     "lon": -77.0364,
-    "t": 1796027933230
+    "t": 1796046769150
    }
   },
   {
