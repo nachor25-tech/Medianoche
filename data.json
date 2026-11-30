@@ -1,5 +1,5 @@
 {
- "updated": 1796027933230,
+ "updated": 1796032733315,
  "events": [
   {
    "id": "jX3NvdXJjZT1yc3M",
@@ -944,22 +944,6 @@
    "affected": 123,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795858515000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Crisis de hambre afecta a 1,8 millones en Yemen",
-   "summary": "Las fuerzas del gobierno de Yemen atacaron posiciones hutíes mientras la ONU advierte que 1,8 millones de personas enfrentan niveles de hambre de emergencia.",
-   "place": "Saná, Yemen",
-   "lat": 15.3694,
-   "lon": 44.191,
-   "affected": 1800000,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -1014,10 +998,10 @@
    },
    "live": null,
    "news": {
-    "place": "Rusia",
-    "lat": 61.524,
-    "lon": 105.3188,
-    "t": 1795886291535
+    "place": "Moscow, Russia",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "t": 1796032733315
    }
   },
   {
