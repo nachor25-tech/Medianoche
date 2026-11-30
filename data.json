@@ -1,6 +1,22 @@
 {
- "updated": 1796063061043,
+ "updated": 1796067422557,
  "events": [
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796063437000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Bolivia despliega ejército por huelga de transporte",
+   "summary": "Los sindicatos de transporte de Bolivia iniciaron una huelga indefinida a nivel nacional por el aumento del precio del diésel, lo que llevó al despliegue del ejército.",
+   "place": "La Paz, Bolivia",
+   "lat": -16.5,
+   "lon": -68.15,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
@@ -750,22 +766,6 @@
    "lat": 34.8536,
    "lon": 70.9423,
    "affected": 120,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795893430000,
-   "cat": "Finanzas",
-   "sev": 4,
-   "title": "Detienen a exministro por colapso del Ueno Bank en Paraguay",
-   "summary": "Un exministro de economía fue arrestado en Paraguay acusado de delitos financieros vinculados a la quiebra del Ueno Bank.",
-   "place": "Asunción, Paraguay",
-   "lat": -25.2637,
-   "lon": -57.5759,
-   "affected": null,
    "loss": null,
    "ai": null
   }
