@@ -1,6 +1,22 @@
 {
- "updated": 1796067422557,
+ "updated": 1796070419104,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796067429000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Detienen en Líbano a exgeneral sirio buscado por ataques químicos",
+   "summary": "Las autoridades libanesas arrestaron a Bassam al-Hassan, exgeneral sirio vinculado al programa de armas químicas del depuesto régimen de Bashar al-Assad y a desapariciones.",
+   "place": "Beirut, Líbano",
+   "lat": 33.8938,
+   "lon": 35.5018,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Nfc291cmNlPXJzcw",
    "url": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike?traffic_source=rss",
@@ -13,6 +29,22 @@
    "place": "La Paz, Bolivia",
    "lat": -16.5,
    "lon": -68.15,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796059188000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Estonia se prepara para cerrar pasos fronterizos con Rusia",
+   "summary": "Estonia anuncia el cierre de sus cruces fronterizos con Rusia tras un presunto intento de sabotaje orquestado por Moscú, profundizando la tensión regional.",
+   "place": "Tallin, Estonia",
+   "lat": 59.437,
+   "lon": 24.7536,
    "affected": null,
    "loss": null,
    "ai": null
@@ -788,10 +820,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Washington D.C., Estados Unidos",
+    "place": "Washington D. C., Estados Unidos",
     "lat": 38.8951,
     "lon": -77.0364,
-    "t": 1796054637280
+    "t": 1796070419104
    }
   },
   {
@@ -805,10 +837,10 @@
    },
    "live": null,
    "news": {
-    "place": "China",
-    "lat": 35.8617,
-    "lon": 104.1954,
-    "t": 1796054637280
+    "place": "Pekín, China",
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "t": 1796070419104
    }
   },
   {
@@ -822,10 +854,10 @@
    },
    "live": null,
    "news": {
-    "place": "Moscow, Russia",
+    "place": "Moscú, Rusia",
     "lat": 55.7558,
     "lon": 37.6173,
-    "t": 1796032733315
+    "t": 1796070419104
    }
   },
   {
@@ -842,7 +874,7 @@
     "place": "Nueva Delhi, India",
     "lat": 28.6139,
     "lon": 77.209,
-    "t": 1796050728045
+    "t": 1796070419104
    }
   },
   {
@@ -934,7 +966,7 @@
     "place": "Kiev, Ucrania",
     "lat": 50.4501,
     "lon": 30.5234,
-    "t": 1795934154890
+    "t": 1796070419104
    }
   },
   {
@@ -947,7 +979,12 @@
     "lon": 32.86
    },
    "live": null,
-   "news": null
+   "news": {
+    "place": "Ankara, Turquía",
+    "lat": 39.9334,
+    "lon": 32.8597,
+    "t": 1796070419104
+   }
   },
   {
    "id": "mbs",
@@ -989,10 +1026,10 @@
    },
    "live": null,
    "news": {
-    "place": "China",
-    "lat": 35.8617,
-    "lon": 104.1954,
-    "t": 1796054637280
+    "place": "Pionyang, Corea del Norte",
+    "lat": 39.0392,
+    "lon": 125.7625,
+    "t": 1796070419104
    }
   },
   {
@@ -1058,10 +1095,10 @@
    },
    "live": null,
    "news": {
-    "place": "Washington D.C., Estados Unidos",
+    "place": "Washington D. C., Estados Unidos",
     "lat": 38.8951,
     "lon": -77.0364,
-    "t": 1796050728045
+    "t": 1796070419104
    }
   },
   {
