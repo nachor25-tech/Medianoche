@@ -1,6 +1,38 @@
 {
- "updated": 1796011294337,
+ "updated": 1796016400275,
  "events": [
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796011060000,
+   "cat": "Transporte",
+   "sev": 4,
+   "title": "Tres petroleros chocan contra minas en el estrecho de Ormuz",
+   "summary": "Tres petroleros chocaron contra minas en el estrecho de Ormuz, aumentando la tensión en la ruta marítima clave para el suministro energético mundial.",
+   "place": "Estrecho de Ormuz",
+   "lat": 26.5667,
+   "lon": 56.25,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/robot-dogs-join-the-fight-against-haitian-gangs?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796010168000,
+   "cat": "Infraestructura",
+   "sev": 3,
+   "title": "Perros robot participan en redadas contra pandillas en Haití",
+   "summary": "Fuerzas de El Salvador utilizaron perros robot durante una operación de seguridad contra bandas armadas en Haití.",
+   "place": "Puerto Príncipe, Haití",
+   "lat": 18.5944,
+   "lon": -72.3074,
+   "affected": null,
+   "loss": null,
+   "ai": "Se utilizan perros robot equipados con tecnología avanzada para operaciones militares y policiales urbanas."
+  },
   {
    "id": "Nfc291cmNlPXJzcw",
    "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
@@ -926,38 +958,6 @@
    "lat": 15.3694,
    "lon": 44.191,
    "affected": 1800000,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/11/28/students-killed-injured-in-school-explosion-in-afghanistans-kunar-region?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795851729000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Explosión cerca de una escuela en Kunar deja estudiantes muertos",
-   "summary": "Una explosión registrada junto a una escuela en la provincia de Kunar dejó al menos seis estudiantes muertos. Las autoridades indicaron que las cifras son preliminares.",
-   "place": "Kunar, Afganistán",
-   "lat": 34.8526,
-   "lon": 71.1994,
-   "affected": 6,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Tech",
-   "t": 1795851393000,
-   "cat": "Ciber",
-   "sev": 3,
-   "title": "Ciberincidente afecta servicios de pensiones y beneficios en el Reino Unido",
-   "summary": "Un posible ataque informático mantiene interrumpidos los servicios del Departamento de Trabajo y Pensiones, afectando a usuarios en el Reino Unido.",
-   "place": "Londres, Reino Unido",
-   "lat": 51.5074,
-   "lon": -0.1278,
-   "affected": null,
    "loss": null,
    "ai": null
   }
