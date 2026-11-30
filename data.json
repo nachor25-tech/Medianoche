@@ -1,5 +1,5 @@
 {
- "updated": 1796070419104,
+ "updated": 1796073875995,
  "events": [
   {
    "id": "NhbXBhaWduPXJzcw",
@@ -766,38 +766,6 @@
    "lat": 35.2401,
    "lon": 24.8093,
    "affected": 2,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "aWEtYXJteS5odG1s",
-   "url": "https://www.nytimes.com/2026/11/26/world/americas/brazil-recruiting-russia-army.html",
-   "source": "NYT",
-   "t": 1795899973000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Brasileños engañados para combatir en Rusia",
-   "summary": "Decenas de brasileños fueron atraídos con falsas promesas de altos salarios y enviados al frente de combate en Ucrania sin apenas entrenamiento.",
-   "place": "Moscú, Rusia",
-   "lat": 55.7558,
-   "lon": 37.6173,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795898484000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Explosión mortal cerca de una escuela en Afganistán",
-   "summary": "Una explosión junto a una escuela en la provincia de Kunar dejó al menos 10 estudiantes muertos y 110 heridos, afectando a la comunidad educativa local.",
-   "place": "Kunar, Afganistán",
-   "lat": 34.8536,
-   "lon": 70.9423,
-   "affected": 120,
    "loss": null,
    "ai": null
   }
