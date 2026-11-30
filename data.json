@@ -1,5 +1,5 @@
 {
- "updated": 1796037155751,
+ "updated": 1796041431647,
  "events": [
   {
    "id": "NhbXBhaWduPXJzcw",
@@ -878,38 +878,6 @@
    "lat": 59.9139,
    "lon": 10.7522,
    "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1795865734000,
-   "cat": "IA",
-   "sev": 3,
-   "title": "OpenAI demanda a Apple por robo de secretos comerciales",
-   "summary": "OpenAI contrademandó a Apple por presunto robo de secretos comerciales a través de un ex empleado. Afecta a ambas compañías tecnológicas.",
-   "place": "San Francisco, Estados Unidos",
-   "lat": 37.7749,
-   "lon": -122.4194,
-   "affected": null,
-   "loss": null,
-   "ai": "El conflicto involucra a los principales desarrolladores de inteligencia artificial y el uso de secretos comerciales."
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1795864717000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Explosión en Afganistán deja estudiantes muertos y heridos",
-   "summary": "Una explosión causada por descuido en un depósito de explosivos cercano mató a 10 estudiantes e hirió a más de 100.",
-   "place": "Afganistán",
-   "lat": 33.93911,
-   "lon": 67.709953,
-   "affected": 110,
    "loss": null,
    "ai": null
   }
