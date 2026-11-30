@@ -1,5 +1,5 @@
 {
- "updated": 1795997090266,
+ "updated": 1796002456170,
  "events": [
   {
    "id": "Nfc291cmNlPXJzcw",
@@ -13,6 +13,22 @@
    "place": "Gaza, Territorios Palestinos",
    "lat": 31.5,
    "lon": 34.4667,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1795996800000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataques en Yemen y estancamiento en conversaciones entre Irán y EE. UU.",
+   "summary": "Teherán reporta falta de avances en las negociaciones indirectas con EE. UU. mientras continúan los ataques en Ras Isa, Yemen.",
+   "place": "Ras Isa, Yemen",
+   "lat": 15.2,
+   "lon": 42.6,
    "affected": null,
    "loss": null,
    "ai": null
@@ -942,22 +958,6 @@
    "lat": 51.5074,
    "lon": -0.1278,
    "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "xODQyMDUyLmh0bWw",
-   "url": "https://www.prokerala.com/news/articles/a1842052.html",
-   "source": "prokerala.com",
-   "t": 1795842900000,
-   "cat": "Ciber",
-   "sev": 3,
-   "title": "Hackean el servicio postal de Internet y filtran datos de 113.000 clientes",
-   "summary": "Un ataque informático vulneró la infraestructura del servicio postal de Internet, exponiendo información personal de 113.000 clientes.",
-   "place": "Desconocido",
-   "lat": 0,
-   "lon": 0,
-   "affected": 113000,
    "loss": null,
    "ai": null
   }
