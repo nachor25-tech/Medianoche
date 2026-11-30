@@ -1,6 +1,22 @@
 {
- "updated": 1796078217481,
+ "updated": 1796081981987,
  "events": [
+  {
+   "id": "oZXJuLW1leGljby8",
+   "url": "https://kesq.com/news/national-world/cnn-world/2026/11/30/6-8-magnitude-earthquake-strikes-southern-mexico/",
+   "source": "kesq.com",
+   "t": 1796077800000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Terremoto de magnitud 6.8 golpea el sur de México",
+   "summary": "Un sismo de gran magnitud sacudió el sur del país, generando preocupación y posibles daños estructurales en la zona afectada.",
+   "place": "Oaxaca, México",
+   "lat": 16.0754,
+   "lon": -95.7381,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
@@ -734,22 +750,6 @@
    "lat": 26.5667,
    "lon": 56.25,
    "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795906341000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Inundaciones de El Niño en Ecuador y Perú",
-   "summary": "Las fuertes lluvias e inundaciones provocadas por el fenómeno de El Niño han causado la muerte de al menos 34 personas en Ecuador desde agosto, obligando a rescates y evacuaciones.",
-   "place": "Ecuador",
-   "lat": -1.8312,
-   "lon": -78.1834,
-   "affected": 34,
    "loss": null,
    "ai": null
   }
