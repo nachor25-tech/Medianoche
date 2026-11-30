@@ -1,5 +1,5 @@
 {
- "updated": 1796002456170,
+ "updated": 1796006764196,
  "events": [
   {
    "id": "Nfc291cmNlPXJzcw",
@@ -997,10 +997,10 @@
    },
    "live": null,
    "news": {
-    "place": "Miami, Estados Unidos",
-    "lat": 25.7617,
-    "lon": -80.1918,
-    "t": 1795797548081
+    "place": "Pekín, China",
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "t": 1796006764196
    }
   },
   {
@@ -1181,10 +1181,10 @@
    },
    "live": null,
    "news": {
-    "place": "Samjiyon, Corea del Norte",
-    "lat": 41.3586,
-    "lon": 128.3228,
-    "t": 1794908088007
+    "place": "Pekín, China",
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "t": 1796006764196
    }
   },
   {
