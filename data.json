@@ -1,6 +1,22 @@
 {
- "updated": 1795994105189,
+ "updated": 1795997090266,
  "events": [
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1795996954000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Israel aprueba el ingreso piloto de fuerza extranjera en Gaza",
+   "summary": "El gabinete israelí autorizó el ingreso del primer contingente de una fuerza de estabilización internacional respaldada por EE. UU. para desarmar a Hamás en Gaza.",
+   "place": "Gaza, Territorios Palestinos",
+   "lat": 31.5,
+   "lon": 34.4667,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
@@ -30,6 +46,38 @@
    "lat": 28.4922,
    "lon": 65.0958,
    "affected": 11,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1795980885000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Nueva ola de violencia del grupo M23 en RDC",
+   "summary": "El grupo armado reorganizado M23 desató una nueva ola de violencia en la República Democrática del Congo, complicando la seguridad nacional.",
+   "place": "Goma, República Democrática del Congo",
+   "lat": -1.6792,
+   "lon": 29.2228,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1795980344000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Rescatan a más de 1.000 migrantes frente a la costa de Creta",
+   "summary": "Más de 1.000 migrantes fueron rescatados y trasladados a la isla griega de Creta tras operativos en alta mar en un período de 48 horas.",
+   "place": "Creta, Grecia",
+   "lat": 35.2401,
+   "lon": 24.8093,
+   "affected": 1000,
    "loss": null,
    "ai": null
   },
@@ -912,54 +960,6 @@
    "affected": 113000,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795841852000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Inundaciones por El Niño dejan decenas de muertes en Ecuador y Perú",
-   "summary": "Las fuertes lluvias vinculadas al fenómeno de El Niño provocaron inundaciones que afectan a 2.000 familias en Perú y a 47.000 personas en Ecuador, con un saldo de 34 muertes.",
-   "place": "Piura, Perú",
-   "lat": -5.19449,
-   "lon": -80.63282,
-   "affected": 49000,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "sYXMtdHVya2l5ZS8",
-   "url": "https://cedarnews.net/newstasks/1206562/m3-4-earthquake-strikes-near-milas-turkiye/",
-   "source": "cedarnews.net",
-   "t": 1795841100000,
-   "cat": "Desastre",
-   "sev": 2,
-   "title": "Sismo de magnitud 3.4 sacude Milas en Turquía",
-   "summary": "Un sismo de magnitud 3.4 sacudió las cercanías de Milas, Turquía, sin que se reporten daños mayores de inmediato.",
-   "place": "Milas, Turquía",
-   "lat": 37.3167,
-   "lon": 27.7833,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1795839556000,
-   "cat": "Transporte",
-   "sev": 3,
-   "title": "Ocho muertos en accidente de helicóptero militar en Perú",
-   "summary": "Un helicóptero militar peruano se estrelló durante una misión de rescate en una zona de narcotráfico, dejando ocho muertos y un solo sobreviviente.",
-   "place": "Perú",
-   "lat": -9.19,
-   "lon": -75.0152,
-   "affected": 8,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -980,10 +980,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Bagdad, Irak",
-    "lat": 33.3152,
-    "lon": 44.3661,
-    "t": 1795869468630
+    "place": "Estados Unidos",
+    "lat": 38.8951,
+    "lon": -77.0364,
+    "t": 1795997090266
    }
   },
   {
