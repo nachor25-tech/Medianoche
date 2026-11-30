@@ -1,6 +1,22 @@
 {
- "updated": 1796050728045,
+ "updated": 1796054637280,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796052947000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Líbano detiene a general sirio buscado por ataques químicos de 2013",
+   "summary": "Bassam al-Hassan fue detenido en Líbano bajo una orden de arresto francesa por crímenes de guerra relacionados con los ataques químicos de Ghouta en 2013.",
+   "place": "Beirut, Líbano",
+   "lat": 33.8938,
+   "lon": 35.5018,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
@@ -768,22 +784,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795881548000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Ataque aéreo de Myanmar en lugar de bodas deja 21 muertos",
-   "summary": "Un ataque de las fuerzas militares de Myanmar contra un salón de bodas dejó al menos 21 personas muertas, según grupos de derechos humanos.",
-   "place": "Myanmar",
-   "lat": 21.9162,
-   "lon": 95.956,
-   "affected": 21,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -807,7 +807,7 @@
     "place": "Washington D.C., Estados Unidos",
     "lat": 38.8951,
     "lon": -77.0364,
-    "t": 1796050728045
+    "t": 1796054637280
    }
   },
   {
@@ -821,10 +821,10 @@
    },
    "live": null,
    "news": {
-    "place": "Pekín, China",
-    "lat": 39.9042,
-    "lon": 116.4074,
-    "t": 1796027933230
+    "place": "China",
+    "lat": 35.8617,
+    "lon": 104.1954,
+    "t": 1796054637280
    }
   },
   {
@@ -1005,10 +1005,10 @@
    },
    "live": null,
    "news": {
-    "place": "Pekín, China",
-    "lat": 39.9042,
-    "lon": 116.4074,
-    "t": 1796027933230
+    "place": "China",
+    "lat": 35.8617,
+    "lon": 104.1954,
+    "t": 1796054637280
    }
   },
   {
