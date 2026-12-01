@@ -1,6 +1,22 @@
 {
- "updated": 1796142477260,
+ "updated": 1796149634322,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/jerusalem-daily-israeli-settler-pogroms-target-palestinian-christian-sites?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796144415000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Ataques de colonos israelíes contra sitios cristianos en Cisjordania",
+   "summary": "Colonos israelíes perpetraron ataques vandálicos e incendios contra tres sitios cristianos en la Cisjordania ocupada.",
+   "place": "Cisjordania, Territorios Palestinos",
+   "lat": 31.9522,
+   "lon": 35.2332,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
@@ -704,54 +720,6 @@
    "affected": 1000,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1795973788000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Llegada masiva de 2.000 migrantes a Creta",
-   "summary": "Alrededor de 2.000 migrantes llegaron en barco a Creta desde el viernes, lo que representa la afluencia más difícil del año para las autoridades griegas.",
-   "place": "Creta, Grecia",
-   "lat": 35.2401,
-   "lon": 24.8093,
-   "affected": 2000,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795973701000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Rescate de migrantes en Creta y naufragio",
-   "summary": "Los rescatistas salvaron a más de 1.000 migrantes y refugiados frente a las costas de Creta tras un naufragio que dejó dos muertos.",
-   "place": "Creta, Grecia",
-   "lat": 35.2401,
-   "lon": 24.8093,
-   "affected": 1000,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795973573000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataques aéreos en Birmania dejan al menos 70 civiles muertos",
-   "summary": "El ejército birmano atacó una zona de bodas, áreas residenciales y una escuela, matando al menos a 70 civiles, incluidos niños.",
-   "place": "Birmania",
-   "lat": 21.9162,
-   "lon": 95.956,
-   "affected": 70,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -792,7 +760,7 @@
     "place": "Pekín, China",
     "lat": 39.9042,
     "lon": 116.4074,
-    "t": 1796142477260
+    "t": 1796149634322
    }
   },
   {
@@ -981,7 +949,7 @@
     "place": "Pekín, China",
     "lat": 39.9042,
     "lon": 116.4074,
-    "t": 1796142477260
+    "t": 1796149634322
    }
   },
   {
@@ -1047,10 +1015,10 @@
    },
    "live": null,
    "news": {
-    "place": "Washington D. C., Estados Unidos",
-    "lat": 38.8951,
-    "lon": -77.0364,
-    "t": 1796070419104
+    "place": "Washington D.C., Estados Unidos",
+    "lat": 38.8899,
+    "lon": -77.009,
+    "t": 1796149634322
    }
   },
   {
