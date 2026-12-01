@@ -1,6 +1,22 @@
 {
- "updated": 1796081981987,
+ "updated": 1796085771249,
  "events": [
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796083200000,
+   "cat": "Infraestructura",
+   "sev": 4,
+   "title": "Ataque con drones alcanza instalación de gas en Arabia Saudita",
+   "summary": "Un ataque con drones reivindicado por los hutíes de Yemen impactó una planta privada de gas en el sur de Arabia Saudita, afectando al sector energético.",
+   "place": "Arabia Saudita",
+   "lat": 23.8859,
+   "lon": 45.0792,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "oZXJuLW1leGljby8",
    "url": "https://kesq.com/news/national-world/cnn-world/2026/11/30/6-8-magnitude-earthquake-strikes-southern-mexico/",
@@ -720,38 +736,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795911948000,
-   "cat": "Transporte",
-   "sev": 3,
-   "title": "Terremoto en Los Ángeles obliga a abortar aterrizaje en LAX",
-   "summary": "Un sismo de magnitud 5.0 sacudió la zona y obligó a los controladores a interrumpir el aterrizaje de un vuelo de Delta Air Lines.",
-   "place": "Los Ángeles, Estados Unidos",
-   "lat": 33.9416,
-   "lon": -118.4085,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795910447000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Petrolero en llamas tras impactar mina naval en el estrecho de Ormuz",
-   "summary": "Un petrolero se incendió al este del estrecho de Ormuz tras golpear una mina naval, en medio de la escalada en la región. Afecta a la tripulación del buque y al suministro energético global.",
-   "place": "Estrecho de Ormuz",
-   "lat": 26.5667,
-   "lon": 56.25,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -789,10 +773,10 @@
    },
    "live": null,
    "news": {
-    "place": "Pekín, China",
+    "place": "Beijing, China",
     "lat": 39.9042,
     "lon": 116.4074,
-    "t": 1796070419104
+    "t": 1796085771249
    }
   },
   {
@@ -978,10 +962,10 @@
    },
    "live": null,
    "news": {
-    "place": "Pionyang, Corea del Norte",
+    "place": "Pyongyang, Corea del Norte",
     "lat": 39.0392,
     "lon": 125.7625,
-    "t": 1796070419104
+    "t": 1796085771249
    }
   },
   {
