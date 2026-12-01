@@ -1,6 +1,70 @@
 {
- "updated": 1796100925316,
+ "updated": 1796109099728,
  "events": [
+  {
+   "id": "hlcm4tbWV4aWNvLw",
+   "url": "https://www.staradvertiser.com/2026/11/30/photo-gallery/earthquake-hits-southern-mexico/",
+   "source": "staradvertiser.com",
+   "t": 1796106600000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Terremoto golpea el sur de México",
+   "summary": "Un sismo de magnitud sacudió la región sur de México, generando alarma en la población local.",
+   "place": "Oaxaca, México",
+   "lat": 17.0753,
+   "lon": -96.728,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "tY3liZXJhdHRhY2s",
+   "url": "https://www.newindianexpress.com/world/2026/Dec/01/canada-says-it-was-targeted-by-ai-enabled-cyberattack",
+   "source": "newindianexpress.com",
+   "t": 1796106600000,
+   "cat": "Ciber",
+   "sev": 3,
+   "title": "Canadá sufre ciberataque habilitado por IA en servicios gubernamentales",
+   "summary": "Piratas informáticos utilizaron herramientas de inteligencia artificial para comprometer sitios y servicios web del gobierno canadiense.",
+   "place": "Ottawa, Canadá",
+   "lat": 45.4215,
+   "lon": -75.6972,
+   "affected": null,
+   "loss": null,
+   "ai": "Los atacantes emplearon herramientas de inteligencia artificial para facilitar la vulneración de los sistemas estatales."
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796106580000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Ataque militar de EE. UU. contra embarcación en el Caribe deja seis muertos",
+   "summary": "El ejército estadounidense abatió a seis personas en una supuesta lancha de drogas en el mar Caribe, elevando el número total de víctimas fatales.",
+   "place": "Mar Caribe",
+   "lat": 15,
+   "lon": -75,
+   "affected": 6,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796100709000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Detienen en Líbano a exgeneral sirio vinculado a ataque químico de 2013",
+   "summary": "Bassam al-Hassan, exgeneral mayor sirio buscado por la justicia internacional, fue arrestado por sus vínculos con un ataque químico.",
+   "place": "Beirut, Líbano",
+   "lat": 33.8938,
+   "lon": 35.5018,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
@@ -789,10 +853,10 @@
    },
    "live": null,
    "news": {
-    "place": "China",
-    "lat": 35.8617,
-    "lon": 104.1954,
-    "t": 1796100925316
+    "place": "Beijing, China",
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "t": 1796109099728
    }
   },
   {
@@ -978,10 +1042,10 @@
    },
    "live": null,
    "news": {
-    "place": "China",
-    "lat": 35.8617,
-    "lon": 104.1954,
-    "t": 1796100925316
+    "place": "Beijing, China",
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "t": 1796109099728
    }
   },
   {
