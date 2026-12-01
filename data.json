@@ -1,6 +1,54 @@
 {
- "updated": 1796127056522,
+ "updated": 1796134909814,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796132787000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Colonos israelíes queman iglesias en Cisjordania",
+   "summary": "Colonos israelíes incendiaron iglesias en Cisjordania y dejaron grafitis de 'guerra santa'. Afecta a la comunidad cristiana local.",
+   "place": "Cisjordania",
+   "lat": 31.9522,
+   "lon": 35.2332,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796132504000,
+   "cat": "Transporte",
+   "sev": 4,
+   "title": "Naufragio de embarcación de migrantes deja más de 100 muertos en Mauritania",
+   "summary": "Una embarcación procedente de Senegal con destino a España zozobró cerca de las costas de Mauritania. Afecta a decenas de migrantes.",
+   "place": "Nuakchot, Mauritania",
+   "lat": 18.0735,
+   "lon": -15.9582,
+   "affected": 100,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "JhdHRhY2suaHRtbA",
+   "url": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
+   "source": "NYT",
+   "t": 1796127890000,
+   "cat": "Ciber",
+   "sev": 3,
+   "title": "Canadá advierte sobre posible ataque cibernético habilitado por IA",
+   "summary": "Hackers que utilizan herramientas de IA han comprometido servicios gubernamentales en línea en Canadá. Afecta a usuarios de la administración pública.",
+   "place": "Ottawa, Canadá",
+   "lat": 45.4215,
+   "lon": -75.6972,
+   "affected": null,
+   "loss": null,
+   "ai": "El ataque utiliza herramientas habilitadas por inteligencia artificial para comprometer sistemas gubernamentales."
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/israeli-settlers-set-fire-to-three-churches-in-west-bank?traffic_source=rss",
@@ -35,6 +83,22 @@
   },
   {
    "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/1/who-is-bassam-al-hassan-the-syrian-general-arrested-in-lebanon?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796124512000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Detienen en Líbano a exgeneral sirio buscado por armas químicas",
+   "summary": "Bassam al-Hassan, exasesor sirio, fue detenido en Líbano por su presunto rol en ataques químicos en Siria en 2013.",
+   "place": "Beirut, Líbano",
+   "lat": 33.8938,
+   "lon": 35.5018,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss",
    "source": "Al Jazeera",
    "t": 1796123745000,
@@ -46,6 +110,22 @@
    "lat": 50.4501,
    "lon": 30.5234,
    "affected": 4,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796119384000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Estonia cierra sus pasos fronterizos con Rusia",
+   "summary": "Estonia decidió cerrar todos sus cruces fronterizos terrestres como medida de protección ante intentos de sabotaje de Moscú.",
+   "place": "Tallin, Estonia",
+   "lat": 59.437,
+   "lon": 24.7536,
+   "affected": null,
    "loss": null,
    "ai": null
   },
@@ -688,102 +768,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795959906000,
-   "cat": "Finanzas",
-   "sev": 4,
-   "title": "La moneda de Irán cae a un mínimo histórico de 3 millones de riales por dólar",
-   "summary": "La moneda iraní alcanza una cotización récord de 3 millones de riales por dólar debido a la emisión monetaria para cubrir déficit.",
-   "place": "Teherán, Irán",
-   "lat": 35.6892,
-   "lon": 51.389,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "tYWlkLXNlcnZpY2U",
-   "url": "https://www.fox5atlanta.com/news/college-board-cyberattack-exposes-user-data-disrupts-financial-aid-service",
-   "source": "fox5atlanta.com",
-   "t": 1795959900000,
-   "cat": "Ciber",
-   "sev": 3,
-   "title": "Ciberataque al College Board expone datos y afecta ayuda financiera",
-   "summary": "Un ataque informático al College Board expuso datos de usuarios y afectó los servicios de ayuda financiera en EE. UU.",
-   "place": "Estados Unidos",
-   "lat": 38.8951,
-   "lon": -77.0364,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "cm9uZXMtYWdhaW4v",
-   "url": "https://www.clickondetroit.com/news/world/2026/11/29/russian-attacks-kill-at-least-3-in-ukraine-as-moscow-says-it-downed-over-1000-drones-again/",
-   "source": "clickondetroit.com",
-   "t": 1795959900000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataques en Ucrania y Rusia dejan al menos cuatro muertos",
-   "summary": "Nuevos ataques en Ucrania y Rusia causaron al menos cuatro muertes, mientras Moscú reporta haber derribado más de mil drones.",
-   "place": "Ucrania y Rusia",
-   "lat": 50.4501,
-   "lon": 30.5234,
-   "affected": 4,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "hLWVib2xhLmh0bWw",
-   "url": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
-   "source": "NYT",
-   "t": 1795958615000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Fiebre del oro impulsa brotes mortales de enfermedades",
-   "summary": "La minería ilegal en auge para satisfacer la demanda de oro actúa como incubadora de enfermedades mortales, afectando a mineros y comunidades locales.",
-   "place": "Madagascar",
-   "lat": -18.7669,
-   "lon": 46.8691,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/flames-rise-from-burning-ship-near-strait-of-hormuz?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795956900000,
-   "cat": "Transporte",
-   "sev": 3,
-   "title": "Buque en llamas cerca del estrecho de Ormuz",
-   "summary": "Videos muestran llamas elevándose desde un barco en llamas frente a la costa de Omán, cerca de una ruta marítima clave.",
-   "place": "Estrecho de Ormuz, Omán",
-   "lat": 26.566667,
-   "lon": 56.25,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795954619000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Dos muertos en enfrentamientos políticos en Bangladesh",
-   "summary": "Dos personas murieron en disturbios en Bangladesh en medio de tensiones por el plan de retorno de la ex primera ministra Sheikh Hasina.",
-   "place": "Daca, Bangladesh",
-   "lat": 23.8103,
-   "lon": 90.4125,
-   "affected": 2,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -821,10 +805,10 @@
    },
    "live": null,
    "news": {
-    "place": "Beijing, China",
+    "place": "Pekín, China",
     "lat": 39.9042,
     "lon": 116.4074,
-    "t": 1796127056522
+    "t": 1796134909814
    }
   },
   {
@@ -1010,10 +994,10 @@
    },
    "live": null,
    "news": {
-    "place": "Beijing, China",
+    "place": "Pekín, China",
     "lat": 39.9042,
     "lon": 116.4074,
-    "t": 1796127056522
+    "t": 1796134909814
    }
   },
   {
