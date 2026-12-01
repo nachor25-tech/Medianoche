@@ -1,6 +1,54 @@
 {
- "updated": 1796149634322,
+ "updated": 1796157586368,
  "events": [
+  {
+   "id": "aW9sZW5jZS5odG1s",
+   "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+   "source": "NYT",
+   "t": 1796151864000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Colonos israelíes atacan e incendian dos iglesias en Cisjordania",
+   "summary": "Colonos extremistas vandalizaron y prendieron fuego a dos edificios religiosos cristianos en Cisjordania.",
+   "place": "Cisjordania, Territorios Palestinos",
+   "lat": 31.9522,
+   "lon": 35.2332,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/1/protests-erupt-as-lebanon-refers-hezbollah-case-to-judicial-council?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796149259000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Soldado libanés muere durante protestas y disturbios en Beirut",
+   "summary": "Un militar libanés fue atropellado durante una manifestación pro-Hez Hezbollah contra decisiones judiciales en la capital.",
+   "place": "Beirut, Líbano",
+   "lat": 33.8938,
+   "lon": 35.5018,
+   "affected": 1,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796145889000,
+   "cat": "Transporte",
+   "sev": 4,
+   "title": "Naufragio de embarcación de migrantes deja más de 220 muertos frente a Mauritania",
+   "summary": "Una embarcación con migrantes zozobró en la peligrosa ruta hacia las Islas Canarias, provocando más de dos centenares de muertes.",
+   "place": "Nuadibú, Mauritania",
+   "lat": 20.931,
+   "lon": -17.0347,
+   "affected": 220,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/jerusalem-daily-israeli-settler-pogroms-target-palestinian-christian-sites?traffic_source=rss",
@@ -672,54 +720,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795983467000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Hombres armados matan a 11 mineros de carbón en Pakistán",
-   "summary": "Hombres armados asesinaron a 11 mineros de carbón en la provincia de Balochistan, en el marco de una ola de violencia contra trabajadores de la región.",
-   "place": "Balochistan, Pakistán",
-   "lat": 28.4922,
-   "lon": 65.0958,
-   "affected": 11,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795980885000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Nueva ola de violencia del grupo M23 en RDC",
-   "summary": "El grupo armado reorganizado M23 desató una nueva ola de violencia en la República Democrática del Congo, complicando la seguridad nacional.",
-   "place": "Goma, República Democrática del Congo",
-   "lat": -1.6792,
-   "lon": 29.2228,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795980344000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Rescatan a más de 1.000 migrantes frente a la costa de Creta",
-   "summary": "Más de 1.000 migrantes fueron rescatados y trasladados a la isla griega de Creta tras operativos en alta mar en un período de 48 horas.",
-   "place": "Creta, Grecia",
-   "lat": 35.2401,
-   "lon": 24.8093,
-   "affected": 1000,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -760,7 +760,7 @@
     "place": "Pekín, China",
     "lat": 39.9042,
     "lon": 116.4074,
-    "t": 1796149634322
+    "t": 1796157586368
    }
   },
   {
@@ -777,7 +777,7 @@
     "place": "Moscú, Rusia",
     "lat": 55.7558,
     "lon": 37.6173,
-    "t": 1796070419104
+    "t": 1796157586368
    }
   },
   {
