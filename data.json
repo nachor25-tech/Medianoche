@@ -1,6 +1,38 @@
 {
- "updated": 1796093735223,
+ "updated": 1796100925316,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796097661000,
+   "cat": "Ciber",
+   "sev": 3,
+   "title": "Ciberataques habilitados por IA afectan sitios web del gobierno de Canadá",
+   "summary": "Canadá advierte que algunos servicios públicos y sitios web podrían desconectarse temporalmente tras ataques cibernéticos asistidos por inteligencia artificial.",
+   "place": "Ottawa, Canadá",
+   "lat": 45.4215,
+   "lon": -75.6972,
+   "affected": null,
+   "loss": null,
+   "ai": "Los ciberataques fueron habilitados o asistidos por técnicas de inteligencia artificial, según la Oficina del Director de Información."
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796096828000,
+   "cat": "Infraestructura",
+   "sev": 3,
+   "title": "Ataque con drones alcanza estación de gas en Arabia Saudita",
+   "summary": "Los hutíes perpetraron un ataque con drones contra una instalación de gas en Khamis Mushait, agravando la crisis humanitaria y el desplazamiento en la región.",
+   "place": "Khamis Mushait, Arabia Saudita",
+   "lat": 18.3005,
+   "lon": 42.7292,
+   "affected": 370000,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Nfc291cmNlPXJzcw",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss",
@@ -757,10 +789,10 @@
    },
    "live": null,
    "news": {
-    "place": "Pekín, China",
-    "lat": 39.9042,
-    "lon": 116.4074,
-    "t": 1796093735223
+    "place": "China",
+    "lat": 35.8617,
+    "lon": 104.1954,
+    "t": 1796100925316
    }
   },
   {
@@ -946,10 +978,10 @@
    },
    "live": null,
    "news": {
-    "place": "Pekín, China",
-    "lat": 39.9042,
-    "lon": 116.4074,
-    "t": 1796093735223
+    "place": "China",
+    "lat": 35.8617,
+    "lon": 104.1954,
+    "t": 1796100925316
    }
   },
   {
