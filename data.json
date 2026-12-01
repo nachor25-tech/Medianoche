@@ -1,6 +1,54 @@
 {
- "updated": 1796134909814,
+ "updated": 1796142477260,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796140681000,
+   "cat": "Infraestructura",
+   "sev": 4,
+   "title": "Ataques rusos matan a 5 en Kiev",
+   "summary": "Ataques con misiles rusos impactaron una infraestructura clave y zonas residenciales en Kiev, causando cinco muertes y más de 50 heridos.",
+   "place": "Kiev, Ucrania",
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "affected": 55,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/1/intolerable-settler-attacks-on-west-bank-churches-prompt-condemnations?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796139227000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Colonos israelíes queman iglesias en Cisjordania",
+   "summary": "Colonos israelíes incendiaron y vandalizaron iglesias en Cisjordania en ataques calificados de terrorismo por diplomáticos internacionales.",
+   "place": "Cisjordania",
+   "lat": 31.9522,
+   "lon": 35.2332,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Fub24tdW4uaHRtbA",
+   "url": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
+   "source": "NYT",
+   "t": 1796135584000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "ONU acusa a Israel de crímenes de guerra en Líbano",
+   "summary": "Una investigación de la ONU determinó que tanto Israel como Hezbolá pudieron haber actuado de forma ilegal, sugiriendo crímenes de guerra israelíes.",
+   "place": "Beirut, Líbano",
+   "lat": 33.8938,
+   "lon": 35.5018,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
@@ -32,6 +80,22 @@
    "affected": 100,
    "loss": null,
    "ai": null
+  },
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Tech",
+   "t": 1796129066000,
+   "cat": "Ciber",
+   "sev": 3,
+   "title": "Canadá advierte sobre amenazas cibernéticas potenciadas por IA",
+   "summary": "Ottawa emitió una alerta por actividad no autorizada en sistemas gubernamentales derivada de amenazas cibernéticas habilitadas por inteligencia artificial.",
+   "place": "Ottawa, Canadá",
+   "lat": 45.4215,
+   "lon": -75.6972,
+   "affected": null,
+   "loss": null,
+   "ai": "El gobierno canadiense detectó actividad cibernética maliciosa impulsada o habilitada por herramientas de inteligencia artificial."
   },
   {
    "id": "JhdHRhY2suaHRtbA",
@@ -688,86 +752,6 @@
    "affected": 70,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795965189000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Brote histórico de ébola en la República Democrática del Congo supera 6.000 muertes",
-   "summary": "El brote de ébola más grave en la historia de la RDC supera las 6.000 muertes, agravado por conflictos armados y fallas sanitarias.",
-   "place": "Kinshasa, RDC",
-   "lat": -4.4419,
-   "lon": 15.2663,
-   "affected": 6000,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jdWxvc2lzLmh0bWw",
-   "url": "https://www.nytimes.com/video/world/africa/100000011274986/how-demand-for-gold-is-fueling-tuberculosis.html",
-   "source": "NYT",
-   "t": 1795964741000,
-   "cat": "Desastre",
-   "sev": 2,
-   "title": "Fiebre del oro impulsa brotes de tuberculosis en minas de Madagascar",
-   "summary": "La creciente demanda de oro genera un auge de minas ilegales que provoca un brote de tuberculosis entre los mineros en Madagascar.",
-   "place": "Madagascar",
-   "lat": -18.766947,
-   "lon": 46.869107,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "MtbWV4aWNvLTEwLw",
-   "url": "https://cedarnews.net/newstasks/1212061/m4-1-earthquake-strikes-near-off-coast-of-chiapas-mexico-10/",
-   "source": "cedarnews.net",
-   "t": 1795963500000,
-   "cat": "Desastre",
-   "sev": 2,
-   "title": "Terremoto de magnitud 4.1 sacude la costa de Chiapas, México",
-   "summary": "Un sismo de magnitud 4.1 se registró cerca de la costa del estado de Chiapas, afectando a la región local sin reportes inmediatos de daños graves.",
-   "place": "Chiapas, México",
-   "lat": 15.5,
-   "lon": -93,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "1M2UxNDk2Lmh0bWw",
-   "url": "https://www.stcatharinesstandard.ca/news/world/united-states/a-5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-of-injuries/article_d8cf4965-e245-5391-823f-a308353e1496.html",
-   "source": "stcatharinesstandard.ca",
-   "t": 1795963500000,
-   "cat": "Desastre",
-   "sev": 2,
-   "title": "Sismo de magnitud 5 sacude California",
-   "summary": "Un sismo de magnitud 5 sacudió el estado de California, según informó el Servicio Geológico de Estados Unidos (USGS), sin informes inmediatos de heridos.",
-   "place": "California, EE. UU.",
-   "lat": 36.7783,
-   "lon": -119.4179,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795963204000,
-   "cat": "Finanzas",
-   "sev": 3,
-   "title": "La economía de Francia entra en recesión con una contracción del 0,2 por ciento",
-   "summary": "La oficina nacional de estadística francesa informó que la economía se contrajo un 0,2%, llevando al país a una recesión.",
-   "place": "París, Francia",
-   "lat": 48.8566,
-   "lon": 2.3522,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -808,7 +792,7 @@
     "place": "Pekín, China",
     "lat": 39.9042,
     "lon": 116.4074,
-    "t": 1796134909814
+    "t": 1796142477260
    }
   },
   {
@@ -997,7 +981,7 @@
     "place": "Pekín, China",
     "lat": 39.9042,
     "lon": 116.4074,
-    "t": 1796134909814
+    "t": 1796142477260
    }
   },
   {
