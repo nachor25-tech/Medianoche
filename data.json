@@ -1,6 +1,22 @@
 {
- "updated": 1796085771249,
+ "updated": 1796093735223,
  "events": [
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796091815000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Estonia cierra su frontera con Rusia",
+   "summary": "Estonia ha cerrado los cinco pasos fronterizos con Rusia, interrumpiendo una de las pocas rutas terrestres disponibles para los ciudadanos rusos.",
+   "place": "Tallin, Estonia",
+   "lat": 59.437,
+   "lon": 24.7536,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Nfc291cmNlPXJzcw",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
@@ -704,38 +720,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1795919285000,
-   "cat": "Infraestructura",
-   "sev": 2,
-   "title": "Google frena construcción ilegal de centro de datos de IA en Bélgica",
-   "summary": "Google suspendió las obras de su centro de datos debido a un conflicto legal generado por crecientes preocupaciones ambientales.",
-   "place": "Bélgica",
-   "lat": 50.8503,
-   "lon": 4.3517,
-   "affected": null,
-   "loss": null,
-   "ai": "El centro de datos está diseñado específicamente para albergar infraestructura de inteligencia artificial."
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795916877000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Policía incendiado durante protestas estudiantiles en Albania",
-   "summary": "Manifestantes estudiantiles anti gubernamentales se enfrentaron a la policía y un oficial fue prendido fuego en Tirana.",
-   "place": "Tirana, Albania",
-   "lat": 41.3275,
-   "lon": 19.8187,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -773,10 +757,10 @@
    },
    "live": null,
    "news": {
-    "place": "Beijing, China",
+    "place": "Pekín, China",
     "lat": 39.9042,
     "lon": 116.4074,
-    "t": 1796085771249
+    "t": 1796093735223
    }
   },
   {
@@ -962,10 +946,10 @@
    },
    "live": null,
    "news": {
-    "place": "Pyongyang, Corea del Norte",
-    "lat": 39.0392,
-    "lon": 125.7625,
-    "t": 1796085771249
+    "place": "Pekín, China",
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "t": 1796093735223
    }
   },
   {
