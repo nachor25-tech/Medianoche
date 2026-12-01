@@ -1,5 +1,5 @@
 {
- "updated": 1796109099728,
+ "updated": 1796119075545,
  "events": [
   {
    "id": "hlcm4tbWV4aWNvLw",
@@ -752,70 +752,6 @@
    "affected": 3,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "ib3J0LWxhbmRpbmc",
-   "url": "https://www.omanobserver.om/article/1200374/world/asia/earthquake-in-la-forces-plane-to-abort-landing",
-   "source": "omanobserver.om",
-   "t": 1795937400000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Terremoto en Los Ángeles",
-   "summary": "Un sismo de magnitud 5 sacudió el área de Los Ángeles y obligó a abortar el aterrizaje de un avión.",
-   "place": "Los Ángeles, Estados Unidos",
-   "lat": 34.0522,
-   "lon": -118.2437,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "QzVTVFQjRUSlZFLw",
-   "url": "https://www.wsbradio.com/news/world/doctors-without/YCFBEM35QY4HVBP43U5EB4TJVE/",
-   "source": "wsbradio.com",
-   "t": 1795937400000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataque israelí mata a personal de Médicos Sin Fronteras en Gaza",
-   "summary": "Médicos Sin Fronteras condenó un ataque israelí que dejó dos de sus trabajadores muertos en Gaza.",
-   "place": "Gaza, Territorios Palestinos",
-   "lat": 31.5017,
-   "lon": 34.4668,
-   "affected": 2,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y3liZXJhdHRhY2sv",
-   "url": "https://jowhar.com/uk-pensions-agency-confirms-it-was-hit-by-a-targeted-cyberattack/",
-   "source": "jowhar.com",
-   "t": 1795936500000,
-   "cat": "Ciber",
-   "sev": 3,
-   "title": "Agencia de pensiones del Reino Unido sufre ciberataque",
-   "summary": "La agencia de pensiones del Reino Unido confirmó que fue blanco de un ciberataque dirigido.",
-   "place": "Londres, Reino Unido",
-   "lat": 51.5074,
-   "lon": -0.1278,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "c3Rlcm4tcmVnaW9u",
-   "url": "https://english.aawsat.com/gulf/5346833-saudi-arabia-downs-houthi-missiles-headed-towards-riyadh-eastern-region",
-   "source": "english.aawsat.com",
-   "t": 1795936500000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Arabia Saudita intercepta misiles hutíes",
-   "summary": "Las defensas de Arabia Saudita derribaron misiles dirigidos hacia Riad y la región Oriental.",
-   "place": "Riad, Arabia Saudita",
-   "lat": 24.7136,
-   "lon": 46.6753,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -856,7 +792,7 @@
     "place": "Beijing, China",
     "lat": 39.9042,
     "lon": 116.4074,
-    "t": 1796109099728
+    "t": 1796119075545
    }
   },
   {
@@ -1045,7 +981,7 @@
     "place": "Beijing, China",
     "lat": 39.9042,
     "lon": 116.4074,
-    "t": 1796109099728
+    "t": 1796119075545
    }
   },
   {
