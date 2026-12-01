@@ -1,6 +1,86 @@
 {
- "updated": 1796157586368,
+ "updated": 1796163610721,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796159426000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Jensen Huang declara ante el Congreso de EE. UU.",
+   "summary": "El CEO de Nvidia compareció en el Capitolio para responder preguntas de comités del Congreso sobre acusaciones de filtración de información sensible a una presunta espía china.",
+   "place": "Washington D. C., Estados Unidos",
+   "lat": 38.8951,
+   "lon": -77.0364,
+   "affected": null,
+   "loss": null,
+   "ai": "El director ejecutivo de una empresa líder en semiconductores para inteligencia artificial testifica por cuestiones de seguridad nacional."
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/1/paraguays-former-first-lady-arrested-over-ueno-bank-scandal?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796158475000,
+   "cat": "Finanzas",
+   "sev": 3,
+   "title": "Detienen a ex primera dama de Paraguay por escándalo bancario",
+   "summary": "Leticia Ocampos Villate fue arrestada junto con decenas de personas en el marco de la investigación por el escándalo del Banco Ueno.",
+   "place": "Asunción, Paraguay",
+   "lat": -25.2637,
+   "lon": -57.5759,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/heavy-rain-pummels-california-in-us-as-millions-face-flood-risk?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796158177000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Fuertes lluvias y riesgo de inundaciones en California",
+   "summary": "Una tormenta impulsada por El Niño azota el estado estadounidense con precipitaciones intensas y amenazas de inundaciones repentinas para millones de personas.",
+   "place": "California, Estados Unidos",
+   "lat": 36.7783,
+   "lon": -119.4179,
+   "affected": 1000000,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/protests-erupt-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796154943000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Protestas en Beirut por caso de explosivos de Hezbollah",
+   "summary": "Simpatizantes de Hezbollah quemaron neumáticos y bloquearon calles en la capital libanesa tras desatarse protestas por una investigación.",
+   "place": "Beirut, Líbano",
+   "lat": 33.8938,
+   "lon": 35.5018,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "ZWN1YWRvci5odG1s",
+   "url": "https://www.nytimes.com/2026/12/01/world/americas/us-boat-strikes-conquista-2-ecuador.html",
+   "source": "NYT",
+   "t": 1796154030000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Fuerzas de EE. UU. destruyen embarcaciones frente a Ecuador",
+   "summary": "El ejército estadounidense bombardeó ocho grandes barcos pesqueros frente a las costas de Ecuador bajo el argumento de que abastecían a lanchas de narcotráfico.",
+   "place": "Manta, Ecuador",
+   "lat": -0.9676,
+   "lon": -80.7089,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "aW9sZW5jZS5odG1s",
    "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
@@ -30,6 +110,22 @@
    "lat": 33.8938,
    "lon": 35.5018,
    "affected": 1,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/al-jazeera-visits-tehran-market-as-currency-hits-record-low?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796146211000,
+   "cat": "Finanzas",
+   "sev": 3,
+   "title": "La moneda de Irán cae a un mínimo histórico",
+   "summary": "La divisa iraní se desplomó hasta los 3 millones por dólar en medio de la persistente presión económica y el aislamiento internacional.",
+   "place": "Teherán, Irán",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "affected": null,
    "loss": null,
    "ai": null
   },
@@ -704,22 +800,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1795987549000,
-   "cat": "Infraestructura",
-   "sev": 4,
-   "title": "Ataques de hutíes a instalaciones de gas saudíes y puerto de Yeda",
-   "summary": "Fuerzas hutíes atacaron instalaciones de gas en Arabia Saudita y el puerto de Yeda, intensificando el conflicto regional y afectando infraestructura energética.",
-   "place": "Yeda, Arabia Saudita",
-   "lat": 21.5433,
-   "lon": 39.1728,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -743,7 +823,7 @@
     "place": "Washington D. C., Estados Unidos",
     "lat": 38.8951,
     "lon": -77.0364,
-    "t": 1796070419104
+    "t": 1796163610721
    }
   },
   {
@@ -777,7 +857,7 @@
     "place": "Moscú, Rusia",
     "lat": 55.7558,
     "lon": 37.6173,
-    "t": 1796157586368
+    "t": 1796163610721
    }
   },
   {
@@ -794,7 +874,7 @@
     "place": "Nueva Delhi, India",
     "lat": 28.6139,
     "lon": 77.209,
-    "t": 1796070419104
+    "t": 1796163610721
    }
   },
   {
