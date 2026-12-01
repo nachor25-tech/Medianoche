@@ -1,6 +1,70 @@
 {
- "updated": 1796119075545,
+ "updated": 1796127056522,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/israeli-settlers-set-fire-to-three-churches-in-west-bank?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796126420000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Colonos israelíes queman iglesias y mezquita en Cisjordania",
+   "summary": "Colonos israelíes atacaron a un pastor y prendieron fuego a tres iglesias y una mezquita en la Cisjordania ocupada.",
+   "place": "Cisjordania",
+   "lat": 31.9522,
+   "lon": 35.2332,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796124589000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Miles huyen a Burundi por avance de rebeldes en RD Congo",
+   "summary": "Miles de personas cruzan a Burundi ante el avance militar de una alianza rebelde liderada por el ex presidente Joseph Kabila en la República Democrática del Congo.",
+   "place": "Burundi",
+   "lat": -3.3731,
+   "lon": 29.9189,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796123745000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataques rusos matan a cuatro personas en Kiev",
+   "summary": "Ataques diurnos rusos impactan la capital de Ucrania, dejando cuatro muertos tras la alerta máxima ordenada por el presidente Zelenski.",
+   "place": "Kiev, Ucrania",
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "affected": 4,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796116650000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "ONU acusa a Israel de crímenes de guerra en Líbano",
+   "summary": "Un informe de la ONU detalla violaciones graves, incluyendo asesinatos intencionales y desapariciones forzadas cometidas por Israel en Líbano.",
+   "place": "Líbano",
+   "lat": 33.8547,
+   "lon": 35.8623,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "hlcm4tbWV4aWNvLw",
    "url": "https://www.staradvertiser.com/2026/11/30/photo-gallery/earthquake-hits-southern-mexico/",
@@ -720,38 +784,6 @@
    "affected": 2,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/fireworks-hit-crowd-in-myanmar-balloon-festival-malfunction?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795952649000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Falla pirotécnica en festival de globos en Birmania hiere a la multitud",
-   "summary": "Fuegos artificiales lanzados desde un globo aerostático impactaron directamente contra la multitud durante un festival en Birmania.",
-   "place": "Taunggyi, Birmania",
-   "lat": 20.7833,
-   "lon": 97.0333,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795949438000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataques rusos en Ucrania matan a tres personas",
-   "summary": "Bombardeos aéreos rusos impactaron el centro de la ciudad de Zaporiyia, matando a tres personas, mientras Moscú reclama la captura de una aldea.",
-   "place": "Zaporiyia, Ucrania",
-   "lat": 47.8388,
-   "lon": 35.1396,
-   "affected": 3,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -792,7 +824,7 @@
     "place": "Beijing, China",
     "lat": 39.9042,
     "lon": 116.4074,
-    "t": 1796119075545
+    "t": 1796127056522
    }
   },
   {
@@ -981,7 +1013,7 @@
     "place": "Beijing, China",
     "lat": 39.9042,
     "lon": 116.4074,
-    "t": 1796119075545
+    "t": 1796127056522
    }
   },
   {
