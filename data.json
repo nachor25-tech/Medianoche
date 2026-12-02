@@ -1,6 +1,22 @@
 {
- "updated": 1796178493737,
+ "updated": 1796186548520,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796178562000,
+   "cat": "Ciber",
+   "sev": 4,
+   "title": "Canadá revela filtración de 125.000 archivos globales por ciberataques",
+   "summary": "Funcionarios confirmaron una brecha masiva de seguridad atribuida a actores maliciosos que utilizaron herramientas impulsadas por IA. Afecta la seguridad de los datos diplomáticos de Canadá.",
+   "place": "Ottawa, Canadá",
+   "lat": 45.4215,
+   "lon": -75.6972,
+   "affected": 125000,
+   "loss": null,
+   "ai": "Los actores maliciosos utilizaron herramientas impulsadas por inteligencia artificial para llevar a cabo el ciberataque."
+  },
   {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/lebanese-soldier-killed-during-hezbollah-protests?traffic_source=rss",
@@ -832,38 +848,6 @@
    "affected": 14,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796011060000,
-   "cat": "Transporte",
-   "sev": 4,
-   "title": "Tres petroleros chocan contra minas en el estrecho de Ormuz",
-   "summary": "Tres petroleros chocaron contra minas en el estrecho de Ormuz, aumentando la tensión en la ruta marítima clave para el suministro energético mundial.",
-   "place": "Estrecho de Ormuz",
-   "lat": 26.5667,
-   "lon": 56.25,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/robot-dogs-join-the-fight-against-haitian-gangs?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796010168000,
-   "cat": "Infraestructura",
-   "sev": 3,
-   "title": "Perros robot participan en redadas contra pandillas en Haití",
-   "summary": "Fuerzas de El Salvador utilizaron perros robot durante una operación de seguridad contra bandas armadas en Haití.",
-   "place": "Puerto Príncipe, Haití",
-   "lat": 18.5944,
-   "lon": -72.3074,
-   "affected": null,
-   "loss": null,
-   "ai": "Se utilizan perros robot equipados con tecnología avanzada para operaciones militares y policiales urbanas."
   }
  ],
  "leaders": [
