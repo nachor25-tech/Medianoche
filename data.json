@@ -1,6 +1,22 @@
 {
- "updated": 1796163610721,
+ "updated": 1796170128619,
  "events": [
+  {
+   "id": "zZW5lZ2FsLmh0bWw",
+   "url": "https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html",
+   "source": "NYT",
+   "t": 1796169252000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Naufragio de migrantes en Mauritania deja al menos 100 muertos",
+   "summary": "Una embarcación que transportaba a cientos de migrantes zozobró frente a la costa de Mauritania, causando la muerte de al menos 100 personas que intentaban llegar a Europa.",
+   "place": "Nouakchott, Mauritania",
+   "lat": 18.0735,
+   "lon": -15.9582,
+   "affected": 100,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
@@ -16,6 +32,22 @@
    "affected": null,
    "loss": null,
    "ai": "El director ejecutivo de una empresa líder en semiconductores para inteligencia artificial testifica por cuestiones de seguridad nacional."
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/nvidia-ceo-tells-congress-he-did-nothing-wrong?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796159317000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "CEO de Nvidia declara ante el Congreso de EE. UU.",
+   "summary": "Jensen Huang niega haber cometido irregularidades tras acusaciones de violación a la seguridad nacional ante legisladores estadounidenses.",
+   "place": "Washington, D.C., Estados Unidos",
+   "lat": 38.8951,
+   "lon": -77.0364,
+   "affected": null,
+   "loss": null,
+   "ai": null
   },
   {
    "id": "jX3NvdXJjZT1yc3M",
@@ -110,6 +142,22 @@
    "lat": 33.8938,
    "lon": 35.5018,
    "affected": 1,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/pastors-defiant-message-after-israeli-settlers-attack-his-church?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796148979000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Colonos israelíes incendian iglesia palestina en Cisjordania",
+   "summary": "Un grupo de colonos israelíes atacó y prendió fuego a una iglesia palestina, generando la respuesta desafiante de su pastor.",
+   "place": "Cisjordania",
+   "lat": 31.9522,
+   "lon": 35.2332,
+   "affected": null,
    "loss": null,
    "ai": null
   },
@@ -768,38 +816,6 @@
    "affected": null,
    "loss": null,
    "ai": "Se utilizan perros robot equipados con tecnología avanzada para operaciones militares y policiales urbanas."
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795996954000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Israel aprueba el ingreso piloto de fuerza extranjera en Gaza",
-   "summary": "El gabinete israelí autorizó el ingreso del primer contingente de una fuerza de estabilización internacional respaldada por EE. UU. para desarmar a Hamás en Gaza.",
-   "place": "Gaza, Territorios Palestinos",
-   "lat": 31.5,
-   "lon": 34.4667,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1795996800000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataques en Yemen y estancamiento en conversaciones entre Irán y EE. UU.",
-   "summary": "Teherán reporta falta de avances en las negociaciones indirectas con EE. UU. mientras continúan los ataques en Ras Isa, Yemen.",
-   "place": "Ras Isa, Yemen",
-   "lat": 15.2,
-   "lon": 42.6,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -1095,10 +1111,10 @@
    },
    "live": null,
    "news": {
-    "place": "Washington D.C., Estados Unidos",
-    "lat": 38.8899,
-    "lon": -77.009,
-    "t": 1796149634322
+    "place": "Washington, D.C., Estados Unidos",
+    "lat": 38.8951,
+    "lon": -77.0364,
+    "t": 1796170128619
    }
   },
   {
