@@ -1,6 +1,86 @@
 {
- "updated": 1796212212369,
+ "updated": 1796219915419,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Tech",
+   "t": 1796217016000,
+   "cat": "Ciber",
+   "sev": 4,
+   "title": "Universal Credit vuelve a operar tras ciberataque en Reino Unido",
+   "summary": "Un ciberataque dejó sin servicios en línea al sistema Universal Credit del DWP durante seis días, afectando a millones de usuarios.",
+   "place": "Londres, Reino Unido",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/floods-in-gaza-leave-families-facing-harsh-tent-conditions?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796216423000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Inundaciones en campamentos de desplazados en Gaza por tormentas",
+   "summary": "Fuertes lluvias provocaron inundaciones severas en tiendas de campaña de palestinos desplazados en Gaza, empeorando su situación humanitaria.",
+   "place": "Gaza, Palestina",
+   "lat": 31.5288,
+   "lon": 34.4608,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "tcmVzY3VlLmh0bWw",
+   "url": "https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html",
+   "source": "NYT",
+   "t": 1796211825000,
+   "cat": "Transporte",
+   "sev": 3,
+   "title": "Naufragio de barco pesquero en Islandia deja tres muertos",
+   "summary": "Tres personas murieron tras el hundimiento de un barco pesquero en aguas turbulentas del Atlántico Norte en el peor desastre marítimo de Islandia en 15 años.",
+   "place": "Reikiavik, Islandia",
+   "lat": 64.1466,
+   "lon": -21.9426,
+   "affected": 3,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796210800000,
+   "cat": "Desastre",
+   "sev": 2,
+   "title": "Incendio en centro de migrantes en República Centroafricana",
+   "summary": "Varias personas resultaron heridas en un incendio registrado en una instalación que albergaba a migrantes deportados desde Estados Unidos.",
+   "place": "Bangui, República Centroafricana",
+   "lat": 4.3947,
+   "lon": 18.5582,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796208708000,
+   "cat": "IA",
+   "sev": 3,
+   "title": "Legisladores de EE. UU. interrogan al CEO de Nvidia por espionaje",
+   "summary": "Jensen Huang fue cuestionado en el Congreso durante 12 horas sobre los eventos relacionados con un escándalo de espionaje en China y su gestión.",
+   "place": "Washington D.C., Estados Unidos",
+   "lat": 38.8951,
+   "lon": -77.0364,
+   "affected": null,
+   "loss": null,
+   "ai": "El director ejecutivo de Nvidia testificó ante el Congreso de EE. UU. en medio de tensiones globales sobre el acceso a la tecnología de chips y semiconductores avanzados."
+  },
   {
    "id": "Nfc291cmNlPXJzcw",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/deadly-floods-across-southern-california-and-northern-mexico?traffic_source=rss",
@@ -880,38 +960,6 @@
    "affected": 12,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796042713000,
-   "cat": "Ciber",
-   "sev": 3,
-   "title": "Ghana limita retiros bancarios por ciberataque",
-   "summary": "Un ciberataque afectó al sistema financiero de Ghana, interrumpiendo los pagos digitales y obligando a limitar los retiros bancarios. Afecta a los usuarios de la banca nacional.",
-   "place": "Acra, Ghana",
-   "lat": 5.6037,
-   "lon": -0.187,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796040549000,
-   "cat": "Desastre",
-   "sev": 2,
-   "title": "Turista rusa muere en ataque de hipopótamo en Sudáfrica",
-   "summary": "Una turista rusa falleció tras ser atacada por un hipopótamo en Sudáfrica, presenciado por su esposo que resultó ileso.",
-   "place": "Sudáfrica",
-   "lat": -30.5595,
-   "lon": 22.9375,
-   "affected": 1,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -1207,10 +1255,10 @@
    },
    "live": null,
    "news": {
-    "place": "Washington D. C., Estados Unidos",
+    "place": "Washington D.C., Estados Unidos",
     "lat": 38.8951,
     "lon": -77.0364,
-    "t": 1796203807055
+    "t": 1796219915419
    }
   },
   {
