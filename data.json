@@ -1,5 +1,5 @@
 {
- "updated": 1796203807055,
+ "updated": 1796212212369,
  "events": [
   {
    "id": "Nfc291cmNlPXJzcw",
@@ -910,54 +910,6 @@
    "lat": -30.5595,
    "lon": 22.9375,
    "affected": 1,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796035062000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Más de 100 réplicas tras terremoto en Los Ángeles",
-   "summary": "Se han registrado más de 100 réplicas tras el sismo en Los Ángeles, afectando a los residentes locales.",
-   "place": "Los Angeles, Estados Unidos",
-   "lat": 34.0522,
-   "lon": -118.2437,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796033549000,
-   "cat": "Transporte",
-   "sev": 3,
-   "title": "Accidente de autobús en Birmania deja 24 muertos",
-   "summary": "Un autobús que transportaba estudiantes y personal escolar se desvió de una carretera de montaña y cayó por un barranco, matando a 24 personas en su regreso a Mandalay.",
-   "place": "Mandalay, Birmania",
-   "lat": 21.9588,
-   "lon": 96.0891,
-   "affected": 24,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796032329000,
-   "cat": "Desastre",
-   "sev": 2,
-   "title": "Potente terremoto en Alaska genera alerta de tsunami",
-   "summary": "Un sismo en el mar de Bering activó una alerta breve de tsunami para la cadena de las islas Aleutianas, afectando a varios miles de residentes.",
-   "place": "Islas Aleutianas, Estados Unidos",
-   "lat": 52.8711,
-   "lon": -173.175,
-   "affected": null,
    "loss": null,
    "ai": null
   }
