@@ -1,6 +1,54 @@
 {
- "updated": 1796186548520,
+ "updated": 1796194435274,
  "events": [
+  {
+   "id": "hbGlmb3JuaWEtMi8",
+   "url": "https://kesq.com/news/national-world/cnn-national/2026/12/01/flash-flood-warnings-issued-as-powerful-storm-hits-california-2/",
+   "source": "kesq.com",
+   "t": 1796193000000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Tormenta y riesgo de inundaciones en California",
+   "summary": "Una potente tormenta en California genera advertencias por inundaciones repentinas y riesgos para los residentes.",
+   "place": "California, EE. UU.",
+   "lat": 36.7783,
+   "lon": -119.4179,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Vycy1pbi15ZW1lbg",
+   "url": "https://tribune.com.pk/story/2643470/saudi-led-coalition-says-it-destroyed-two-ballistic-missile-launchers-in-yemen",
+   "source": "tribune.com.pk",
+   "t": 1796193000000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Coalición liderada por Arabia Saudita destruye lanzadores en Yemen",
+   "summary": "La coalición destruyó dos lanzadores de misiles balísticos en territorio yemení, en medio del conflicto regional.",
+   "place": "Yemen",
+   "lat": 15.5527,
+   "lon": 48.5164,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "1CZWlqaW5nLmh0bQ",
+   "url": "https://www.inewsgr.com/184/China-Linked-Hackers-Breached-Greeces-Foreign-Ministry-Cyber-Chief-Says-Testing-Athens-Ties-With-Beijing.htm",
+   "source": "inewsgr.com",
+   "t": 1796193000000,
+   "cat": "Ciber",
+   "sev": 4,
+   "title": "Hackers vinculados a China vulneran la Cancillería de Grecia",
+   "summary": "El jefe de ciberseguridad confirmó una brecha de seguridad en el Ministerio de Relaciones Exteriores de Grecia por parte de atacantes chinos.",
+   "place": "Atenas, Grecia",
+   "lat": 37.9838,
+   "lon": 23.7275,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks?traffic_source=rss",
@@ -830,22 +878,6 @@
    "lat": 52.8711,
    "lon": -173.175,
    "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796020174000,
-   "cat": "Geopolítica",
-   "sev": 2,
-   "title": "Chile arresta a 14 atletas franceses por desecrar sitio arqueológico",
-   "summary": "Catorce atletas franceses fueron arrestados en el desierto de Atacama por presuntamente dañar el Geoglifo Gigante de Atacama.",
-   "place": "Desierto de Atacama, Chile",
-   "lat": -23.8634,
-   "lon": -69.1328,
-   "affected": 14,
    "loss": null,
    "ai": null
   }
