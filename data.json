@@ -1,6 +1,22 @@
 {
- "updated": 1796267268456,
+ "updated": 1796275602282,
  "events": [
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796273692000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Abogado de Nvidia contradice a CEO en el Congreso de EE. UU.",
+   "summary": "El abogado principal de Nvidia, Tim Teter, declaró ante legisladores estadounidenses en medio del escrutinio sobre las exportaciones de chips a China.",
+   "place": "Washington D. C., Estados Unidos",
+   "lat": 38.8951,
+   "lon": -77.0364,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
@@ -942,22 +958,6 @@
    "lat": 50.4501,
    "lon": 30.5234,
    "affected": 55,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/1/intolerable-settler-attacks-on-west-bank-churches-prompt-condemnations?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796139227000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Colonos israelíes queman iglesias en Cisjordania",
-   "summary": "Colonos israelíes incendiaron y vandalizaron iglesias en Cisjordania en ataques calificados de terrorismo por diplomáticos internacionales.",
-   "place": "Cisjordania",
-   "lat": 31.9522,
-   "lon": 35.2332,
-   "affected": null,
    "loss": null,
    "ai": null
   }
