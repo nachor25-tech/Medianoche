@@ -1,6 +1,22 @@
 {
- "updated": 1796294282080,
+ "updated": 1796302929665,
  "events": [
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/live-nvidia-ceo-jensen-huang-faces-us-senate-hearing-over-china-ties?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796299200000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Jensen Huang de Nvidia enfrenta al Senado de EE. UU. por sus lazos con China",
+   "summary": "El director ejecutivo de Nvidia comparece ante el Comité Bancario del Senado de EE. UU., donde es interrogado por legisladores de ambos partidos sobre los vínculos comerciales de la empresa con China.",
+   "place": "Washington D. C., Estados Unidos",
+   "lat": 38.8951,
+   "lon": -77.0364,
+   "affected": null,
+   "loss": null,
+   "ai": "La comparecencia pone de relieve el papel central de Nvidia y la inteligencia artificial en la economía estadounidense y la seguridad nacional."
+  },
   {
    "id": "Nfc291cmNlPXJzcw",
    "url": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss",
@@ -944,22 +960,6 @@
    "affected": 1000000,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/protests-erupt-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796154943000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Protestas en Beirut por caso de explosivos de Hezbollah",
-   "summary": "Simpatizantes de Hezbollah quemaron neumáticos y bloquearon calles en la capital libanesa tras desatarse protestas por una investigación.",
-   "place": "Beirut, Líbano",
-   "lat": 33.8938,
-   "lon": 35.5018,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -1258,7 +1258,7 @@
     "place": "Washington D. C., Estados Unidos",
     "lat": 38.8951,
     "lon": -77.0364,
-    "t": 1796257706313
+    "t": 1796302929665
    }
   },
   {
