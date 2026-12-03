@@ -1,6 +1,38 @@
 {
- "updated": 1796302929665,
+ "updated": 1796312698355,
  "events": [
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/four-injured-in-riyadh-after-houthi-missile-intercepted?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796310239000,
+   "cat": "Infraestructura",
+   "sev": 3,
+   "title": "Impacto de misil en Riad",
+   "summary": "Restos de un misil interceptado lanzado por los hutíes impactaron en una torre en Riad, dejando cuatro heridos.",
+   "place": "Riad, Arabia Saudita",
+   "lat": 24.7136,
+   "lon": 46.6753,
+   "affected": 4,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796303718000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataque ruso a centro comercial en Kiev",
+   "summary": "Un ataque con misiles ruso impactó en el techo de un centro comercial en el norte de Kiev, causando cuatro muertes.",
+   "place": "Kiev, Ucrania",
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "affected": 4,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/live-nvidia-ceo-jensen-huang-faces-us-senate-hearing-over-china-ties?traffic_source=rss",
@@ -928,38 +960,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/12/1/paraguays-former-first-lady-arrested-over-ueno-bank-scandal?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796158475000,
-   "cat": "Finanzas",
-   "sev": 3,
-   "title": "Detienen a ex primera dama de Paraguay por escándalo bancario",
-   "summary": "Leticia Ocampos Villate fue arrestada junto con decenas de personas en el marco de la investigación por el escándalo del Banco Ueno.",
-   "place": "Asunción, Paraguay",
-   "lat": -25.2637,
-   "lon": -57.5759,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/heavy-rain-pummels-california-in-us-as-millions-face-flood-risk?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796158177000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Fuertes lluvias y riesgo de inundaciones en California",
-   "summary": "Una tormenta impulsada por El Niño azota el estado estadounidense con precipitaciones intensas y amenazas de inundaciones repentinas para millones de personas.",
-   "place": "California, Estados Unidos",
-   "lat": 36.7783,
-   "lon": -119.4179,
-   "affected": 1000000,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -1034,7 +1034,7 @@
     "place": "Nueva Delhi, India",
     "lat": 28.6139,
     "lon": 77.209,
-    "t": 1796163610721
+    "t": 1796312698355
    }
   },
   {
