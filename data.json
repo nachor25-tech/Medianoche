@@ -1,6 +1,22 @@
 {
- "updated": 1796399190220,
+ "updated": 1796403321787,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/4/woman-accused-of-100m-medicare-fraud-extradited-to-us-from-vietnam?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796400928000,
+   "cat": "Finanzas",
+   "sev": 3,
+   "title": "Extraditan a EE. UU. a mujer acusada de fraude a Medicare por 100 millones",
+   "summary": "Emylee Thai fue extraditada desde Vietnam a Houston para enfrentar cargos federales por un fraude de 100 millones de dólares a Medicare.",
+   "place": "Houston, Estados Unidos",
+   "lat": 29.7604,
+   "lon": -95.3698,
+   "affected": null,
+   "loss": 100000000,
+   "ai": null
+  },
   {
    "id": "jYW1wYWlnbj1yc3M",
    "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
@@ -944,22 +960,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796235770000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataques rusos con drones y misiles en Kiev y Járkov dejan muertos",
-   "summary": "Ataques rusos impactaron la embajada alemana en Kiev y una estación de autobuses en Járkov, causando la muerte de al menos catorce personas.",
-   "place": "Járkov, Ucrania",
-   "lat": 49.9935,
-   "lon": 36.2304,
-   "affected": 14,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -983,7 +983,7 @@
     "place": "Washington D.C., Estados Unidos",
     "lat": 38.8951,
     "lon": -77.0364,
-    "t": 1796327298210
+    "t": 1796403321787
    }
   },
   {
@@ -1258,7 +1258,7 @@
     "place": "Washington D.C., Estados Unidos",
     "lat": 38.8951,
     "lon": -77.0364,
-    "t": 1796355426824
+    "t": 1796403321787
    }
   },
   {
