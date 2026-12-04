@@ -1,6 +1,22 @@
 {
- "updated": 1796421807359,
+ "updated": 1796425652264,
  "events": [
+  {
+   "id": "LWhhdmFuYS5odG1s",
+   "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+   "source": "NYT",
+   "t": 1796424073000,
+   "cat": "Geopolítica",
+   "sev": 2,
+   "title": "Avioneta arroja panfletos antigubernamentales en La Habana",
+   "summary": "Una avioneta sobrevoló la capital cubana arrojando documentos que exigen la caída del gobierno, generando tensiones diplomáticas y de seguridad.",
+   "place": "La Habana, Cuba",
+   "lat": 23.1136,
+   "lon": -82.3666,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/news/2026/12/4/woman-accused-of-100m-medicare-fraud-extradited-to-us-from-vietnam?traffic_source=rss",
