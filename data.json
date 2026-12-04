@@ -1,5 +1,5 @@
 {
- "updated": 1796410677966,
+ "updated": 1796414965345,
  "events": [
   {
    "id": "Y19zb3VyY2U9cnNz",
@@ -912,54 +912,6 @@
    "affected": null,
    "loss": null,
    "ai": "La investigación involucra a Nvidia, fabricante líder de chips y hardware para inteligencia artificial, por sus operaciones tecnológicas y vínculos estratégicos."
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_violence-erupts-amid-indonesias-papua-independence-021226?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796239713000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Disturbios mortales en Papúa, Indonesia",
-   "summary": "Al menos 17 personas murieron en la región de Papúa en medio de tensiones y protestas en torno al aniversario de independencia.",
-   "place": "Papúa, Indonesia",
-   "lat": -4.2699,
-   "lon": 138.0803,
-   "affected": 17,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/2/ex-first-lady-of-paraguay-charged-over-alleged-money-laundering-scheme?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796238602000,
-   "cat": "Finanzas",
-   "sev": 2,
-   "title": "Ex primera dama de Paraguay acusada de blanqueo",
-   "summary": "Fiscales acusan a Leticia Ocampos y a su esposo de desviar 350.000 dólares para la adquisición de una casa de verano.",
-   "place": "Asunción, Paraguay",
-   "lat": -25.2637,
-   "lon": -57.5759,
-   "affected": null,
-   "loss": 350000,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/2/uk-police-arrest-two-on-suspicion-of-aiding-iranian-intelligence?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796238259000,
-   "cat": "Ciber",
-   "sev": 3,
-   "title": "Policía británica arresta a dos personas por ayudar a inteligencia iraní",
-   "summary": "La policía antiterrorista del Reino Unido arrestó a dos sospechosos de colaborar con los servicios de inteligencia de Irán.",
-   "place": "Londres, Reino Unido",
-   "lat": 51.5074,
-   "lon": -0.1278,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
