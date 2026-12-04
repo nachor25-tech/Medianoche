@@ -1,5 +1,5 @@
 {
- "updated": 1796414965345,
+ "updated": 1796418152520,
  "events": [
   {
    "id": "Y19zb3VyY2U9cnNz",
@@ -864,54 +864,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "jYW1wYWlnbj1yc3M",
-   "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796244161000,
-   "cat": "Transporte",
-   "sev": 4,
-   "title": "Cientos de desaparecidos tras naufragio de embarcación frente a Mauritania",
-   "summary": "Una embarcación que zarpó desde Senegal con unas 300 personas a bordo sufrió un naufragio frente a las costas de Mauritania.",
-   "place": "Bargny, Senegal",
-   "lat": 14.6853,
-   "lon": -17.2342,
-   "affected": 300,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/2/suspected-arson-attacks-gut-two-mosques-in-texas?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796243121000,
-   "cat": "Infraestructura",
-   "sev": 3,
-   "title": "Incendio provocado destruye dos mezquitas en Texas",
-   "summary": "Ataques presuntamente provocado destruyeron dos mezquitas en Texas, generando pérdidas estimadas en más de un millón de dólares.",
-   "place": "Texas, Estados Unidos",
-   "lat": 31.9686,
-   "lon": -99.9018,
-   "affected": null,
-   "loss": 1000000,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/economy/2026/12/2/nvidia-ceo-back-on-us-capitol-hill-as-companys-top-lawyer-is-questioned?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796242509000,
-   "cat": "IA",
-   "sev": 3,
-   "title": "Abogados de Nvidia declaran ante el Congreso de EE. UU.",
-   "summary": "El asesor general de Nvidia y directivos comparecen ante comités de la Cámara de Representantes para responder sobre relaciones exteriores y asuntos con China.",
-   "place": "Washington D. C., Estados Unidos",
-   "lat": 38.8951,
-   "lon": -77.0364,
-   "affected": null,
-   "loss": null,
-   "ai": "La investigación involucra a Nvidia, fabricante líder de chips y hardware para inteligencia artificial, por sus operaciones tecnológicas y vínculos estratégicos."
   }
  ],
  "leaders": [
