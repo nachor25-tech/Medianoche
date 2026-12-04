@@ -1,6 +1,22 @@
 {
- "updated": 1796363772181,
+ "updated": 1796368311458,
  "events": [
+  {
+   "id": "1hcmFiaWEuaHRtbA",
+   "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+   "source": "NYT",
+   "t": 1796365721000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Oficiales navales sirios mueren en ejercicio en Arabia Saudita",
+   "summary": "El jefe de la marina siria y otros tres oficiales murieron durante un ejercicio militar en Arabia Saudita, en medio de tensiones regionales con los hutíes.",
+   "place": "Arabia Saudita",
+   "lat": 23.8859,
+   "lon": 45.0792,
+   "affected": 4,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
@@ -942,22 +958,6 @@
    "lat": -33.9249,
    "lon": 18.4241,
    "affected": 122,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/gallery/2026/12/2/photos-thousands-displaced-in-gaza-as-winter-storm-wreaks-havoc?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796222700000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Tormenta invernal e inundaciones afectan campamentos en Gaza",
-   "summary": "Más de 20.000 tiendas de campaña se inundaron en Gaza debido a una fuerte tormenta invernal, agravando la crisis humanitaria de los desplazados.",
-   "place": "Gaza, Territorios Palestinos",
-   "lat": 31.5017,
-   "lon": 34.4668,
-   "affected": 20000,
    "loss": null,
    "ai": null
   }
