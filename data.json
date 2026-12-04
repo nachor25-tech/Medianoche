@@ -1,5 +1,5 @@
 {
- "updated": 1796377986439,
+ "updated": 1796381664931,
  "events": [
   {
    "id": "NhbXBhaWduPXJzcw",
@@ -13,6 +13,22 @@
    "place": "Sarov, Rusia",
    "lat": 54.9333,
    "lon": 43.3167,
+   "affected": 5,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796374496000,
+   "cat": "Infraestructura",
+   "sev": 3,
+   "title": "Incendio en centro nuclear ruso en Sarov deja 5 muertos",
+   "summary": "Un incendio en el centro de investigación nuclear ruso en Sarov provocó la muerte de cinco personas. Los servicios de emergencia informaron que los niveles de radiación se mantienen dentro de la normalidad.",
+   "place": "Sarov, Rusia",
+   "lat": 54.9333,
+   "lon": 43.3333,
    "affected": 5,
    "loss": null,
    "ai": null
@@ -942,22 +958,6 @@
    "lat": -4.2699,
    "lon": 138.0803,
    "affected": 17,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/12/2/roadside-bombing-kills-schoolchildren-in-northwest-pakistan?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796226580000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Bomba caminera en Pakistán mata a cuatro personas, incluidos niños",
-   "summary": "Un artefacto explosivo detonó al paso de un mototaxi con escolares en Bannu, matando a cuatro personas, incluidos tres niños.",
-   "place": "Bannu, Pakistán",
-   "lat": 32.9889,
-   "lon": 70.6056,
-   "affected": 4,
    "loss": null,
    "ai": null
   }
