@@ -1,6 +1,38 @@
 {
- "updated": 1796373675069,
+ "updated": 1796377986439,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796376084000,
+   "cat": "Infraestructura",
+   "sev": 4,
+   "title": "Incidente grave en centro nuclear ruso en Sarov deja muertos",
+   "summary": "Cinco personas murieron en un incidente en una instalación de investigación nuclear en la ciudad cerrada de Sarov. Las autoridades informaron que los niveles de radiación están dentro de la normalidad.",
+   "place": "Sarov, Rusia",
+   "lat": 54.9333,
+   "lon": 43.3167,
+   "affected": 5,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796371069000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Al menos 62 muertos en disturbios separatistas en Papúa, Indonesia",
+   "summary": "La policía de Indonesia reportó la muerte de al menos 62 personas durante enfrentamientos y disturbios desatados tras protestas independentistas en la región de Papúa.",
+   "place": "Papúa, Indonesia",
+   "lat": -4.2699,
+   "lon": 138.0803,
+   "affected": 62,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "1hcmFiaWEuaHRtbA",
    "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
@@ -926,38 +958,6 @@
    "lat": 32.9889,
    "lon": 70.6056,
    "affected": 4,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/several-people-killed-in-russian-strike-on-ukraine-bus-station?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796224309000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataque ruso contra estación de autobuses en Járkov deja muertos",
-   "summary": "Un bombardeo ruso en Járkov dejó al menos seis muertos y doce heridos en una estación de autobuses. Afecta a civiles ucranianos.",
-   "place": "Járkov, Ucrania",
-   "lat": 49.9935,
-   "lon": 36.2304,
-   "affected": 18,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796223233000,
-   "cat": "Finanzas",
-   "sev": 3,
-   "title": "Hallan 122 cuerpos en funeraria de Ciudad del Cabo por fraude",
-   "summary": "La policía de Sudáfrica investiga un fraude en una funeraria tras descubrir 122 cuerpos acumulados. Afecta a las familias de los difuntos.",
-   "place": "Ciudad del Cabo, Sudáfrica",
-   "lat": -33.9249,
-   "lon": 18.4241,
-   "affected": 122,
    "loss": null,
    "ai": null
   }
