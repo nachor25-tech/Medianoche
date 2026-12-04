@@ -1,6 +1,38 @@
 {
- "updated": 1796395452991,
+ "updated": 1796399190220,
  "events": [
+  {
+   "id": "jYW1wYWlnbj1yc3M",
+   "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796393965000,
+   "cat": "Infraestructura",
+   "sev": 4,
+   "title": "Accidente en centro nuclear en Sarov deja 5 muertos",
+   "summary": "Cinco personas murieron tras un accidente en una instalación de investigación nuclear en Sarov, Rusia.",
+   "place": "Sarov, Rusia",
+   "lat": 54.9333,
+   "lon": 43.3333,
+   "affected": 5,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796387920000,
+   "cat": "Geopolítica",
+   "sev": 2,
+   "title": "Ataque con granada hiere a soldados libaneses",
+   "summary": "Un ataque con granada dejó heridos a soldados libaneses en medio de protestas y crecientes tensiones con Hezbolá.",
+   "place": "Beirut, Líbano",
+   "lat": 33.8938,
+   "lon": 35.5018,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "51Y2xlYXIuaHRtbA",
    "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
@@ -928,38 +960,6 @@
    "affected": 14,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/2/us-carmaker-ford-recalls-nearly-800000-suvs-over-carbon-monoxide-risk?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796233081000,
-   "cat": "Infraestructura",
-   "sev": 3,
-   "title": "Ford llama a revisión casi 800.000 SUVs por riesgo de monóxido de carbono",
-   "summary": "La automotriz estadounidense llama a revisión modelos Bronco Sport y Escape debido a un defecto vinculado con dos muertes.",
-   "place": "Dearborn, Estados Unidos",
-   "lat": 42.3223,
-   "lon": -83.1763,
-   "affected": 800000,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796231856000,
-   "cat": "Finanzas",
-   "sev": 3,
-   "title": "Ex primera dama de Paraguay es acusada de blanqueo de capitales",
-   "summary": "Leticia Ocampos fue imputada tras el colapso del banco Ueno que desencadenó una crisis financiera en el país.",
-   "place": "Asunción, Paraguay",
-   "lat": -25.2637,
-   "lon": -57.5759,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -973,9 +973,9 @@
     "lon": -77.04
    },
    "live": {
-    "lat": 39.093005,
-    "lon": -80.368977,
-    "t": 1796395452991,
+    "lat": 40.226609,
+    "lon": -90.528898,
+    "t": 1796399190220,
     "status": "vuelo",
     "callsign": ""
    },
