@@ -1,5 +1,5 @@
 {
- "updated": 1796446585015,
+ "updated": 1796450173892,
  "events": [
   {
    "id": "jX3NvdXJjZT1yc3M",
@@ -798,22 +798,6 @@
    "lat": 27.7172,
    "lon": 85.324,
    "affected": 4000,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jYW1wYWlnbj1yc3M",
-   "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796274707000,
-   "cat": "Infraestructura",
-   "sev": 4,
-   "title": "Ataque con dron ruso golpea el centro de Kiev",
-   "summary": "Un ataque con drones rusos impactó cerca de la Ópera de Kiev, dañando infraestructura civil en el centro de la capital ucraniana.",
-   "place": "Kiev, Ucrania",
-   "lat": 50.4501,
-   "lon": 30.5234,
-   "affected": null,
    "loss": null,
    "ai": null
   }
