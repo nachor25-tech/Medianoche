@@ -1,6 +1,22 @@
 {
- "updated": 1796459079515,
+ "updated": 1796462717016,
  "events": [
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-st-louis-warehouse-in-us?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796455908000,
+   "cat": "Infraestructura",
+   "sev": 3,
+   "title": "Incendio masivo destruye almacén en St. Louis, EE. UU.",
+   "summary": "Un gran incendio afectó a un depósito en la ciudad de St. Louis, generando daños materiales significativos.",
+   "place": "St. Louis, Estados Unidos",
+   "lat": 38.627,
+   "lon": -90.1994,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
@@ -784,38 +800,6 @@
    "affected": null,
    "loss": null,
    "ai": "La llamada se debe a la necesidad de proteger los sistemas frente a los riesgos de seguridad impulsados por la inteligencia artificial."
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796287793000,
-   "cat": "IA",
-   "sev": 3,
-   "title": "Jensen Huang de Nvidia enfrenta al Senado de EE. UU.",
-   "summary": "El CEO de Nvidia comparece ante el Senado estadounidense para responder sobre ventas de chips a China, seguridad nacional y la carrera de IA.",
-   "place": "Washington D. C., EE. UU.",
-   "lat": 38.9072,
-   "lon": -77.0369,
-   "affected": null,
-   "loss": null,
-   "ai": "El suceso gira en torno al rol de Nvidia y la dependencia de la economía global en el mercado de chips para inteligencia artificial."
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796287350000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataques rusos con misiles golpean un centro comercial en Kiev",
-   "summary": "Una intensa ola de ataques rusos con drones y misiles abrumó las defensas aéreas y causó víctimas en Kiev.",
-   "place": "Kiev, Ucrania",
-   "lat": 50.4501,
-   "lon": 30.5234,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -839,7 +823,7 @@
     "place": "Washington D.C., Estados Unidos",
     "lat": 38.8951,
     "lon": -77.0364,
-    "t": 1796454164471
+    "t": 1796462717016
    }
   },
   {
