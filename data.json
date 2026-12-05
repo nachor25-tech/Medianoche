@@ -1,5 +1,5 @@
 {
- "updated": 1796434904418,
+ "updated": 1796438793882,
  "events": [
   {
    "id": "NrLW1pbmUuaHRtbA",
@@ -82,6 +82,22 @@
    "ai": null
   },
   {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796418882000,
+   "cat": "Finanzas",
+   "sev": 3,
+   "title": "Caída de acciones de Nvidia y mercados de EE. UU. por temores de IA",
+   "summary": "Diversos problemas en el sector tecnológico y de inteligencia artificial provocaron una caída en las acciones de Nvidia y arrastraron a la baja a los mercados bursátiles estadounidenses, afectando a inversionistas globales.",
+   "place": "Nueva York, Estados Unidos",
+   "lat": 40.7128,
+   "lon": -74.006,
+   "affected": null,
+   "loss": null,
+   "ai": "La caída bursátil está impulsada por preocupaciones y tensiones actuales en torno al sector de la inteligencia artificial y su rentabilidad."
+  },
+  {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets?traffic_source=rss",
    "source": "Al Jazeera",
@@ -96,6 +112,22 @@
    "affected": null,
    "loss": null,
    "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796418162000,
+   "cat": "Finanzas",
+   "sev": 3,
+   "title": "TSMC anuncia expansión de 100 mil millones en Arizona",
+   "summary": "TSMC realizó la ceremonia de colocación de la primera piedra para un campus de semiconductores en Arizona con una inversión de 100 mil millones de dólares, impulsado por la demanda generada por la inteligencia artificial.",
+   "place": "Phoenix, Estados Unidos",
+   "lat": 33.4484,
+   "lon": -112.074,
+   "affected": null,
+   "loss": 100000000000,
+   "ai": "La masiva inversión responde directamente a la necesidad de expandir la capacidad de producción para abastecer el crecimiento exponencial impulsado por la inteligencia artificial."
   },
   {
    "id": "Y19zb3VyY2U9cnNz",
@@ -807,7 +839,7 @@
     "place": "Washington D.C., Estados Unidos",
     "lat": 38.8951,
     "lon": -77.0364,
-    "t": 1796403321787
+    "t": 1796438793882
    }
   },
   {
@@ -1082,7 +1114,7 @@
     "place": "Washington D.C., Estados Unidos",
     "lat": 38.8951,
     "lon": -77.0364,
-    "t": 1796403321787
+    "t": 1796438793882
    }
   },
   {
