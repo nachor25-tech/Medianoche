@@ -1,6 +1,22 @@
 {
- "updated": 1796438793882,
+ "updated": 1796442921059,
  "events": [
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796440228000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Toman rehenes extranjeros en mina de cobre y oro en Pakistán",
+   "summary": "Hombres armados tomaron rehenes en la mina Barrick en Baluchistán. Las fuerzas de seguridad realizan operaciones de rescate.",
+   "place": "Baluchistán, Pakistán",
+   "lat": 28.4907,
+   "lon": 65.0958,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NrLW1pbmUuaHRtbA",
    "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
@@ -829,9 +845,9 @@
     "lon": -77.04
    },
    "live": {
-    "lat": 34.037738,
-    "lon": -115.79238,
-    "t": 1796434904418,
+    "lat": 39.579506,
+    "lon": -92.62472,
+    "t": 1796442921059,
     "status": "vuelo",
     "callsign": ""
    },
