@@ -1,6 +1,54 @@
 {
- "updated": 1796462717016,
+ "updated": 1796466450185,
  "events": [
+  {
+   "id": "lLXN5cmlhLmh0bWw",
+   "url": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
+   "source": "NYT",
+   "t": 1796464271000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Israel mata a 6 milicianos en el sur de Siria",
+   "summary": "Fuerzas israelíes abatieron a seis milicianos armados en el sur de Siria, reflejando tensiones persistentes en la zona.",
+   "place": "Siria",
+   "lat": 34.802075,
+   "lon": 38.996815,
+   "affected": 6,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796462849000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Inundaciones y brote de meningitis golpean Gaza",
+   "summary": "Tormentas inundaron doce campamentos de desplazados en Gaza, mientras la OMS advierte sobre un brote de meningitis.",
+   "place": "Gaza, Palestina",
+   "lat": 31.5016,
+   "lon": 34.4668,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796460039000,
+   "cat": "Transporte",
+   "sev": 3,
+   "title": "Caza estadounidense se estrella en el Estrecho de Ormuz",
+   "summary": "Un avión de combate de EE. UU. se precipitó en el Estrecho de Ormuz y su piloto fue rescatado con vida.",
+   "place": "Estrecho de Ormuz",
+   "lat": 26.5667,
+   "lon": 56.25,
+   "affected": 1,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Nfc291cmNlPXJzcw",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-st-louis-warehouse-in-us?traffic_source=rss",
@@ -768,38 +816,6 @@
    "affected": null,
    "loss": null,
    "ai": "La comparecencia pone de relieve el papel central de Nvidia y la inteligencia artificial en la economía estadounidense y la seguridad nacional."
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796293211000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Nepal confirma miles de muertes por inundaciones",
-   "summary": "Nepal declaró miles de muertes adicionales tras las graves inundaciones de agosto, afectando a la población local.",
-   "place": "Katmandú, Nepal",
-   "lat": 27.7172,
-   "lon": 85.324,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796290683000,
-   "cat": "Ciber",
-   "sev": 3,
-   "title": "Gigantes tecnológicos piden migrar a cifrado post-cuántico",
-   "summary": "Empresas como OpenAI, Anthropic, Microsoft y Google instan a organizaciones a reforzar los estándares de cifrado ante amenazas de inteligencia artificial.",
-   "place": "Washington D. C., EE. UU.",
-   "lat": 38.9072,
-   "lon": -77.0369,
-   "affected": null,
-   "loss": null,
-   "ai": "La llamada se debe a la necesidad de proteger los sistemas frente a los riesgos de seguridad impulsados por la inteligencia artificial."
   }
  ],
  "leaders": [
@@ -820,10 +836,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Washington D.C., Estados Unidos",
-    "lat": 38.8951,
-    "lon": -77.0364,
-    "t": 1796462717016
+    "place": "California, EE. UU.",
+    "lat": 36.7783,
+    "lon": -119.4179,
+    "t": 1796466450185
    }
   },
   {
