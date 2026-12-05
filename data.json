@@ -1,6 +1,38 @@
 {
- "updated": 1796508916773,
+ "updated": 1796512314714,
  "events": [
+  {
+   "id": "jYW1wYWlnbj1yc3M",
+   "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796511541000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Ataque armado a mina en Pakistán deja muertos",
+   "summary": "Tres extranjeros y cinco pakistaníes murieron en un ataque miliciano contra un proyecto minero en la región de Baluchistán.",
+   "place": "Baluchistán, Pakistán",
+   "lat": 28.4922,
+   "lon": 65.0958,
+   "affected": 8,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796508978000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Caza F-16 derribado y pérdidas de aeronaves en conflicto con Irán",
+   "summary": "Al menos 82 aeronaves estadounidenses, principalmente drones, han sido destruidas o dañadas desde el inicio del conflicto.",
+   "place": "Estrecho de Ormuz",
+   "lat": 26.5667,
+   "lon": 56.25,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
@@ -16,6 +48,22 @@
    "affected": null,
    "loss": null,
    "ai": "Las fallas fueron identificadas por empresas líderes en inteligencia artificial y motivaron una advertencia de cifrado."
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796502880000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Ejecución militar por fusilamiento en EE. UU.",
+   "summary": "El Ejército de EE. UU. ejecutó a Nidal Hasan por fusilamiento en Fort Hood, siendo la primera ejecución militar de este tipo desde 1945.",
+   "place": "Fort Hood, Texas, EE. UU.",
+   "lat": 31.1352,
+   "lon": -97.7822,
+   "affected": 1,
+   "loss": null,
+   "ai": null
   },
   {
    "id": "NhbXBhaWduPXJzcw",
