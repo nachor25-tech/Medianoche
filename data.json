@@ -1,5 +1,5 @@
 {
- "updated": 1796484429497,
+ "updated": 1796487726669,
  "events": [
   {
    "id": "cm90ZXN0cy5odG1s",
@@ -910,54 +910,6 @@
    "lat": 14.4974,
    "lon": -14.4524,
    "affected": 100,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/jerusalem-daily-child-drowns-after-heavy-rain-floods-gaza?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796314730000,
-   "cat": "Desastre",
-   "sev": 2,
-   "title": "Niño ahogado tras inundaciones por lluvias en Gaza",
-   "summary": "Un niño de cinco años se ahogó debido a las fuertes lluvias que inundaron Gaza, afectando a palestinos desplazados.",
-   "place": "Gaza",
-   "lat": 31.528,
-   "lon": 34.438,
-   "affected": 1,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/12/3/pakistan-to-uae-what-is-irans-shadow-banking-network-us-is-targeting?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796314459000,
-   "cat": "Finanzas",
-   "sev": 3,
-   "title": "EE. UU. sanciona sucursal en EAU por red bancaria de Irán",
-   "summary": "Estados Unidos impuso restricciones a filiales de un banco pakistaní en los EAU por facilitar transacciones vinculadas a la red financiera de Irán.",
-   "place": "Dubái, Emiratos Árabes Unidos",
-   "lat": 25.2048,
-   "lon": 55.2708,
-   "affected": null,
-   "loss": 775000000,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/3/flydubai-resumes-flights-to-israel-after-terrorist-axe-attack-on-board?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796312108000,
-   "cat": "Transporte",
-   "sev": 2,
-   "title": "Flydubai retoma vuelos a Israel tras suspensión",
-   "summary": "El ministro de Transporte de Israel aprobó la reanudación de las operaciones de Flydubai tras una pausa de dos meses por motivos de seguridad.",
-   "place": "Dubái, Emiratos Árabes Unidos",
-   "lat": 25.2048,
-   "lon": 55.2708,
-   "affected": null,
    "loss": null,
    "ai": null
   }
