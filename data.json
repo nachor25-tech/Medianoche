@@ -1,5 +1,5 @@
 {
- "updated": 1796491081981,
+ "updated": 1796494430813,
  "events": [
   {
    "id": "Nfc291cmNlPXJzcw",
@@ -14,6 +14,38 @@
    "lat": 9.2182,
    "lon": 9.5179,
    "affected": 30,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796487721000,
+   "cat": "Geopolítica",
+   "sev": 2,
+   "title": "Oficiales de ICE balean a hombre en Texas",
+   "summary": "Oficiales de ICE dispararon y hirieron de gravedad a un hombre en Texas durante un operativo.",
+   "place": "Texas, Estados Unidos",
+   "lat": 31.9686,
+   "lon": -99.9018,
+   "affected": 1,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796486150000,
+   "cat": "Geopolítica",
+   "sev": 2,
+   "title": "Cuba condena avioneta que arrojó panfletos en La Habana",
+   "summary": "El presidente cubano condenó la incursión de una avioneta que sobrevoló y arrojó panfletos en La Habana.",
+   "place": "La Habana, Cuba",
+   "lat": 23.1136,
+   "lon": -82.3666,
+   "affected": null,
    "loss": null,
    "ai": null
   },
@@ -34,6 +66,22 @@
    "ai": null
   },
   {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796482919000,
+   "cat": "IA",
+   "sev": 3,
+   "title": "Jefa del MI6 urge acción global contra riesgos de la IA",
+   "summary": "La titular de la inteligencia británica advirtió sobre los peligros de la IA y pidió un esfuerzo global.",
+   "place": "Londres, Reino Unido",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "affected": null,
+   "loss": null,
+   "ai": "La jefa del MI6 alertó que se necesita un esfuerzo global para contener los riesgos impulsados por la inteligencia artificial."
+  },
+  {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss",
    "source": "Al Jazeera",
@@ -46,6 +94,22 @@
    "lat": 31.5017,
    "lon": 34.4668,
    "affected": 1000000,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796475014000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Brote de gripe en Irán se agrava por escasez",
+   "summary": "Un brote de influenza en Irán amenaza con ser más letal este invierno debido a la falta de vacunas.",
+   "place": "Teherán, Irán",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "affected": null,
    "loss": null,
    "ai": null
   },
