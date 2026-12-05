@@ -1,6 +1,38 @@
 {
- "updated": 1796501955749,
+ "updated": 1796505397689,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Tech",
+   "t": 1796504186000,
+   "cat": "Ciber",
+   "sev": 3,
+   "title": "OpenAI y Anthropic alertan sobre debilidades en seguridad",
+   "summary": "Las empresas detectaron fallas en sistemas de seguridad y lo notificaron a la Agencia de Seguridad Nacional de EE. UU.",
+   "place": "Washington D.C., Estados Unidos",
+   "lat": 38.8951,
+   "lon": -77.0364,
+   "affected": null,
+   "loss": null,
+   "ai": "Las fallas fueron identificadas por empresas líderes en inteligencia artificial y motivaron una advertencia de cifrado."
+  },
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796501796000,
+   "cat": "Ciber",
+   "sev": 2,
+   "title": "Ataque cibernético saca de línea sitio fiscal de Grecia",
+   "summary": "Autoridades griegas investigan el alcance y origen del ataque informático que afectó sistemas gubernamentales.",
+   "place": "Atenas, Grecia",
+   "lat": 37.9838,
+   "lon": 23.7275,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
@@ -925,22 +957,6 @@
    "place": "Norte de Italia",
    "lat": 45,
    "lon": 10,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796329749000,
-   "cat": "Finanzas",
-   "sev": 3,
-   "title": "Bitcoin se desploma por advertencias sobre cifrado",
-   "summary": "El bitcoin cayó casi un 14% ante la preocupación de que la industria deba adoptar estándares de cifrado más sólidos frente a futuras amenazas.",
-   "place": "Global",
-   "lat": 0,
-   "lon": 0,
    "affected": null,
    "loss": null,
    "ai": null
