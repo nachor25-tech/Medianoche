@@ -1,6 +1,22 @@
 {
- "updated": 1796487726669,
+ "updated": 1796491081981,
  "events": [
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796489471000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataques armados en aldeas de Nigeria dejan al menos 30 muertos",
+   "summary": "Hombres armados mataron al menos a 30 personas en aldeas del estado de Plateau, provocando la huida de miles de habitantes.",
+   "place": "Plateau, Nigeria",
+   "lat": 9.2182,
+   "lon": 9.5179,
+   "affected": 30,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "cm90ZXN0cy5odG1s",
    "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
@@ -863,54 +879,6 @@
    "lon": 99.9018,
    "affected": null,
    "loss": 1000000,
-   "ai": null
-  },
-  {
-   "id": "jYW1wYWlnbj1yc3M",
-   "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796318249000,
-   "cat": "IA",
-   "sev": 3,
-   "title": "CEO de Nvidia enfrenta preguntas en el Senado de EE. UU.",
-   "summary": "Jensen Huang, CEO de Nvidia, fue interrogado en su primera audiencia pública en el Senado sobre la desviación de chips a China.",
-   "place": "Washington D.C., Estados Unidos",
-   "lat": 38.8951,
-   "lon": -77.0364,
-   "affected": null,
-   "loss": null,
-   "ai": "La audiencia aborda la exportación y control de chips avanzados de inteligencia artificial hacia China."
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/manila-fire-injures-five-people-displaces-hundreds-of-families?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796317715000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Incendio en Manila deja cinco heridos y cientos de desplazados",
-   "summary": "Un gran incendio arrasó la densamente poblada comunidad de Parola en Manila, destruyendo numerosas viviendas.",
-   "place": "Manila, Filipinas",
-   "lat": 14.5995,
-   "lon": 120.9842,
-   "affected": 5,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jYW1wYWlnbj1yc3M",
-   "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796315207000,
-   "cat": "Transporte",
-   "sev": 3,
-   "title": "Más de 100 migrantes temidos muertos tras naufragio desde Senegal",
-   "summary": "Más de 100 personas temen haber muerto después de que una embarcación sobrecargada con migrantes de Senegal encallara.",
-   "place": "Senegal",
-   "lat": 14.4974,
-   "lon": -14.4524,
-   "affected": 100,
-   "loss": null,
    "ai": null
   }
  ],
