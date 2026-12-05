@@ -1,5 +1,5 @@
 {
- "updated": 1796478097756,
+ "updated": 1796481067351,
  "events": [
   {
    "id": "Y19zb3VyY2U9cnNz",
@@ -82,6 +82,22 @@
    "ai": null
   },
   {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796471742000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataque a mina en Pakistán deja muertos y rehenes extranjeros",
+   "summary": "Separatistas baluches atacaron un campamento en el proyecto minero más grande de Pakistán, dejando 5 muertos y ciudadanos extranjeros retenidos.",
+   "place": "Baluchistán, Pakistán",
+   "lat": 28.4922,
+   "lon": 65.0958,
+   "affected": 5,
+   "loss": null,
+   "ai": null
+  },
+  {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -94,6 +110,38 @@
    "lat": 28.49,
    "lon": 66.02,
    "affected": 5,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796470170000,
+   "cat": "Transporte",
+   "sev": 3,
+   "title": "Caza F-16 de EE. UU. se estrella cerca del Estrecho de Ormuz",
+   "summary": "Un avión de combate F-16 de la Fuerza Aérea de EE. UU. se estrelló cerca de las aguas iraníes en el Estrecho de Ormuz.",
+   "place": "Estrecho de Ormuz",
+   "lat": 26.5667,
+   "lon": 56.25,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/gaza-families-face-winter-storms-in-fragile-flooded-tents?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796468053000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Tormentas invernales inundan miles de tiendas en Gaza",
+   "summary": "Las tormentas invernales inundaron 22,000 tiendas de campaña en Gaza, poniendo a casi un millón de palestinos en riesgo de sufrir inundaciones y frío extremo.",
+   "place": "Gaza, Territorios Palestinos",
+   "lat": 31.5,
+   "lon": 34.4667,
+   "affected": 1000000,
    "loss": null,
    "ai": null
   },
@@ -126,6 +174,22 @@
    "lat": 31.5016,
    "lon": 34.4668,
    "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796460880000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Programada la primera ejecución por fusilamiento militar en EE. UU. desde 1945",
+   "summary": "El atacante de Fort Hood enfrenta una ejecución por fusilamiento, la primera de este tipo en las fuerzas armadas estadounidenses desde 1945.",
+   "place": "Fort Hood, Texas, EE. UU.",
+   "lat": 31.1353,
+   "lon": -97.7838,
+   "affected": 1,
    "loss": null,
    "ai": null
   },
