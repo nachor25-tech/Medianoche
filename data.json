@@ -1,6 +1,22 @@
 {
- "updated": 1796442921059,
+ "updated": 1796446585015,
  "events": [
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796445758000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Incendio en túnel de tráfico en China deja 26 muertos",
+   "summary": "Un camión se prendió fuego en un túnel en la provincia de Fujian y las llamas se propagaron a otros vehículos, dejando 26 muertos.",
+   "place": "Fujian, China",
+   "lat": 26.0745,
+   "lon": 117.9304,
+   "affected": 26,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
@@ -800,38 +816,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796273692000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Abogado de Nvidia contradice a CEO en el Congreso de EE. UU.",
-   "summary": "El abogado principal de Nvidia, Tim Teter, declaró ante legisladores estadounidenses en medio del escrutinio sobre las exportaciones de chips a China.",
-   "place": "Washington D. C., Estados Unidos",
-   "lat": 38.8951,
-   "lon": -77.0364,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796272860000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Impacto de misil hutí en torre de Riad deja heridos",
-   "summary": "Restos de un misil interceptado por las defensas saudíes impactaron en una torre en Riad, hiriendo a dos ciudadanos saudíes y dos egipcios.",
-   "place": "Riad, Arabia Saudita",
-   "lat": 24.7136,
-   "lon": 46.6753,
-   "affected": 4,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -845,9 +829,9 @@
     "lon": -77.04
    },
    "live": {
-    "lat": 39.579506,
-    "lon": -92.62472,
-    "t": 1796442921059,
+    "lat": 39.322764,
+    "lon": -80.017222,
+    "t": 1796446585015,
     "status": "vuelo",
     "callsign": ""
    },
