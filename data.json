@@ -1,6 +1,22 @@
 {
- "updated": 1796450173892,
+ "updated": 1796454164471,
  "events": [
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796448535000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataque con misiles en Kiev deja muertos y heridos",
+   "summary": "Un ataque con misiles rusos en Kiev dejó dos personas muertas y al menos 11 heridas. Afecta a civiles y a la infraestructura de la capital ucraniana.",
+   "place": "Kiev, Ucrania",
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "affected": 13,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
@@ -14,6 +30,38 @@
    "lat": 26.0745,
    "lon": 117.9304,
    "affected": 26,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/5/man-in-hospital-after-being-shot-by-ice-officer-in-texas?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796445237000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Hombre herido de bala por oficial de ICE en Texas",
+   "summary": "Un hombre fue hospitalizado tras recibir un disparo de un agente de ICE en San Antonio, en medio de operativos de deportación. Afecta a la seguridad local y a la comunidad inmigrante.",
+   "place": "San Antonio, Estados Unidos",
+   "lat": 29.4241,
+   "lon": -98.4936,
+   "affected": 1,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "LWRleHRlci5odG1s",
+   "url": "https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html",
+   "source": "NYT",
+   "t": 1796445196000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Estudiante condenado a 25 años por asesinato en Inglaterra",
+   "summary": "Un estudiante obsesionado con la serie 'Dexter' fue condenado a 25 años de prisión por atraer y asesinar a una mujer en Inglaterra. Afecta a la víctima y su familia.",
+   "place": "Inglaterra, Reino Unido",
+   "lat": 52.3555,
+   "lon": -1.1743,
+   "affected": 1,
    "loss": null,
    "ai": null
   },
@@ -784,22 +832,6 @@
    "affected": null,
    "loss": null,
    "ai": "Las empresas tecnológicas buscan blindar la infraestructura digital frente a los avances en computación e inteligencia artificial cuántica."
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796278906000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Nepal confirma miles de muertes adicionales por inundaciones",
-   "summary": "Las autoridades elevaron la cifra a 4.000 víctimas fatales tras contabilizar a los desaparecidos de las graves inundaciones de agosto.",
-   "place": "Katmandú, Nepal",
-   "lat": 27.7172,
-   "lon": 85.324,
-   "affected": 4000,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -823,7 +855,7 @@
     "place": "Washington D.C., Estados Unidos",
     "lat": 38.8951,
     "lon": -77.0364,
-    "t": 1796438793882
+    "t": 1796454164471
    }
   },
   {
