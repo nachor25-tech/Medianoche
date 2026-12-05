@@ -1,5 +1,5 @@
 {
- "updated": 1796494430813,
+ "updated": 1796498196224,
  "events": [
   {
    "id": "Nfc291cmNlPXJzcw",
@@ -895,54 +895,6 @@
    "lon": 0,
    "affected": null,
    "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796325057000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Jefe naval sirio muere en ejercicio saudí tras ataque hutí",
-   "summary": "Oficiales sirios informan que el jefe de la marina y otros murieron en un ataque de los hutíes de Yemen contra bases en Arabia Saudita.",
-   "place": "Riad, Arabia Saudita",
-   "lat": 24.7136,
-   "lon": 46.6753,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_ukrainian-pianist-plays-shchedryk-in-kyiv-opera-031226?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796322798000,
-   "cat": "Infraestructura",
-   "sev": 4,
-   "title": "Ataques rusos matan a 10 personas en Kiev y dañan la Ópera",
-   "summary": "Ataques rusos en Kiev mataron al menos a 10 personas y dañaron el Teatro de la Ópera y la Embajada de Alemania.",
-   "place": "Kiev, Ucrania",
-   "lat": 50.4501,
-   "lon": 30.5234,
-   "affected": 10,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/3/suspected-arson-attacks-gut-two-mosques-in-texas?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796322741000,
-   "cat": "Ciber",
-   "sev": 2,
-   "title": "FBI investiga ataques incendiarios en dos mezquitas de Texas",
-   "summary": "El FBI investiga ataques sospechosos contra dos mezquitas en Texas que causaron daños estimados en más de un millón de dólares.",
-   "place": "Texas, Estados Unidos",
-   "lat": 31.9686,
-   "lon": 99.9018,
-   "affected": null,
-   "loss": 1000000,
    "ai": null
   }
  ],
