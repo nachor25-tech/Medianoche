@@ -1,5 +1,5 @@
 {
- "updated": 1796425652264,
+ "updated": 1796429163339,
  "events": [
   {
    "id": "LWhhdmFuYS5odG1s",
@@ -10,6 +10,22 @@
    "sev": 2,
    "title": "Avioneta arroja panfletos antigubernamentales en La Habana",
    "summary": "Una avioneta sobrevoló la capital cubana arrojando documentos que exigen la caída del gobierno, generando tensiones diplomáticas y de seguridad.",
+   "place": "La Habana, Cuba",
+   "lat": 23.1136,
+   "lon": -82.3666,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796419902000,
+   "cat": "Geopolítica",
+   "sev": 2,
+   "title": "Avioneta arroja panfletos antigubernamentales en La Habana",
+   "summary": "Una avioneta sobrevoló la capital de Cuba para arrojar panfletos exigiendo libertades, lo que generó condena oficial.",
    "place": "La Habana, Cuba",
    "lat": 23.1136,
    "lon": -82.3666,
@@ -752,54 +768,6 @@
    "affected": null,
    "loss": null,
    "ai": "Jensen Huang comparece en el Senado de EE. UU. para abordar temas relacionados con el desarrollo y mercado de la inteligencia artificial."
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796256000000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Restos de misil hutí impactan torre de oficinas en Riad y dejan heridos",
-   "summary": "Cuatro personas resultaron heridas tras el impacto de escombros de un misil crucero interceptado en la capital saudí.",
-   "place": "Riad, Arabia Saudita",
-   "lat": 24.7136,
-   "lon": 46.6753,
-   "affected": 4,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796254876000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Alerta por posible expansión de la guerra en Ucrania",
-   "summary": "El secretario de Estado de EE. UU. advierte que la guerra en Ucrania podría extenderse a territorio de la OTAN, generando preocupación en los aliados.",
-   "place": "Bruselas, Bélgica",
-   "lat": 50.8503,
-   "lon": 4.3517,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "YWwta3lpdi5odG1s",
-   "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
-   "source": "NYT",
-   "t": 1796252883000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataques rusos con misiles golpean el centro de Kiev",
-   "summary": "Intensos bombardeos rusos alcanzaron áreas céntricas de la capital ucraniana, causando víctimas fatales y destrozos.",
-   "place": "Kiev, Ucrania",
-   "lat": 50.4501,
-   "lon": 30.5234,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
