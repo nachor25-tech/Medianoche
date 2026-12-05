@@ -1,5 +1,5 @@
 {
- "updated": 1796505397689,
+ "updated": 1796508916773,
  "events": [
   {
    "id": "NhbXBhaWduPXJzcw",
@@ -912,54 +912,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796335935000,
-   "cat": "IA",
-   "sev": 4,
-   "title": "CEO de Nvidia interpelado en el Senado por contrabando de chips",
-   "summary": "Jensen Huang enfrentó cuestionamientos públicos en el Senado de EE. UU. sobre presunto contrabando de chips a China y vínculos de seguridad.",
-   "place": "Washington D.C., Estados Unidos",
-   "lat": 38.8951,
-   "lon": -77.0364,
-   "affected": null,
-   "loss": null,
-   "ai": "Jensen Huang debió responder ante el Senado sobre la exportación y el presunto contrabando de chips de inteligencia artificial hacia China."
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796333735000,
-   "cat": "IA",
-   "sev": 3,
-   "title": "Jensen Huang enfrenta al Senado de EE. UU. por chips de IA",
-   "summary": "El CEO de Nvidia respondió preguntas sobre el contrabando de chips de inteligencia artificial a China y cuestiones de seguridad nacional.",
-   "place": "Washington D. C., Estados Unidos",
-   "lat": 38.8951,
-   "lon": -77.0364,
-   "affected": null,
-   "loss": null,
-   "ai": "El director ejecutivo de Nvidia testificó ante el Senado sobre el tráfico ilícito de procesadores gráficos avanzados utilizados para inteligencia artificial hacia China."
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_50-vehicle-pile-up-in-northern-italy-injures-twelve-031226?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796332942000,
-   "cat": "Transporte",
-   "sev": 3,
-   "title": "Choque múltiple de 50 vehículos en el norte de Italia",
-   "summary": "Una serie de colisiones en cadena en una autopista del norte de Italia dejó varios heridos y al menos 50 vehículos involucrados.",
-   "place": "Norte de Italia",
-   "lat": 45,
-   "lon": 10,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -980,10 +932,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "California, EE. UU.",
-    "lat": 36.7783,
-    "lon": -119.4179,
-    "t": 1796466450185
+    "place": "San Bernardino National Forest, Estados Unidos",
+    "lat": 34.2233,
+    "lon": -116.9068,
+    "t": 1796508916773
    }
   },
   {
