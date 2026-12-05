@@ -1,6 +1,22 @@
 {
- "updated": 1796470019116,
+ "updated": 1796473595823,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796471171000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataque miliciano en mina de Pakistán deja 5 muertos y rehenes extranjeros",
+   "summary": "Milicianos atacaron el proyecto minero Reko Diq, matando a cinco personas y tomando rehenes extranjeros, incluidos ciudadanos de Australia y Sudáfrica.",
+   "place": "Balochistan, Pakistán",
+   "lat": 28.49,
+   "lon": 66.02,
+   "affected": 5,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "lLXN5cmlhLmh0bWw",
    "url": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
@@ -800,22 +816,6 @@
    "affected": 4,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/live-nvidia-ceo-jensen-huang-faces-us-senate-hearing-over-china-ties?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796299200000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Jensen Huang de Nvidia enfrenta al Senado de EE. UU. por sus lazos con China",
-   "summary": "El director ejecutivo de Nvidia comparece ante el Comité Bancario del Senado de EE. UU., donde es interrogado por legisladores de ambos partidos sobre los vínculos comerciales de la empresa con China.",
-   "place": "Washington D. C., Estados Unidos",
-   "lat": 38.8951,
-   "lon": -77.0364,
-   "affected": null,
-   "loss": null,
-   "ai": "La comparecencia pone de relieve el papel central de Nvidia y la inteligencia artificial en la economía estadounidense y la seguridad nacional."
   }
  ],
  "leaders": [
