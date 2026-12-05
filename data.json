@@ -1,5 +1,5 @@
 {
- "updated": 1796454164471,
+ "updated": 1796459079515,
  "events": [
   {
    "id": "jX3NvdXJjZT1yc3M",
@@ -816,22 +816,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796281485000,
-   "cat": "Ciber",
-   "sev": 4,
-   "title": "Gigantes tecnológicos piden migrar a cifrado post-cuántico",
-   "summary": "Amazon, Apple, Google y otras grandes tecnológicas emitieron una alerta conjunta tras una advertencia de la NSA sobre futuros riesgos cibernéticos globales.",
-   "place": "Washington D.C., EE. UU.",
-   "lat": 38.8951,
-   "lon": -77.0364,
-   "affected": null,
-   "loss": null,
-   "ai": "Las empresas tecnológicas buscan blindar la infraestructura digital frente a los avances en computación e inteligencia artificial cuántica."
   }
  ],
  "leaders": [
