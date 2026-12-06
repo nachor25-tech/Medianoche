@@ -1,6 +1,54 @@
 {
- "updated": 1796591965692,
+ "updated": 1796595511696,
  "events": [
+  {
+   "id": "jYW1wYWlnbj1yc3M",
+   "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796592447000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Tornadoes azotan el sur de Estados Unidos",
+   "summary": "Múltiples tornados golpearon varios estados del sur, causando destrozos y afectando a residentes de la región.",
+   "place": "Texas, Estados Unidos",
+   "lat": 31.9686,
+   "lon": -99.9018,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796591828000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Deslizamiento sepulta vivienda familiar en Ecuador",
+   "summary": "Fuertes lluvias vinculadas a El Niño provocaron un alud que mató a cinco niños y dejó víctimas fatales por inundaciones en la costa.",
+   "place": "Ecuador",
+   "lat": -1.8312325,
+   "lon": -78.183406,
+   "affected": 8,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "taXNyYWVsLmh0bWw",
+   "url": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
+   "source": "NYT",
+   "t": 1796589691000,
+   "cat": "Infraestructura",
+   "sev": 4,
+   "title": "Ataques rusos golpean Kyiv y otras grandes ciudades ucranianas",
+   "summary": "Las fuerzas rusas atacan zonas urbanas para romper la moral civil y afectar la economía del país.",
+   "place": "Kyiv, Ucrania",
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "tc3RyaWtlLmh0bWw",
    "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
@@ -78,6 +126,22 @@
    "lat": 51.5074,
    "lon": -0.1278,
    "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796574705000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Combates en Somalia dejan un muerto y 28 heridos",
+   "summary": "Fuerzas respaldadas por el gobierno se enfrentaron a combatientes leales a un ex presidente estatal, dejando múltiples heridos y al menos una persona fallecida.",
+   "place": "Baidoa, Somalia",
+   "lat": 3.1136,
+   "lon": 43.6456,
+   "affected": 29,
    "loss": null,
    "ai": null
   },
@@ -896,70 +960,6 @@
    "affected": 26,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/12/5/man-in-hospital-after-being-shot-by-ice-officer-in-texas?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796445237000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Hombre herido de bala por oficial de ICE en Texas",
-   "summary": "Un hombre fue hospitalizado tras recibir un disparo de un agente de ICE en San Antonio, en medio de operativos de deportación. Afecta a la seguridad local y a la comunidad inmigrante.",
-   "place": "San Antonio, Estados Unidos",
-   "lat": 29.4241,
-   "lon": -98.4936,
-   "affected": 1,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "LWRleHRlci5odG1s",
-   "url": "https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html",
-   "source": "NYT",
-   "t": 1796445196000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Estudiante condenado a 25 años por asesinato en Inglaterra",
-   "summary": "Un estudiante obsesionado con la serie 'Dexter' fue condenado a 25 años de prisión por atraer y asesinar a una mujer en Inglaterra. Afecta a la víctima y su familia.",
-   "place": "Inglaterra, Reino Unido",
-   "lat": 52.3555,
-   "lon": -1.1743,
-   "affected": 1,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796440228000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Toman rehenes extranjeros en mina de cobre y oro en Pakistán",
-   "summary": "Hombres armados tomaron rehenes en la mina Barrick en Baluchistán. Las fuerzas de seguridad realizan operaciones de rescate.",
-   "place": "Baluchistán, Pakistán",
-   "lat": 28.4907,
-   "lon": 65.0958,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NrLW1pbmUuaHRtbA",
-   "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-   "source": "NYT",
-   "t": 1796430531000,
-   "cat": "Infraestructura",
-   "sev": 4,
-   "title": "Ataque a proyecto minero en Pakistán",
-   "summary": "Insurgentes atacaron un vasto proyecto minero en la provincia de Baluchistán y tomaron rehenes, lo que desató una operación de rescate.",
-   "place": "Baluchistán, Pakistán",
-   "lat": 28.49,
-   "lon": 65.09,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -983,7 +983,7 @@
     "place": "Washington D.C., Estados Unidos",
     "lat": 38.8951,
     "lon": -77.0364,
-    "t": 1796550460903
+    "t": 1796595511696
    }
   },
   {
