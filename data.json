@@ -1,6 +1,22 @@
 {
- "updated": 1796574548524,
+ "updated": 1796577742448,
  "events": [
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796575403000,
+   "cat": "Finanzas",
+   "sev": 3,
+   "title": "Manchester City mintió en investigación sobre reglas financieras",
+   "summary": "Una comisión de la Premier League determinó que directivos del Manchester City engañaron en una investigación sobre 114 infracciones a las normas financieras.",
+   "place": "Londres, Reino Unido",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/fighting-flares-in-battle-for-control-of-somalias-southern-city-of-baidoa?traffic_source=rss",
@@ -16,6 +32,22 @@
    "affected": 8,
    "loss": null,
    "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/uk-protesters-demand-more-ai-oversight?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796566372000,
+   "cat": "IA",
+   "sev": 2,
+   "title": "Protestas en Londres exigen mayor supervisión de la IA",
+   "summary": "Manifestantes en Londres protestaron contra el impacto de la inteligencia artificial, advirtiendo sobre la destrucción de empleos y la reducción de la calidad de vida.",
+   "place": "Londres, Reino Unido",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "affected": null,
+   "loss": null,
+   "ai": "Los manifestantes reclaman regulaciones estrictas debido a que la IA está automatizando tareas y eliminando puestos de trabajo."
   },
   {
    "id": "Y19zb3VyY2U9cnNz",
@@ -928,38 +960,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796418882000,
-   "cat": "Finanzas",
-   "sev": 3,
-   "title": "Caída de acciones de Nvidia y mercados de EE. UU. por temores de IA",
-   "summary": "Diversos problemas en el sector tecnológico y de inteligencia artificial provocaron una caída en las acciones de Nvidia y arrastraron a la baja a los mercados bursátiles estadounidenses, afectando a inversionistas globales.",
-   "place": "Nueva York, Estados Unidos",
-   "lat": 40.7128,
-   "lon": -74.006,
-   "affected": null,
-   "loss": null,
-   "ai": "La caída bursátil está impulsada por preocupaciones y tensiones actuales en torno al sector de la inteligencia artificial y su rentabilidad."
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796418739000,
-   "cat": "Infraestructura",
-   "sev": 3,
-   "title": "Arrestan a tres personas vinculadas a atentados con bomba contra medios en Colombia",
-   "summary": "Las autoridades colombianas desbarataron seis ataques planificados contra medios de comunicación en medio de un resurgimiento de la violencia.",
-   "place": "Colombia",
-   "lat": 4.57,
-   "lon": -74.29,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -1126,7 +1126,7 @@
     "place": "Kiev, Ucrania",
     "lat": 50.4501,
     "lon": 30.5234,
-    "t": 1796574548524
+    "t": 1796577742448
    }
   },
   {
