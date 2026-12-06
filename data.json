@@ -1,6 +1,22 @@
 {
- "updated": 1796584743200,
+ "updated": 1796588391095,
  "events": [
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796586615000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataque con coche bomba en mina de Pakistán",
+   "summary": "Un ataque con un camión bomba en una mina de cobre y oro en Pakistán deja múltiples víctimas, afectando a trabajadores y operaciones mineras en la región.",
+   "place": "Baluchistán, Pakistán",
+   "lat": 28.5492,
+   "lon": 66.8631,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss",
@@ -944,22 +960,6 @@
    "affected": 1,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796425332000,
-   "cat": "Transporte",
-   "sev": 4,
-   "title": "Naufragio frente a las costas de Túnez deja 23 migrantes muertos",
-   "summary": "Una embarcación con migrantes naufragó en el mar Mediterráneo, resultando en la muerte de 23 personas, incluidos cuatro niños.",
-   "place": "Túnez",
-   "lat": 34,
-   "lon": 9,
-   "affected": 23,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -1123,10 +1123,10 @@
    },
    "live": null,
    "news": {
-    "place": "Kiev, Ucrania",
+    "place": "Kyiv, Ucrania",
     "lat": 50.4501,
     "lon": 30.5234,
-    "t": 1796584743200
+    "t": 1796588391095
    }
   },
   {
