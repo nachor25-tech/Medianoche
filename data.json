@@ -1,6 +1,38 @@
 {
- "updated": 1796580880339,
+ "updated": 1796584743200,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796582904000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Inundaciones y deslaves azotan la provincia de Aceh en Indonesia",
+   "summary": "Inundaciones repentinas y deslizamientos de tierra afectan varias aldeas en la provincia de Aceh, afectando a los residentes locales.",
+   "place": "Aceh, Indonesia",
+   "lat": 4.695135,
+   "lon": 96.749399,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796577488000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataques armados en aldeas de la meseta nigeriana dejan decenas de muertos",
+   "summary": "Una serie de ataques violentos en al menos 11 aldeas de la meseta nigeriana destruyen viviendas y provocan el desplazamiento de residentes.",
+   "place": "Meseta de Jos, Nigeria",
+   "lat": 9.2182,
+   "lon": 9.5179,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss",
@@ -928,38 +960,6 @@
    "affected": 23,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "LWhhdmFuYS5odG1s",
-   "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
-   "source": "NYT",
-   "t": 1796424073000,
-   "cat": "Geopolítica",
-   "sev": 2,
-   "title": "Avioneta arroja panfletos antigubernamentales en La Habana",
-   "summary": "Una avioneta sobrevoló la capital cubana arrojando documentos que exigen la caída del gobierno, generando tensiones diplomáticas y de seguridad.",
-   "place": "La Habana, Cuba",
-   "lat": 23.1136,
-   "lon": -82.3666,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796419902000,
-   "cat": "Geopolítica",
-   "sev": 2,
-   "title": "Avioneta arroja panfletos antigubernamentales en La Habana",
-   "summary": "Una avioneta sobrevoló la capital de Cuba para arrojar panfletos exigiendo libertades, lo que generó condena oficial.",
-   "place": "La Habana, Cuba",
-   "lat": 23.1136,
-   "lon": -82.3666,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -1126,7 +1126,7 @@
     "place": "Kiev, Ucrania",
     "lat": 50.4501,
     "lon": 30.5234,
-    "t": 1796580880339
+    "t": 1796584743200
    }
   },
   {
