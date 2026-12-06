@@ -1,6 +1,22 @@
 {
- "updated": 1796560722353,
+ "updated": 1796564975787,
  "events": [
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796561359000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Ataque armado en RDC dificulta control del Ébola",
+   "summary": "Dos conductores que transportaban suministros para contener el brote de Ébola fueron asesinados en un ataque armado, lo que dificulta la respuesta sanitaria en la región.",
+   "place": "Goma, República Democrática del Congo",
+   "lat": -1.6585,
+   "lon": 29.2205,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Nfc291cmNlPXJzcw",
    "url": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems?traffic_source=rss",
@@ -943,22 +959,6 @@
    "lon": -95.3698,
    "affected": null,
    "loss": 100000000,
-   "ai": null
-  },
-  {
-   "id": "jYW1wYWlnbj1yc3M",
-   "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796393965000,
-   "cat": "Infraestructura",
-   "sev": 4,
-   "title": "Accidente en centro nuclear en Sarov deja 5 muertos",
-   "summary": "Cinco personas murieron tras un accidente en una instalación de investigación nuclear en Sarov, Rusia.",
-   "place": "Sarov, Rusia",
-   "lat": 54.9333,
-   "lon": 43.3333,
-   "affected": 5,
-   "loss": null,
    "ai": null
   }
  ],
