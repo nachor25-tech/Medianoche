@@ -1,6 +1,22 @@
 {
- "updated": 1796523691602,
+ "updated": 1796527592366,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796523596000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Protestas en Beirut dejan heridos entre las fuerzas de seguridad",
+   "summary": "Más de 80 soldados y miembros de las fuerzas de seguridad libanesas resultaron heridos durante enfrentamientos en protestas vinculadas a Hezbolá en Beirut.",
+   "place": "Beirut, Líbano",
+   "lat": 33.8938,
+   "lon": 35.5018,
+   "affected": 80,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Nfc291cmNlPXJzcw",
    "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
@@ -944,22 +960,6 @@
    "affected": 4,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Tech",
-   "t": 1796358830000,
-   "cat": "Finanzas",
-   "sev": 3,
-   "title": "Bitcoin cae a mínimo de dos años por temores sobre cifrado de IA",
-   "summary": "El desplome del Bitcoin ocurre mientras grandes empresas tecnológicas instan a actualizar sistemas de cifrado ante riesgos de IA. Afecta a inversores del criptomercado global.",
-   "place": "Global",
-   "lat": 0,
-   "lon": 0,
-   "affected": null,
-   "loss": null,
-   "ai": "La IA genera vulnerabilidades en los sistemas de cifrado actuales, impactando en la confianza del mercado cripto."
   }
  ],
  "leaders": [
