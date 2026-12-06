@@ -1,6 +1,22 @@
 {
- "updated": 1796568246506,
+ "updated": 1796571019052,
  "events": [
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/fighting-flares-in-battle-for-control-of-somalias-southern-city-of-baidoa?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796567705000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Combates en Baidoa, Somalia",
+   "summary": "Enfrentamientos armados por el control de la ciudad de Baidoa dejan al menos ocho personas heridas y afectan a la población local.",
+   "place": "Baidoa, Somalia",
+   "lat": 3.1136,
+   "lon": 43.6456,
+   "affected": 8,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Nfc291cmNlPXJzcw",
    "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss",
@@ -944,22 +960,6 @@
    "affected": null,
    "loss": 100000000000,
    "ai": "La masiva inversión responde directamente a la necesidad de expandir la capacidad de producción para abastecer el crecimiento exponencial impulsado por la inteligencia artificial."
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/4/woman-accused-of-100m-medicare-fraud-extradited-to-us-from-vietnam?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796400928000,
-   "cat": "Finanzas",
-   "sev": 3,
-   "title": "Extraditan a EE. UU. a mujer acusada de fraude a Medicare por 100 millones",
-   "summary": "Emylee Thai fue extraditada desde Vietnam a Houston para enfrentar cargos federales por un fraude de 100 millones de dólares a Medicare.",
-   "place": "Houston, Estados Unidos",
-   "lat": 29.7604,
-   "lon": -95.3698,
-   "affected": null,
-   "loss": 100000000,
-   "ai": null
   }
  ],
  "leaders": [
