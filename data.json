@@ -1,6 +1,22 @@
 {
- "updated": 1796518908226,
+ "updated": 1796523691602,
  "events": [
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796522536000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Nuevos combates en la RDC fuerzan desplazamientos hacia Burundi",
+   "summary": "Enfrentamientos armados cerca de Uvira obligan a familias a huir de sus hogares y cruzar la frontera hacia Burundi.",
+   "place": "Uvira, República Democrática del Congo",
+   "lat": -3.4167,
+   "lon": 29.15,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
@@ -944,22 +960,6 @@
    "affected": null,
    "loss": null,
    "ai": "La IA genera vulnerabilidades en los sistemas de cifrado actuales, impactando en la confianza del mercado cripto."
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796351004000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Tropas salvadoreñas toman infraestructura crítica en Haití",
-   "summary": "Fuerzas de El Salvador apoyan a unidades locales para capturar una planta de energía y la sede de la guardia costera en una zona controlada por pandillas.",
-   "place": "Puerto Príncipe, Haití",
-   "lat": 18.5944,
-   "lon": -72.3074,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
