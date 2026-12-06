@@ -1,6 +1,22 @@
 {
- "updated": 1796547007342,
+ "updated": 1796550460903,
  "events": [
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796548597000,
+   "cat": "IA",
+   "sev": 3,
+   "title": "OpenAI y Anthropic refuerzan sistemas de cifrado tras hallar fallas",
+   "summary": "OpenAI y Anthropic anuncian esfuerzos acelerados para actualizar sus sistemas de cifrado tras descubrir debilidades. Afecta a los usuarios de ambas plataformas tecnológicas.",
+   "place": "San Francisco, Estados Unidos",
+   "lat": 37.7749,
+   "lon": -122.4194,
+   "affected": null,
+   "loss": null,
+   "ai": "Las empresas de IA detectaron fallas internas y aceleran la mejora de sus sistemas de cifrado para proteger su infraestructura."
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
@@ -944,22 +960,6 @@
    "affected": 5,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796387920000,
-   "cat": "Geopolítica",
-   "sev": 2,
-   "title": "Ataque con granada hiere a soldados libaneses",
-   "summary": "Un ataque con granada dejó heridos a soldados libaneses en medio de protestas y crecientes tensiones con Hezbolá.",
-   "place": "Beirut, Líbano",
-   "lat": 33.8938,
-   "lon": 35.5018,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -980,10 +980,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "San Bernardino National Forest, Estados Unidos",
-    "lat": 34.2233,
-    "lon": -116.9068,
-    "t": 1796508916773
+    "place": "Washington D.C., Estados Unidos",
+    "lat": 38.8951,
+    "lon": -77.0364,
+    "t": 1796550460903
    }
   },
   {
