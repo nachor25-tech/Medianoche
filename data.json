@@ -1,5 +1,5 @@
 {
- "updated": 1796571019052,
+ "updated": 1796574548524,
  "events": [
   {
    "id": "jX3NvdXJjZT1yc3M",
@@ -14,6 +14,22 @@
    "lat": 3.1136,
    "lon": 43.6456,
    "affected": 8,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796564449000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Investigan derribo de caza F-16 estadounidense sobre el estrecho de Ormuz",
+   "summary": "Un caza F-16 de EE. UU. fue derribado en el estrecho de Ormuz. Washington investiga si fue derribado por fuego hostil de Irán o por fuego amigo.",
+   "place": "Estrecho de Ormuz, Irán",
+   "lat": 26.5667,
+   "lon": 56.25,
+   "affected": null,
    "loss": null,
    "ai": null
   },
@@ -944,22 +960,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796418162000,
-   "cat": "Finanzas",
-   "sev": 3,
-   "title": "TSMC anuncia expansión de 100 mil millones en Arizona",
-   "summary": "TSMC realizó la ceremonia de colocación de la primera piedra para un campus de semiconductores en Arizona con una inversión de 100 mil millones de dólares, impulsado por la demanda generada por la inteligencia artificial.",
-   "place": "Phoenix, Estados Unidos",
-   "lat": 33.4484,
-   "lon": -112.074,
-   "affected": null,
-   "loss": 100000000000,
-   "ai": "La masiva inversión responde directamente a la necesidad de expandir la capacidad de producción para abastecer el crecimiento exponencial impulsado por la inteligencia artificial."
   }
  ],
  "leaders": [
@@ -1126,7 +1126,7 @@
     "place": "Kiev, Ucrania",
     "lat": 50.4501,
     "lon": 30.5234,
-    "t": 1796070419104
+    "t": 1796574548524
    }
   },
   {
