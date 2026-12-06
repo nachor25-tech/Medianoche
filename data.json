@@ -1,6 +1,22 @@
 {
- "updated": 1796588391095,
+ "updated": 1796591965692,
  "events": [
+  {
+   "id": "tc3RyaWtlLmh0bWw",
+   "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+   "source": "NYT",
+   "t": 1796589469000,
+   "cat": "Infraestructura",
+   "sev": 4,
+   "title": "Ataque hutí impacta rascacielos en Riad",
+   "summary": "Una milicia de Yemen atacó una torre de oficinas en la capital saudí. No se reportaron heridos.",
+   "place": "Riad, Arabia Saudí",
+   "lat": 24.7136,
+   "lon": 46.6753,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
@@ -944,22 +960,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796428800000,
-   "cat": "Transporte",
-   "sev": 3,
-   "title": "Caza F-16 de la Fuerza Aérea de EE. UU. se estrella en el Estrecho de Ormuz",
-   "summary": "Un avión de combate F-16 estadounidense se estrelló cerca del Estrecho de Ormuz; el piloto fue rescatado y la causa está bajo investigación.",
-   "place": "Estrecho de Ormuz",
-   "lat": 26.56,
-   "lon": 56.25,
-   "affected": 1,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -1123,10 +1123,10 @@
    },
    "live": null,
    "news": {
-    "place": "Kyiv, Ucrania",
+    "place": "Kiev, Ucrania",
     "lat": 50.4501,
     "lon": 30.5234,
-    "t": 1796588391095
+    "t": 1796591965692
    }
   },
   {
