@@ -1,6 +1,22 @@
 {
- "updated": 1796527592366,
+ "updated": 1796531672107,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796528401000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Inundaciones repentinas en las Azores",
+   "summary": "Fuertes inundaciones arrasaron vehículos e inundaron viviendas en la isla de São Miguel, dejando al menos cinco heridos y docenas de desplazados.",
+   "place": "São Miguel, Portugal",
+   "lat": 37.7412,
+   "lon": -25.6756,
+   "affected": 5,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
@@ -942,22 +958,6 @@
    "lat": -4.2699,
    "lon": 138.0803,
    "affected": 62,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "1hcmFiaWEuaHRtbA",
-   "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
-   "source": "NYT",
-   "t": 1796365721000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Oficiales navales sirios mueren en ejercicio en Arabia Saudita",
-   "summary": "El jefe de la marina siria y otros tres oficiales murieron durante un ejercicio militar en Arabia Saudita, en medio de tensiones regionales con los hutíes.",
-   "place": "Arabia Saudita",
-   "lat": 23.8859,
-   "lon": 45.0792,
-   "affected": 4,
    "loss": null,
    "ai": null
   }
