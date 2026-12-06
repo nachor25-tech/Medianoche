@@ -1,6 +1,38 @@
 {
- "updated": 1796535583453,
+ "updated": 1796539134766,
  "events": [
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796537878000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataque aéreo israelí en Ciudad de Gaza deja muertos",
+   "summary": "Un ataque aéreo israelí en un edificio residencial en Ciudad de Gaza mató al menos a cuatro personas, afectando a la población civil local.",
+   "place": "Ciudad de Gaza, Territorios Palestinos",
+   "lat": 31.5,
+   "lon": 34.4667,
+   "affected": 4,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796535929000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Lluvias intensas provocan inundaciones y deslaves en Ecuador",
+   "summary": "Las fuertes precipitaciones causadas por la intensificación de El Niño dejaron al menos un muerto y tres desaparecidos, afectando los servicios de emergencia nacionales.",
+   "place": "Ecuador",
+   "lat": -1.8312,
+   "lon": -78.1834,
+   "affected": 4,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss",
@@ -926,38 +958,6 @@
    "lat": 54.9333,
    "lon": 43.3167,
    "affected": 5,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796374496000,
-   "cat": "Infraestructura",
-   "sev": 3,
-   "title": "Incendio en centro nuclear ruso en Sarov deja 5 muertos",
-   "summary": "Un incendio en el centro de investigación nuclear ruso en Sarov provocó la muerte de cinco personas. Los servicios de emergencia informaron que los niveles de radiación se mantienen dentro de la normalidad.",
-   "place": "Sarov, Rusia",
-   "lat": 54.9333,
-   "lon": 43.3333,
-   "affected": 5,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796371069000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Al menos 62 muertos en disturbios separatistas en Papúa, Indonesia",
-   "summary": "La policía de Indonesia reportó la muerte de al menos 62 personas durante enfrentamientos y disturbios desatados tras protestas independentistas en la región de Papúa.",
-   "place": "Papúa, Indonesia",
-   "lat": -4.2699,
-   "lon": 138.0803,
-   "affected": 62,
    "loss": null,
    "ai": null
   }
