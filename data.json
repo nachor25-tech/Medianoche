@@ -1,5 +1,5 @@
 {
- "updated": 1796620432708,
+ "updated": 1796625554075,
  "events": [
   {
    "id": "Y19zb3VyY2U9cnNz",
@@ -1017,7 +1017,7 @@
     "place": "Moscú, Rusia",
     "lat": 55.7558,
     "lon": 37.6173,
-    "t": 1796163610721
+    "t": 1796625554075
    }
   },
   {
@@ -1123,10 +1123,10 @@
    },
    "live": null,
    "news": {
-    "place": "Kiev, Ucrania",
-    "lat": 50.4501,
-    "lon": 30.5234,
-    "t": 1796591965692
+    "place": "Londres, Reino Unido",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "t": 1796625554075
    }
   },
   {
@@ -1242,7 +1242,12 @@
     "lon": -122.42
    },
    "live": null,
-   "news": null
+   "news": {
+    "place": "San Francisco, Estados Unidos",
+    "lat": 37.7749,
+    "lon": -122.4194,
+    "t": 1796625554075
+   }
   },
   {
    "id": "huang",
