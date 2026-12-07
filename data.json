@@ -1,6 +1,22 @@
 {
- "updated": 1796611477996,
+ "updated": 1796615357244,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796612689000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataques en aldeas de Nigeria dejan 98 muertos",
+   "summary": "Nuevos cuerpos fueron descubiertos tras ataques armados en aldeas del centro de Nigeria, elevando la cifra de fallecidos.",
+   "place": "Nigeria",
+   "lat": 9.082,
+   "lon": 8.6753,
+   "affected": 98,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
@@ -942,22 +958,6 @@
    "lat": 38.627,
    "lon": -90.1994,
    "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796448535000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataque con misiles en Kiev deja muertos y heridos",
-   "summary": "Un ataque con misiles rusos en Kiev dejó dos personas muertas y al menos 11 heridas. Afecta a civiles y a la infraestructura de la capital ucraniana.",
-   "place": "Kiev, Ucrania",
-   "lat": 50.4501,
-   "lon": 30.5234,
-   "affected": 13,
    "loss": null,
    "ai": null
   }
