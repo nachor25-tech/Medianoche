@@ -1,6 +1,22 @@
 {
- "updated": 1796601706783,
+ "updated": 1796607034492,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796604011000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataque de EE. UU. en el mar Caribe deja dos muertos",
+   "summary": "Un ataque de la milicia estadounidense en el mar Caribe resultó en la muerte de dos personas, elevando las víctimas de esta campaña.",
+   "place": "Mar Caribe",
+   "lat": 15,
+   "lon": -75,
+   "affected": 2,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "jYW1wYWlnbj1yc3M",
    "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
@@ -942,22 +958,6 @@
    "lat": 50.4501,
    "lon": 30.5234,
    "affected": 13,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796445758000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Incendio en túnel de tráfico en China deja 26 muertos",
-   "summary": "Un camión se prendió fuego en un túnel en la provincia de Fujian y las llamas se propagaron a otros vehículos, dejando 26 muertos.",
-   "place": "Fujian, China",
-   "lat": 26.0745,
-   "lon": 117.9304,
-   "affected": 26,
    "loss": null,
    "ai": null
   }
