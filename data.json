@@ -1,5 +1,5 @@
 {
- "updated": 1796680417790,
+ "updated": 1796684207485,
  "events": [
   {
    "id": "Nfc291cmNlPXJzcw",
@@ -654,22 +654,6 @@
    "lat": 28.4922,
    "lon": 65.0958,
    "affected": 8,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796508978000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Caza F-16 derribado y pérdidas de aeronaves en conflicto con Irán",
-   "summary": "Al menos 82 aeronaves estadounidenses, principalmente drones, han sido destruidas o dañadas desde el inicio del conflicto.",
-   "place": "Estrecho de Ormuz",
-   "lat": 26.5667,
-   "lon": 56.25,
-   "affected": null,
    "loss": null,
    "ai": null
   }
