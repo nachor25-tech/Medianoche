@@ -1,6 +1,38 @@
 {
- "updated": 1796684207485,
+ "updated": 1796687680585,
  "events": [
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796680582000,
+   "cat": "Finanzas",
+   "sev": 2,
+   "title": "Inversores de Nvidia demandan a la junta por caso de Jensen Huang",
+   "summary": "Inversores presentaron una demanda contra la junta directiva de Nvidia por daños y alegaron que Jensen Huang incumplió sus deberes fiduciarios.",
+   "place": "Santa Clara, Estados Unidos",
+   "lat": 37.3541,
+   "lon": -121.9552,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/7/uk-police-probing-packages-sent-to-barracks-ireland-links-suspected?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796677060000,
+   "cat": "Infraestructura",
+   "sev": 3,
+   "title": "Policía británica investiga paquetes sospechosos enviados a cuarteles",
+   "summary": "La policía del Reino Unido investiga paquetes que asemejan dispositivos explosivos enviados a cuarteles, con posibles vínculos en Irlanda.",
+   "place": "Londres, Reino Unido",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Nfc291cmNlPXJzcw",
    "url": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia?traffic_source=rss",
@@ -622,38 +654,6 @@
    "lat": 37.7412,
    "lon": -25.6756,
    "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796513658000,
-   "cat": "Finanzas",
-   "sev": 4,
-   "title": "Cinco petroleros incendiados en el estrecho de Ormuz",
-   "summary": "Fuerzas de la Guardia Revolucionaria de Irán informaron sobre el incendio de cinco buques tanque que transportaban crudo en rutas no autorizadas.",
-   "place": "Estrecho de Ormuz, Irán",
-   "lat": 26.5667,
-   "lon": 56.25,
-   "affected": 5,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jYW1wYWlnbj1yc3M",
-   "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796511541000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Ataque armado a mina en Pakistán deja muertos",
-   "summary": "Tres extranjeros y cinco pakistaníes murieron en un ataque miliciano contra un proyecto minero en la región de Baluchistán.",
-   "place": "Baluchistán, Pakistán",
-   "lat": 28.4922,
-   "lon": 65.0958,
-   "affected": 8,
    "loss": null,
    "ai": null
   }
