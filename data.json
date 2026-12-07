@@ -1,5 +1,5 @@
 {
- "updated": 1796645837125,
+ "updated": 1796651641939,
  "events": [
   {
    "id": "NhbXBhaWduPXJzcw",
@@ -894,70 +894,6 @@
    "lat": 31.5017,
    "lon": 34.4668,
    "affected": 1000000,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796475014000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Brote de gripe en Irán se agrava por escasez",
-   "summary": "Un brote de influenza en Irán amenaza con ser más letal este invierno debido a la falta de vacunas.",
-   "place": "Teherán, Irán",
-   "lat": 35.6892,
-   "lon": 51.389,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796473891000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataques de hutíes contra puerto saudí y represalias en Saná",
-   "summary": "Los rebeldes hutíes de Yemen atacaron un puerto en el Mar Rojo en Arabia Saudita con drones, lo que provocó bombardeos de la coalición liderada por los saudíes en Saná.",
-   "place": "Saná, Yemen",
-   "lat": 15.3694,
-   "lon": 44.191,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "hcmV6LW1leGljby8",
-   "url": "https://cedarnews.net/newstasks/1239790/m4-3-earthquake-strikes-near-juarez-mexico/",
-   "source": "cedarnews.net",
-   "t": 1796473800000,
-   "cat": "Desastre",
-   "sev": 2,
-   "title": "Sismo de magnitud 4.3 cerca de Juárez, México",
-   "summary": "Un terremoto de magnitud 4.3 sacudió las cercanías de Ciudad Juárez, generando alerta en la zona fronteriza.",
-   "place": "Ciudad Juárez, México",
-   "lat": 31.6904,
-   "lon": -106.4245,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "uYXRpb24tZnJhdWQ",
-   "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud",
-   "source": "cointelegraph.com",
-   "t": 1796473800000,
-   "cat": "Finanzas",
-   "sev": 2,
-   "title": "Hombre acusado de robo de criptomonedas en fraude a Coinbase",
-   "summary": "Las autoridades presentaron cargos contra un individuo vinculado a un robo de criptomonedas mediante una estafa a la plataforma Coinbase.",
-   "place": "San Francisco, EE. UU.",
-   "lat": 37.7749,
-   "lon": -122.4194,
-   "affected": null,
    "loss": null,
    "ai": null
   }
