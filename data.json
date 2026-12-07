@@ -1,5 +1,5 @@
 {
- "updated": 1796673471108,
+ "updated": 1796676892141,
  "events": [
   {
    "id": "NhbXBhaWduPXJzcw",
@@ -736,54 +736,6 @@
    "affected": null,
    "loss": null,
    "ai": "Las fallas fueron identificadas por empresas líderes en inteligencia artificial y motivaron una advertencia de cifrado."
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796502880000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Ejecución militar por fusilamiento en EE. UU.",
-   "summary": "El Ejército de EE. UU. ejecutó a Nidal Hasan por fusilamiento en Fort Hood, siendo la primera ejecución militar de este tipo desde 1945.",
-   "place": "Fort Hood, Texas, EE. UU.",
-   "lat": 31.1352,
-   "lon": -97.7822,
-   "affected": 1,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796501796000,
-   "cat": "Ciber",
-   "sev": 2,
-   "title": "Ataque cibernético saca de línea sitio fiscal de Grecia",
-   "summary": "Autoridades griegas investigan el alcance y origen del ataque informático que afectó sistemas gubernamentales.",
-   "place": "Atenas, Grecia",
-   "lat": 37.9838,
-   "lon": 23.7275,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796501299000,
-   "cat": "Geopolítica",
-   "sev": 2,
-   "title": "Ejecución militar por fusilamiento en EE. UU.",
-   "summary": "El ejército de EE. UU. ejecutó al atacante de Fort Hood mediante fusilamiento, siendo la primera ejecución militar de este tipo desde 1961.",
-   "place": "Fort Hood, Estados Unidos",
-   "lat": 31.1352,
-   "lon": -97.7834,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
