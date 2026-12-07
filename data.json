@@ -1,5 +1,5 @@
 {
- "updated": 1796655469785,
+ "updated": 1796659640726,
  "events": [
   {
    "id": "NhbXBhaWduPXJzcw",
@@ -832,54 +832,6 @@
    "affected": 1,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796486150000,
-   "cat": "Geopolítica",
-   "sev": 2,
-   "title": "Cuba condena avioneta que arrojó panfletos en La Habana",
-   "summary": "El presidente cubano condenó la incursión de una avioneta que sobrevoló y arrojó panfletos en La Habana.",
-   "place": "La Habana, Cuba",
-   "lat": 23.1136,
-   "lon": -82.3666,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "cm90ZXN0cy5odG1s",
-   "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
-   "source": "NYT",
-   "t": 1796483590000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Protestas en Beirut por intento del gobierno de desarmar a Hezbolá",
-   "summary": "Escalan las protestas en Beirut tras los esfuerzos del gobierno libanés por desarmar a la milicia Hezbolá, profundizando la crisis interna.",
-   "place": "Beirut, Líbano",
-   "lat": 33.8938,
-   "lon": 35.5018,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796482919000,
-   "cat": "IA",
-   "sev": 3,
-   "title": "Jefa del MI6 urge acción global contra riesgos de la IA",
-   "summary": "La titular de la inteligencia británica advirtió sobre los peligros de la IA y pidió un esfuerzo global.",
-   "place": "Londres, Reino Unido",
-   "lat": 51.5074,
-   "lon": -0.1278,
-   "affected": null,
-   "loss": null,
-   "ai": "La jefa del MI6 alertó que se necesita un esfuerzo global para contener los riesgos impulsados por la inteligencia artificial."
   }
  ],
  "leaders": [
@@ -1043,10 +995,10 @@
    },
    "live": null,
    "news": {
-    "place": "Londres, Reino Unido",
+    "place": "London, United Kingdom",
     "lat": 51.5074,
     "lon": -0.1278,
-    "t": 1796645837125
+    "t": 1796659640726
    }
   },
   {
@@ -1123,10 +1075,10 @@
    },
    "live": null,
    "news": {
-    "place": "Londres, Reino Unido",
+    "place": "London, United Kingdom",
     "lat": 51.5074,
     "lon": -0.1278,
-    "t": 1795295589685
+    "t": 1796659640726
    }
   },
   {
