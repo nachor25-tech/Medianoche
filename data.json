@@ -1,5 +1,5 @@
 {
- "updated": 1796667867242,
+ "updated": 1796673471108,
  "events": [
   {
    "id": "NhbXBhaWduPXJzcw",
@@ -781,38 +781,6 @@
    "place": "Fort Hood, Estados Unidos",
    "lat": 31.1352,
    "lon": -97.7834,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796498259000,
-   "cat": "Infraestructura",
-   "sev": 3,
-   "title": "Ataque separatista a mina en Pakistán deja 9 muertos",
-   "summary": "Nueve personas murieron en un ataque perpetrado por separatistas baluches en la mina de oro y cobre Reko Diq, afectando al personal del lugar.",
-   "place": "Reko Diq, Pakistán",
-   "lat": 28.8256,
-   "lon": 62.9094,
-   "affected": 9,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-two-warehouses-in-st-louis?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796497572000,
-   "cat": "Desastre",
-   "sev": 2,
-   "title": "Incendio masivo destruye almacenes en St. Louis",
-   "summary": "Un gran incendio afectó a dos almacenes abandonados en el vecindario Near North Riverfront de St. Louis, sin que se reporten víctimas fatales.",
-   "place": "St. Louis, Estados Unidos",
-   "lat": 38.627,
-   "lon": -90.1994,
    "affected": null,
    "loss": null,
    "ai": null
