@@ -1,6 +1,22 @@
 {
- "updated": 1796615357244,
+ "updated": 1796620432708,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796614690000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Caza F-16 estadounidense derribado por fuego amigo cerca de Ormuz",
+   "summary": "El ejército de EE. UU. admitió que un avión militar estadounidense derribó por error un caza F-16 en la zona del estrecho de Ormuz.",
+   "place": "Estrecho de Ormuz",
+   "lat": 26.5667,
+   "lon": 56.25,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss",
@@ -942,22 +958,6 @@
    "lat": 26.5667,
    "lon": 56.25,
    "affected": 1,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-st-louis-warehouse-in-us?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796455908000,
-   "cat": "Infraestructura",
-   "sev": 3,
-   "title": "Incendio masivo destruye almacén en St. Louis, EE. UU.",
-   "summary": "Un gran incendio afectó a un depósito en la ciudad de St. Louis, generando daños materiales significativos.",
-   "place": "St. Louis, Estados Unidos",
-   "lat": 38.627,
-   "lon": -90.1994,
-   "affected": null,
    "loss": null,
    "ai": null
   }
