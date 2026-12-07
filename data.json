@@ -1,5 +1,5 @@
 {
- "updated": 1796641626068,
+ "updated": 1796645837125,
  "events": [
   {
    "id": "NhbXBhaWduPXJzcw",
@@ -13,6 +13,38 @@
    "place": "Estrecho de Ormuz",
    "lat": 26.5667,
    "lon": 56.25,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796637759000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Ataque aéreo israelí en Gaza deja dos palestinos muertos",
+   "summary": "Un ataque aéreo israelí en Gaza mató al menos a dos palestinos, cuyos cuerpos fueron recuperados por la Defensa Civil a pesar del acuerdo de alto el fuego vigente.",
+   "place": "Gaza, Territorios Palestinos",
+   "lat": 31.5,
+   "lon": 34.4667,
+   "affected": 2,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/driver-loses-control-of-bus-in-turkiye-and-veers-off-road?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796637304000,
+   "cat": "Transporte",
+   "sev": 2,
+   "title": "Autobús pierde el control y choca en Izmir",
+   "summary": "Un autobús público en Izmir, Turquía, se salió de la carretera y chocó contra vehículos estacionados, árboles y un poste de luz.",
+   "place": "Izmir, Turquía",
+   "lat": 38.4192,
+   "lon": 27.1287,
    "affected": null,
    "loss": null,
    "ai": null
@@ -48,6 +80,22 @@
    "affected": null,
    "loss": null,
    "ai": "El informe señala que el incidente ocurre en medio de una ola de ataques globales impulsados por los avances en inteligencia artificial que aumentan las vulnerabilidades."
+  },
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/c57427wxm38go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796634947000,
+   "cat": "Transporte",
+   "sev": 3,
+   "title": "SpiceJet suspende vuelos por deudas y crisis financiera",
+   "summary": "La aerolínea india SpiceJet suspendió todos sus vuelos durante seis días debido a crecientes pérdidas y cancelación de rutas.",
+   "place": "Nueva Delhi, India",
+   "lat": 28.6139,
+   "lon": 77.209,
+   "affected": null,
+   "loss": null,
+   "ai": null
   },
   {
    "id": "NhbXBhaWduPXJzcw",
@@ -912,54 +960,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "0ZW1pYy1yZXBvcnQ",
-   "url": "http://www.bignewsnetwork.com/news/279485241/ai-driven-cyber-threats-to-intensify-in-2027-risks-may-become-systemic-report",
-   "source": "bignewsnetwork.com",
-   "t": 1796473800000,
-   "cat": "Ciber",
-   "sev": 3,
-   "title": "Advierten que amenazas cibernéticas impulsadas por IA se intensificarán",
-   "summary": "Un nuevo informe advierte que los riesgos de ciberataques impulsados por inteligencia artificial podrían volverse sistémicos hacia 2027.",
-   "place": "Washington D. C., EE. UU.",
-   "lat": 38.9072,
-   "lon": -77.0369,
-   "affected": null,
-   "loss": null,
-   "ai": "El reporte detalla cómo la inteligencia artificial es utilizada para escalar amenazas cibernéticas a un nivel sistémico."
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796472435000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Programada la ejecución del atacante de Fort Hood",
-   "summary": "La Corte Suprema rechazó un recurso y confirmó la ejecución por fusilamiento de Nidal Hasan, quien masacró a 13 soldados en una base de Texas en 2009.",
-   "place": "Fort Hood, EE. UU.",
-   "lat": 31.1351,
-   "lon": -97.7854,
-   "affected": 13,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796471742000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataque a mina en Pakistán deja muertos y rehenes extranjeros",
-   "summary": "Separatistas baluches atacaron un campamento en el proyecto minero más grande de Pakistán, dejando 5 muertos y ciudadanos extranjeros retenidos.",
-   "place": "Baluchistán, Pakistán",
-   "lat": 28.4922,
-   "lon": 65.0958,
-   "affected": 5,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -1123,10 +1123,10 @@
    },
    "live": null,
    "news": {
-    "place": "Reino Unido",
-    "lat": 55.3781,
-    "lon": -3.436,
-    "t": 1796641626068
+    "place": "Londres, Reino Unido",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "t": 1796645837125
    }
   },
   {
