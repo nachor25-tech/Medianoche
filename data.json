@@ -1,5 +1,5 @@
 {
- "updated": 1796651641939,
+ "updated": 1796655469785,
  "events": [
   {
    "id": "NhbXBhaWduPXJzcw",
@@ -880,22 +880,6 @@
    "affected": null,
    "loss": null,
    "ai": "La jefa del MI6 alertó que se necesita un esfuerzo global para contener los riesgos impulsados por la inteligencia artificial."
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796480120000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Tormentas invernales inundan miles de tiendas en Gaza",
-   "summary": "Fuertes tormentas invernales inundaron 22.000 tiendas de campaña en Gaza, dejando a casi un millón de palestinos en riesgo.",
-   "place": "Gaza, Palestina",
-   "lat": 31.5017,
-   "lon": 34.4668,
-   "affected": 1000000,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
