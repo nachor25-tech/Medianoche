@@ -1,6 +1,22 @@
 {
- "updated": 1796637134282,
+ "updated": 1796641626068,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796640572000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Caza F-16 estadounidense derribado por fuego amigo cerca de Ormuz",
+   "summary": "Un avión de combate F-16 de EE. UU. fue derribado por error por otra aeronave estadounidense cerca del estrecho de Ormuz. El piloto fue rescatado con éxito.",
+   "place": "Estrecho de Ormuz",
+   "lat": 26.5667,
+   "lon": 56.25,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss",
@@ -944,22 +960,6 @@
    "affected": 5,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796471171000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataque miliciano en mina de Pakistán deja 5 muertos y rehenes extranjeros",
-   "summary": "Milicianos atacaron el proyecto minero Reko Diq, matando a cinco personas y tomando rehenes extranjeros, incluidos ciudadanos de Australia y Sudáfrica.",
-   "place": "Balochistan, Pakistán",
-   "lat": 28.49,
-   "lon": 66.02,
-   "affected": 5,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -1123,10 +1123,10 @@
    },
    "live": null,
    "news": {
-    "place": "Londres, Reino Unido",
-    "lat": 51.5074,
-    "lon": -0.1278,
-    "t": 1796637134282
+    "place": "Reino Unido",
+    "lat": 55.3781,
+    "lon": -3.436,
+    "t": 1796641626068
    }
   },
   {
