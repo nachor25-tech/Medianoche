@@ -1,5 +1,5 @@
 {
- "updated": 1796663754859,
+ "updated": 1796667867242,
  "events": [
   {
    "id": "NhbXBhaWduPXJzcw",
@@ -979,10 +979,10 @@
    },
    "live": null,
    "news": {
-    "place": "Londres, Reino Unido",
+    "place": "London, Reino Unido",
     "lat": 51.5074,
     "lon": -0.1278,
-    "t": 1796663754859
+    "t": 1796667867242
    }
   },
   {
@@ -1059,10 +1059,10 @@
    },
    "live": null,
    "news": {
-    "place": "London, United Kingdom",
+    "place": "London, Reino Unido",
     "lat": 51.5074,
     "lon": -0.1278,
-    "t": 1796659640726
+    "t": 1796667867242
    }
   },
   {
