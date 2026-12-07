@@ -1,6 +1,22 @@
 {
- "updated": 1796659640726,
+ "updated": 1796663754859,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796661999000,
+   "cat": "Finanzas",
+   "sev": 2,
+   "title": "Demora de archivo financiero en Nvidia por lazos de Huang",
+   "summary": "Las acciones de Nvidia caen tras retrasarse su presentación financiera debido a debilidades vinculadas a la vida personal y violaciones de políticas de Jensen Huang.",
+   "place": "Santa Clara, Estados Unidos",
+   "lat": 37.3541,
+   "lon": -121.9552,
+   "affected": null,
+   "loss": null,
+   "ai": "Nvidia es la principal empresa fabricante de chips y hardware para inteligencia artificial a nivel global."
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
@@ -800,38 +816,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796489471000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataques armados en aldeas de Nigeria dejan al menos 30 muertos",
-   "summary": "Hombres armados mataron al menos a 30 personas en aldeas del estado de Plateau, provocando la huida de miles de habitantes.",
-   "place": "Plateau, Nigeria",
-   "lat": 9.2182,
-   "lon": 9.5179,
-   "affected": 30,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796487721000,
-   "cat": "Geopolítica",
-   "sev": 2,
-   "title": "Oficiales de ICE balean a hombre en Texas",
-   "summary": "Oficiales de ICE dispararon y hirieron de gravedad a un hombre en Texas durante un operativo.",
-   "place": "Texas, Estados Unidos",
-   "lat": 31.9686,
-   "lon": -99.9018,
-   "affected": 1,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -995,10 +979,10 @@
    },
    "live": null,
    "news": {
-    "place": "London, United Kingdom",
+    "place": "Londres, Reino Unido",
     "lat": 51.5074,
     "lon": -0.1278,
-    "t": 1796659640726
+    "t": 1796663754859
    }
   },
   {
