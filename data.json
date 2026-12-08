@@ -1,6 +1,22 @@
 {
- "updated": 1796748533020,
+ "updated": 1796752330893,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796750756000,
+   "cat": "Ciber",
+   "sev": 3,
+   "title": "EE. UU. acusa a ejecutivo de Megaspeed por desviar chips de Nvidia a China",
+   "summary": "Un alto cargo de la firma singapurense Megaspeed fue acusado de conspirar para desviar tecnología de semiconductores de Nvidia hacia China, evadiendo controles de exportación.",
+   "place": "Singapur, Singapur",
+   "lat": 1.3521,
+   "lon": 103.8198,
+   "affected": null,
+   "loss": null,
+   "ai": "La medida busca restringir el acceso de China a microprocesadores avanzados de Nvidia fundamentales para el entrenamiento y desarrollo de inteligencia artificial."
+  },
   {
    "id": "MtY2hpbmEuaHRtbA",
    "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
@@ -656,22 +672,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796577488000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataques armados en aldeas de la meseta nigeriana dejan decenas de muertos",
-   "summary": "Una serie de ataques violentos en al menos 11 aldeas de la meseta nigeriana destruyen viviendas y provocan el desplazamiento de residentes.",
-   "place": "Meseta de Jos, Nigeria",
-   "lat": 9.2182,
-   "lon": 9.5179,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -797,7 +797,7 @@
     "place": "París, Francia",
     "lat": 48.8566,
     "lon": 2.3522,
-    "t": 1796748533020
+    "t": 1796752330893
    }
   },
   {
