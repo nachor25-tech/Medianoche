@@ -1,5 +1,5 @@
 {
- "updated": 1796756092930,
+ "updated": 1796760019224,
  "events": [
   {
    "id": "Y19zb3VyY2U9cnNz",
@@ -653,22 +653,6 @@
    "place": "Riad, Arabia Saudí",
    "lat": 24.7136,
    "lon": 46.6753,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796586615000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataque con coche bomba en mina de Pakistán",
-   "summary": "Un ataque con un camión bomba en una mina de cobre y oro en Pakistán deja múltiples víctimas, afectando a trabajadores y operaciones mineras en la región.",
-   "place": "Baluchistán, Pakistán",
-   "lat": 28.5492,
-   "lon": 66.8631,
    "affected": null,
    "loss": null,
    "ai": null
