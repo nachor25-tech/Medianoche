@@ -1,5 +1,5 @@
 {
- "updated": 1796700995444,
+ "updated": 1796705185413,
  "events": [
   {
    "id": "Y19zb3VyY2U9cnNz",
@@ -670,22 +670,6 @@
    "lat": -1.8312,
    "lon": -78.1834,
    "affected": 4,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796528401000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Inundaciones repentinas en las Azores",
-   "summary": "Fuertes inundaciones arrasaron vehículos e inundaron viviendas en la isla de São Miguel, dejando al menos cinco heridos y docenas de desplazados.",
-   "place": "São Miguel, Portugal",
-   "lat": 37.7412,
-   "lon": -25.6756,
-   "affected": 5,
    "loss": null,
    "ai": null
   }
