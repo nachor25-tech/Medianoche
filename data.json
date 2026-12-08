@@ -1,6 +1,86 @@
 {
- "updated": 1796713986350,
+ "updated": 1796719207346,
  "events": [
+  {
+   "id": "pcS1taW5lLmh0bWw",
+   "url": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+   "source": "NYT",
+   "t": 1796718601000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Ataque a mina de cobre y oro Reko Diq en Pakistán",
+   "summary": "Un ataque brutal en el proyecto minero Reko Diq amenaza los esfuerzos de Pakistán para atraer inversiones extranjeras.",
+   "place": "Baluchistán, Pakistán",
+   "lat": 28.4897,
+   "lon": 63.3156,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796716847000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Ataque aéreo pakistaní mata a soldados afganos en Nimroz",
+   "summary": "Un ataque aéreo de Pakistán en la provincia afgana de Nimroz dejó al menos tres soldados muertos y cuatro heridos.",
+   "place": "Nimroz, Afganistán",
+   "lat": 31,
+   "lon": 62.5,
+   "affected": 7,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796716291000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Evacuación masiva en Papúa tras protestas violentas",
+   "summary": "Indonesia evacuó a más de 3.600 personas de una ciudad afectada por disturbios estudiantiles que dejaron más de 60 muertos.",
+   "place": "Papúa, Indonesia",
+   "lat": -4.2699,
+   "lon": 138.0803,
+   "affected": 3600,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-storm-hospital-in-bid-to-free-suspected-brazilian-crime-boss?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796716211000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Asalto armado a hospital en Bolivia para liberar a criminal",
+   "summary": "Unos 32 gunmen asaltaron un hospital en un intento fallido por liberar a un jefe del crimen brasileño; dos guardias resultaron heridos.",
+   "place": "Bolivia",
+   "lat": -16.2902,
+   "lon": -63.5887,
+   "affected": 2,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796712749000,
+   "cat": "Ciber",
+   "sev": 3,
+   "title": "Ciberataque afecta sitios web del gigante minorista Woolworths",
+   "summary": "Los sitios web de la firma australiana Woolworths sufrieron una caída tras un presunto ciberataque, días después de una filtración de datos de 14 millones de clientes.",
+   "place": "Sídney, Australia",
+   "lat": -33.8688,
+   "lon": 151.2093,
+   "affected": 14000000,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
@@ -592,38 +672,6 @@
    "affected": null,
    "loss": null,
    "ai": "Las empresas de IA detectaron fallas internas y aceleran la mejora de sus sistemas de cifrado para proteger su infraestructura."
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796544835000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Jefe militar de Hamás muere en bombardeo nocturno en Gaza",
-   "summary": "Un ataque aéreo de las Fuerzas de Defensa de Israel en Gaza mató a Nafiz Sabih, jefe del ala militar de Hamás. El hecho intensifica el conflicto en curso en la región.",
-   "place": "Gaza, Territorios Palestinos",
-   "lat": 31.5288,
-   "lon": 34.4604,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796541290000,
-   "cat": "Infraestructura",
-   "sev": 3,
-   "title": "Ataques de colonos israelíes afectan servicios de agua y luz en Cisjordania",
-   "summary": "Pogromos de colonos contra trabajadores de servicios públicos están interrumpiendo el suministro de energía y agua en la Cisjordania ocupada, afectando a la población civil.",
-   "place": "Cisjordania",
-   "lat": 31.9522,
-   "lon": 35.2332,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -644,10 +692,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Washington D.C., Estados Unidos",
-    "lat": 38.8951,
-    "lon": -77.0364,
-    "t": 1796595511696
+    "place": "Nueva York, Estados Unidos",
+    "lat": 40.7128,
+    "lon": -74.006,
+    "t": 1796719207346
    }
   },
   {
