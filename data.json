@@ -1,6 +1,22 @@
 {
- "updated": 1796760019224,
+ "updated": 1796763817735,
  "events": [
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796761923000,
+   "cat": "Infraestructura",
+   "sev": 4,
+   "title": "Ataque iraní a buque gasero catarí",
+   "summary": "Un ataque iraní afectó al buque gasero 'Umm Slal' de Catar, generando preocupación regional y cuestionamientos sobre el rol mediador de Doha.",
+   "place": "Catar",
+   "lat": 25.3548,
+   "lon": 51.1839,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
@@ -622,38 +638,6 @@
    "lat": -1.8312325,
    "lon": -78.183406,
    "affected": 8,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "taXNyYWVsLmh0bWw",
-   "url": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
-   "source": "NYT",
-   "t": 1796589691000,
-   "cat": "Infraestructura",
-   "sev": 4,
-   "title": "Ataques rusos golpean Kyiv y otras grandes ciudades ucranianas",
-   "summary": "Las fuerzas rusas atacan zonas urbanas para romper la moral civil y afectar la economía del país.",
-   "place": "Kyiv, Ucrania",
-   "lat": 50.4501,
-   "lon": 30.5234,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "tc3RyaWtlLmh0bWw",
-   "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
-   "source": "NYT",
-   "t": 1796589469000,
-   "cat": "Infraestructura",
-   "sev": 4,
-   "title": "Ataque hutí impacta rascacielos en Riad",
-   "summary": "Una milicia de Yemen atacó una torre de oficinas en la capital saudí. No se reportaron heridos.",
-   "place": "Riad, Arabia Saudí",
-   "lat": 24.7136,
-   "lon": 46.6753,
-   "affected": null,
    "loss": null,
    "ai": null
   }
