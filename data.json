@@ -1,6 +1,22 @@
 {
- "updated": 1796740402368,
+ "updated": 1796744559337,
  "events": [
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-kill-dozens-in-coordinated-attacks-in-nigeria?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796742546000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataques coordinados de hombres armados en Nigeria dejan decenas de muertos",
+   "summary": "Hombres armados masacraron al menos a 80 personas en ataques coordinados que arrasaron aldeas en el estado de Plateau, afectando a residentes locales.",
+   "place": "Plateau, Nigeria",
+   "lat": 9.2182,
+   "lon": 9.5179,
+   "affected": 80,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee?traffic_source=rss",
@@ -654,22 +670,6 @@
    "lat": 3.1136,
    "lon": 43.6456,
    "affected": 29,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/fighting-flares-in-battle-for-control-of-somalias-southern-city-of-baidoa?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796567705000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Combates en Baidoa, Somalia",
-   "summary": "Enfrentamientos armados por el control de la ciudad de Baidoa dejan al menos ocho personas heridas y afectan a la población local.",
-   "place": "Baidoa, Somalia",
-   "lat": 3.1136,
-   "lon": 43.6456,
-   "affected": 8,
    "loss": null,
    "ai": null
   }
