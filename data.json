@@ -1,6 +1,22 @@
 {
- "updated": 1796719207346,
+ "updated": 1796723502359,
  "events": [
+  {
+   "id": "tYXJyZXN0Lmh0bWw",
+   "url": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
+   "source": "NYT",
+   "t": 1796719039000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Australiano arrestado en Sídney por espionaje para China",
+   "summary": "Un hombre de 40 años fue arrestado en Sídney acusado de recopilar información y dossiers para la agencia de inteligencia de China sobre disidentes y funcionarios.",
+   "place": "Sídney, Australia",
+   "lat": -33.8688,
+   "lon": 151.2093,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "pcS1taW5lLmh0bWw",
    "url": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
@@ -656,22 +672,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796548597000,
-   "cat": "IA",
-   "sev": 3,
-   "title": "OpenAI y Anthropic refuerzan sistemas de cifrado tras hallar fallas",
-   "summary": "OpenAI y Anthropic anuncian esfuerzos acelerados para actualizar sus sistemas de cifrado tras descubrir debilidades. Afecta a los usuarios de ambas plataformas tecnológicas.",
-   "place": "San Francisco, Estados Unidos",
-   "lat": 37.7749,
-   "lon": -122.4194,
-   "affected": null,
-   "loss": null,
-   "ai": "Las empresas de IA detectaron fallas internas y aceleran la mejora de sus sistemas de cifrado para proteger su infraestructura."
   }
  ],
  "leaders": [
