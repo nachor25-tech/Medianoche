@@ -1,6 +1,22 @@
 {
- "updated": 1796696933383,
+ "updated": 1796700995444,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796696069000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Intensos combates en el sur de Somalia dejan hasta 100 muertos",
+   "summary": "Se intensificaron los enfrentamientos en el suroeste de Somalia entre el gobierno central y un líder estatal destituido, provocando hasta un centenar de muertes.",
+   "place": "Somalia",
+   "lat": 2.0469,
+   "lon": 45.3182,
+   "affected": 100,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
@@ -670,22 +686,6 @@
    "lat": 37.7412,
    "lon": -25.6756,
    "affected": 5,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796526285000,
-   "cat": "Desastre",
-   "sev": 2,
-   "title": "Ataque de tiburón deja un surfista muerto en Australia",
-   "summary": "La policía encontró los restos de un joven de unos 20 años tras un ataque de tiburón en una playa del este de Australia, activando operativos de rescate.",
-   "place": "Nueva Gales del Sur, Australia",
-   "lat": -31.2532,
-   "lon": 146.9211,
-   "affected": 1,
    "loss": null,
    "ai": null
   }
