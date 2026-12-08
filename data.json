@@ -1,5 +1,5 @@
 {
- "updated": 1796691622864,
+ "updated": 1796696933383,
  "events": [
   {
    "id": "Y19zb3VyY2U9cnNz",
@@ -686,38 +686,6 @@
    "lat": -31.2532,
    "lon": 146.9211,
    "affected": 1,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796523596000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Protestas en Beirut dejan heridos entre las fuerzas de seguridad",
-   "summary": "Más de 80 soldados y miembros de las fuerzas de seguridad libanesas resultaron heridos durante enfrentamientos en protestas vinculadas a Hezbolá en Beirut.",
-   "place": "Beirut, Líbano",
-   "lat": 33.8938,
-   "lon": 35.5018,
-   "affected": 80,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796522536000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Nuevos combates en la RDC fuerzan desplazamientos hacia Burundi",
-   "summary": "Enfrentamientos armados cerca de Uvira obligan a familias a huir de sus hogares y cruzar la frontera hacia Burundi.",
-   "place": "Uvira, República Democrática del Congo",
-   "lat": -3.4167,
-   "lon": 29.15,
-   "affected": null,
    "loss": null,
    "ai": null
   }
