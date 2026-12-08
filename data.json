@@ -1,5 +1,5 @@
 {
- "updated": 1796705185413,
+ "updated": 1796709394989,
  "events": [
   {
    "id": "Y19zb3VyY2U9cnNz",
@@ -637,38 +637,6 @@
    "place": "Ciudad de Gaza, Territorios Palestinos",
    "lat": 31.5,
    "lon": 34.4667,
-   "affected": 4,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796536096000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Simpatizantes chavistas atacan caravana opositora de María Corina Machado",
-   "summary": "Partidarios del gobierno de Maduro atacaron un convoy de la oposición venezolana que se desplazaba hacia un santuario en el marco de la 'Peregrinación de la Esperanza'.",
-   "place": "Venezuela",
-   "lat": 6.4238,
-   "lon": -66.5897,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796535929000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Lluvias intensas provocan inundaciones y deslaves en Ecuador",
-   "summary": "Las fuertes precipitaciones causadas por la intensificación de El Niño dejaron al menos un muerto y tres desaparecidos, afectando los servicios de emergencia nacionales.",
-   "place": "Ecuador",
-   "lat": -1.8312,
-   "lon": -78.1834,
    "affected": 4,
    "loss": null,
    "ai": null
