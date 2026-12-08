@@ -1,5 +1,5 @@
 {
- "updated": 1796767749936,
+ "updated": 1796771597755,
  "events": [
   {
    "id": "jX3NvdXJjZT1yc3M",
@@ -32,6 +32,22 @@
    "affected": null,
    "loss": null,
    "ai": "El caso involucra el contrabando y desvío ilegal de chips avanzados de Nvidia diseñados para cargas de trabajo de inteligencia artificial."
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/convicted-murderer-escapes-belgian-prison-dressed-as-her-daughter?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796751686000,
+   "cat": "Infraestructura",
+   "sev": 2,
+   "title": "Fuga de prisión en Bélgica",
+   "summary": "Una asesina convicta escapó de una prisión en Bélgica disfrazada de su hija, lo que desató una búsqueda policial a nivel nacional.",
+   "place": "Bélgica",
+   "lat": 50.8503,
+   "lon": 4.3517,
+   "affected": null,
+   "loss": null,
+   "ai": null
   },
   {
    "id": "NhbXBhaWduPXJzcw",
