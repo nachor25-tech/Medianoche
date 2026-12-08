@@ -1,6 +1,22 @@
 {
- "updated": 1796752330893,
+ "updated": 1796756092930,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796754045000,
+   "cat": "IA",
+   "sev": 3,
+   "title": "EE. UU. acusa a ejecutivo de desviar chips de IA de Nvidia a China",
+   "summary": "El Departamento de Justicia de EE. UU. acusa a empresarios de eludir controles de exportación para enviar chips de inteligencia artificial a China.",
+   "place": "Washington D. C., Estados Unidos",
+   "lat": 38.8951,
+   "lon": -77.0364,
+   "affected": null,
+   "loss": null,
+   "ai": "El caso involucra el contrabando y desvío ilegal de chips avanzados de Nvidia diseñados para cargas de trabajo de inteligencia artificial."
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
@@ -653,22 +669,6 @@
    "place": "Baluchistán, Pakistán",
    "lat": 28.5492,
    "lon": 66.8631,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796582904000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Inundaciones y deslaves azotan la provincia de Aceh en Indonesia",
-   "summary": "Inundaciones repentinas y deslizamientos de tierra afectan varias aldeas en la provincia de Aceh, afectando a los residentes locales.",
-   "place": "Aceh, Indonesia",
-   "lat": 4.695135,
-   "lon": 96.749399,
    "affected": null,
    "loss": null,
    "ai": null
