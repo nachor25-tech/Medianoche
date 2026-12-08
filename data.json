@@ -1,5 +1,5 @@
 {
- "updated": 1796709394989,
+ "updated": 1796713986350,
  "events": [
   {
    "id": "Y19zb3VyY2U9cnNz",
@@ -622,22 +622,6 @@
    "lat": 31.9522,
    "lon": 35.2332,
    "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796537878000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataque aéreo israelí en Ciudad de Gaza deja muertos",
-   "summary": "Un ataque aéreo israelí en un edificio residencial en Ciudad de Gaza mató al menos a cuatro personas, afectando a la población civil local.",
-   "place": "Ciudad de Gaza, Territorios Palestinos",
-   "lat": 31.5,
-   "lon": 34.4667,
-   "affected": 4,
    "loss": null,
    "ai": null
   }
