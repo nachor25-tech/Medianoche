@@ -1,5 +1,5 @@
 {
- "updated": 1796730989237,
+ "updated": 1796735546882,
  "events": [
   {
    "id": "tYXJyZXN0Lmh0bWw",
@@ -653,22 +653,6 @@
    "place": "Estrecho de Ormuz, Irán",
    "lat": 26.5667,
    "lon": 56.25,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796561359000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Ataque armado en RDC dificulta control del Ébola",
-   "summary": "Dos conductores que transportaban suministros para contener el brote de Ébola fueron asesinados en un ataque armado, lo que dificulta la respuesta sanitaria en la región.",
-   "place": "Goma, República Democrática del Congo",
-   "lat": -1.6585,
-   "lon": 29.2205,
    "affected": null,
    "loss": null,
    "ai": null
