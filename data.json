@@ -1,6 +1,38 @@
 {
- "updated": 1796775412250,
+ "updated": 1796781224981,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Tech",
+   "t": 1796781021000,
+   "cat": "Ciber",
+   "sev": 3,
+   "title": "Ciberataque afecta operaciones en línea de Woolworths",
+   "summary": "Un ciberataque criminal interrumpió las operaciones en línea del gigante minorista Woolworths en Australia, afectando a los compradores.",
+   "place": "Sídney, Australia",
+   "lat": -33.8688,
+   "lon": 151.2093,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796778990000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Arabia Saudita intercepta misiles de los hutíes sobre Riad",
+   "summary": "Una explosión sacudió Riad tras la intercepción de dos misiles lanzados desde Yemen por parte de la coalición liderada por Arabia Saudita.",
+   "place": "Riad, Arabia Saudita",
+   "lat": 24.7136,
+   "lon": 46.6753,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
@@ -13,6 +45,22 @@
    "place": "Riad, Arabia Saudita",
    "lat": 24.7136,
    "lon": 46.6753,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796769528000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Patrullas de la Guardia Nacional en el metro de Nueva York",
+   "summary": "Se reforzó la seguridad en el sistema de transporte de Nueva York con la Guardia Nacional tras el asesinato a golpes de un ciudadano chino.",
+   "place": "Nueva York, Estados Unidos",
+   "lat": 40.7128,
+   "lon": -74.006,
    "affected": null,
    "loss": null,
    "ai": null
@@ -622,22 +670,6 @@
    "lat": 9.082,
    "lon": 8.6753,
    "affected": 98,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796604011000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataque de EE. UU. en el mar Caribe deja dos muertos",
-   "summary": "Un ataque de la milicia estadounidense en el mar Caribe resultó en la muerte de dos personas, elevando las víctimas de esta campaña.",
-   "place": "Mar Caribe",
-   "lat": 15,
-   "lon": -75,
-   "affected": 2,
    "loss": null,
    "ai": null
   }
