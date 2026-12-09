@@ -1,5 +1,5 @@
 {
- "updated": 1796812051857,
+ "updated": 1796818049643,
  "events": [
   {
    "id": "Nfc291cmNlPXJzcw",
@@ -656,22 +656,6 @@
    "affected": null,
    "loss": null,
    "ai": "Nvidia es la principal empresa fabricante de chips y hardware para inteligencia artificial a nivel global."
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796640572000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Caza F-16 estadounidense derribado por fuego amigo cerca de Ormuz",
-   "summary": "Un avión de combate F-16 de EE. UU. fue derribado por error por otra aeronave estadounidense cerca del estrecho de Ormuz. El piloto fue rescatado con éxito.",
-   "place": "Estrecho de Ormuz",
-   "lat": 26.5667,
-   "lon": 56.25,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
