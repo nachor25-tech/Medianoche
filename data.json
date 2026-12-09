@@ -1,6 +1,22 @@
 {
- "updated": 1796781224981,
+ "updated": 1796785319582,
  "events": [
+  {
+   "id": "hvdXRoaXMuaHRtbA",
+   "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+   "source": "NYT",
+   "t": 1796783565000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataque de hutíes con misil a la Torre Kingdom en Riad deja 13 heridos",
+   "summary": "Un misil lanzado por los rebeldes hutíes impactó en la Torre Kingdom en Riad, dejando 13 heridos y causando daños materiales.",
+   "place": "Riad, Arabia Saudita",
+   "lat": 24.7136,
+   "lon": 46.6753,
+   "affected": 13,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
