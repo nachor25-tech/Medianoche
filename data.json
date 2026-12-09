@@ -1,5 +1,5 @@
 {
- "updated": 1796785319582,
+ "updated": 1796791506922,
  "events": [
   {
    "id": "hvdXRoaXMuaHRtbA",
@@ -654,38 +654,6 @@
    "lat": 18.1124,
    "lon": 79.0193,
    "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796614690000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Caza F-16 estadounidense derribado por fuego amigo cerca de Ormuz",
-   "summary": "El ejército de EE. UU. admitió que un avión militar estadounidense derribó por error un caza F-16 en la zona del estrecho de Ormuz.",
-   "place": "Estrecho de Ormuz",
-   "lat": 26.5667,
-   "lon": 56.25,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796612689000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataques en aldeas de Nigeria dejan 98 muertos",
-   "summary": "Nuevos cuerpos fueron descubiertos tras ataques armados en aldeas del centro de Nigeria, elevando la cifra de fallecidos.",
-   "place": "Nigeria",
-   "lat": 9.082,
-   "lon": 8.6753,
-   "affected": 98,
    "loss": null,
    "ai": null
   }
