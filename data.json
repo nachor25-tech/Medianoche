@@ -1,6 +1,22 @@
 {
- "updated": 1796845947501,
+ "updated": 1796850144964,
  "events": [
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796845734000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Brote del virus Nipah en el sur de India deja cinco muertos",
+   "summary": "Un brote del virus Nipah causa cinco muertes en el sur de India, vinculado al consumo de bebidas contaminadas.",
+   "place": "Kerala, India",
+   "lat": 10.8505,
+   "lon": 76.2711,
+   "affected": 5,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
@@ -734,54 +750,6 @@
    "lat": 37.5079,
    "lon": 15.083,
    "affected": 1500,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/7/uk-police-probing-packages-sent-to-barracks-ireland-links-suspected?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796677060000,
-   "cat": "Infraestructura",
-   "sev": 3,
-   "title": "Policía británica investiga paquetes sospechosos enviados a cuarteles",
-   "summary": "La policía del Reino Unido investiga paquetes que asemejan dispositivos explosivos enviados a cuarteles, con posibles vínculos en Irlanda.",
-   "place": "Londres, Reino Unido",
-   "lat": 51.5074,
-   "lon": -0.1278,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/7/search-on-for-canadian-pilot-who-crash-landed-in-florida-after-cuba-stunt?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796676463000,
-   "cat": "Transporte",
-   "sev": 2,
-   "title": "Piloto canadiense aterriza de emergencia en Florida tras vuelo desde Cuba",
-   "summary": "Autoridades buscan a un piloto que evadió controles tras realizar vuelos no autorizados y aterrizar de emergencia.",
-   "place": "Florida, Estados Unidos",
-   "lat": 27.6648,
-   "lon": -81.5158,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796673894000,
-   "cat": "Geopolítica",
-   "sev": 2,
-   "title": "Tres adolescentes acusados por el homicidio de un chef en el metro de Nueva York",
-   "summary": "La justicia detuvo a tres jóvenes tras el ataque mortal contra un inmigrante chino en una estación neoyorquina.",
-   "place": "Nueva York, Estados Unidos",
-   "lat": 40.7128,
-   "lon": -74.006,
-   "affected": null,
    "loss": null,
    "ai": null
   }
