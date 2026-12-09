@@ -1,6 +1,54 @@
 {
- "updated": 1796830414201,
+ "updated": 1796836487606,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Tech",
+   "t": 1796835582000,
+   "cat": "Ciber",
+   "sev": 3,
+   "title": "Ciberataque a Hargreaves Lansdown compromete datos personales",
+   "summary": "Un ataque informático sustrajo números de seguros nacionales e información personal de clientes, afectando a la firma financiera.",
+   "place": "Londres, Reino Unido",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/massive-fire-torches-21-warehouses-in-indonesia?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796828715000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Incendio masivo destruye 21 almacenes en Indonesia",
+   "summary": "Un voraz incendio afectó a 21 bodegas, requiriendo el uso de un robot bombero debido al riesgo de colapso estructural.",
+   "place": "Yakarta, Indonesia",
+   "lat": -6.2088,
+   "lon": 106.8456,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796825669000,
+   "cat": "Transporte",
+   "sev": 3,
+   "title": "Caída del sistema Amadeus cancela vuelos en Japón",
+   "summary": "Una falla en el software de la empresa de servicios de viaje afectó a 14,000 viajeros en aeropuertos japoneses.",
+   "place": "Tokio, Japón",
+   "lat": 35.6762,
+   "lon": 139.6503,
+   "affected": 14000,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says?traffic_source=rss",
@@ -688,22 +736,6 @@
    "affected": 20,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796661999000,
-   "cat": "Finanzas",
-   "sev": 2,
-   "title": "Demora de archivo financiero en Nvidia por lazos de Huang",
-   "summary": "Las acciones de Nvidia caen tras retrasarse su presentación financiera debido a debilidades vinculadas a la vida personal y violaciones de políticas de Jensen Huang.",
-   "place": "Santa Clara, Estados Unidos",
-   "lat": 37.3541,
-   "lon": -121.9552,
-   "affected": null,
-   "loss": null,
-   "ai": "Nvidia es la principal empresa fabricante de chips y hardware para inteligencia artificial a nivel global."
   }
  ],
  "leaders": [
@@ -842,7 +874,12 @@
     "lon": 13.4
    },
    "live": null,
-   "news": null
+   "news": {
+    "place": "Maguncia, Alemania",
+    "lat": 52.1205,
+    "lon": 11.6276,
+    "t": 1796836487606
+   }
   },
   {
    "id": "vonderleyen",
