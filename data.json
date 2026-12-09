@@ -1,5 +1,5 @@
 {
- "updated": 1796797535105,
+ "updated": 1796805134433,
  "events": [
   {
    "id": "hvdXRoaXMuaHRtbA",
@@ -685,54 +685,6 @@
    "place": "Ciudad del Cabo, Sudáfrica",
    "lat": -33.9249,
    "lon": 18.4241,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796630855000,
-   "cat": "Infraestructura",
-   "sev": 3,
-   "title": "Ataque militar estadounidense inactiva buque petrolero en golfo de Omán",
-   "summary": "Las fuerzas de EE. UU. informaron haber deshabilitado un buque de gas licuado en el golfo de Omán. Afecta a la tripulación y la navegación regional.",
-   "place": "Golfo de Omán, Omán",
-   "lat": 24.5,
-   "lon": 58.5,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796628436000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Pakistán acusa a la inteligencia india por ataque a mina de cobre",
-   "summary": "Pakistán responsabiliza a la agencia de espionaje de India por un ataque con bomba en una mina de cobre que dejó ocho muertos. El gobierno indio rechazó las acusaciones por considerarlas infundadas.",
-   "place": "Islamabad, Pakistán",
-   "lat": 33.6844,
-   "lon": 73.0479,
-   "affected": 8,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796627164000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Alerta por virus Nipah en el sur de India tras nuevos contagios",
-   "summary": "Las autoridades de Telangana emitieron una advertencia sanitaria tras detectarse nuevos casos de virus Nipah vinculados al consumo de toddy de palma contaminado.",
-   "place": "Telangana, India",
-   "lat": 18.1124,
-   "lon": 79.0193,
    "affected": null,
    "loss": null,
    "ai": null
