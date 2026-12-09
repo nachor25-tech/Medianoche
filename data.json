@@ -1,6 +1,22 @@
 {
- "updated": 1796771597755,
+ "updated": 1796775412250,
  "events": [
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796774400000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Misil de los hutíes impacta torre en Riad",
+   "summary": "Los hutíes dispararon misiles balísticos y de cruce contra Arabia Saudita, impactando una torre en Riad, en medio de tensiones con Irán.",
+   "place": "Riad, Arabia Saudita",
+   "lat": 24.7136,
+   "lon": 46.6753,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss",
