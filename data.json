@@ -1,6 +1,54 @@
 {
- "updated": 1796818049643,
+ "updated": 1796824532413,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796821541000,
+   "cat": "Ciber",
+   "sev": 4,
+   "title": "Reino Unido advierte sobre ciberataque de Irán a dispositivos industriales",
+   "summary": "El gobierno británico advierte que es altamente probable que Irán esté detrás de un ciberataque dirigido a dispositivos industriales.",
+   "place": "Londres, Reino Unido",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796820583000,
+   "cat": "Infraestructura",
+   "sev": 4,
+   "title": "Corte en Irán por brote de gripe y escasez de gas",
+   "summary": "Irán realiza un cierre público y suspensión de oficinas debido a un brote de gripe y escasez de gas agravada por ataques a su infraestructura energética.",
+   "place": "Teherán, Irán",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-sv-bangladesh-dengue-outbreak-hospitals-climate-weather?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796812723000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Brote de dengue colapsa hospitales en Bangladesh",
+   "summary": "Un severo brote de dengue ha dejado cerca de 200.000 casos y al menos 538 muertes, tensionando los hospitales en Bangladesh.",
+   "place": "Daca, Bangladesh",
+   "lat": 23.8103,
+   "lon": 90.4125,
+   "affected": 200000,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Nfc291cmNlPXJzcw",
    "url": "https://www.aljazeera.com/news/2026/12/9/india-quarantines-over-400-people-after-nipah-outbreak-deaths?traffic_source=rss",
@@ -676,10 +724,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Washington D. C., Estados Unidos",
-    "lat": 38.8951,
-    "lon": -77.0364,
-    "t": 1796812051857
+    "place": "Washington D.C., Estados Unidos",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "t": 1796824532413
    }
   },
   {
