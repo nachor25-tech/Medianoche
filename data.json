@@ -1,6 +1,38 @@
 {
- "updated": 1796863758624,
+ "updated": 1796870995145,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796865371000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Protestas y enfrentamientos en Beirut",
+   "summary": "Partidarios de Hezbolá se enfrentaron con la policía antidisturbios cerca de la sede oficial del primer ministro en Beirut.",
+   "place": "Beirut, Líbano",
+   "lat": 33.8938,
+   "lon": 35.5018,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/10/cases-of-dengue-increase-by-40-percent-in-andean-countries-including-peru?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796865344000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Aumento de casos de dengue en países andinos",
+   "summary": "La Organización Panamericana de la Salud reporta un incremento del 40% en los casos de dengue en países como Perú y Ecuador.",
+   "place": "Lima, Perú",
+   "lat": -12.0464,
+   "lon": -77.0428,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "liZXItYXR0YWNrLw",
    "url": "https://www.eastlothiancourier.com/news/national/26804765.investment-giant-hargreaves-lansdown-hit-cyber-attack/",
@@ -34,6 +66,22 @@
    "ai": null
   },
   {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/haiti-gang-violence-drives-families-from-their-homes-in-carrefour?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796854212000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Violencia de pandillas en Haití desplaza familias",
+   "summary": "Ataques de pandillas y enfrentamientos con las fuerzas de seguridad obligan a los residentes a huir de sus hogares en Carrefour.",
+   "place": "Carrefour, Haití",
+   "lat": 18.5333,
+   "lon": -72.4167,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
    "id": "LWF0dGFjay5odG1s",
    "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
    "source": "NYT",
@@ -61,6 +109,22 @@
    "place": "Islamabad, Pakistán",
    "lat": 33.6844,
    "lon": 73.0479,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796850157000,
+   "cat": "Finanzas",
+   "sev": 3,
+   "title": "Reserva Federal de EE. UU. sube las tasas de interés",
+   "summary": "La Reserva Federal incrementó las tasas de interés y proyecta nuevas alzas para 2027, a pesar de las críticas de la administración.",
+   "place": "Washington D. C., Estados Unidos",
+   "lat": 38.8951,
+   "lon": -77.0364,
    "affected": null,
    "loss": null,
    "ai": null
@@ -768,22 +832,6 @@
    "affected": 14000000,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796696069000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Intensos combates en el sur de Somalia dejan hasta 100 muertos",
-   "summary": "Se intensificaron los enfrentamientos en el suroeste de Somalia entre el gobierno central y un líder estatal destituido, provocando hasta un centenar de muertes.",
-   "place": "Somalia",
-   "lat": 2.0469,
-   "lon": 45.3182,
-   "affected": 100,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -804,10 +852,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Washington D.C., Estados Unidos",
-    "lat": 38.9072,
-    "lon": -77.0369,
-    "t": 1796824532413
+    "place": "Washington D. C., Estados Unidos",
+    "lat": 38.8951,
+    "lon": -77.0364,
+    "t": 1796870995145
    }
   },
   {
@@ -855,10 +903,10 @@
    },
    "live": null,
    "news": {
-    "place": "Nueva Delhi, India",
-    "lat": 28.6139,
-    "lon": 77.209,
-    "t": 1796327298210
+    "place": "Toronto, Canadá",
+    "lat": 43.6532,
+    "lon": -79.3832,
+    "t": 1796870995145
    }
   },
   {
