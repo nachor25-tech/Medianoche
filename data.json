@@ -1,6 +1,22 @@
 {
- "updated": 1796931869770,
+ "updated": 1796936210563,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796930591000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataque ucraniano en Taganrog deja 14 muertos",
+   "summary": "Un ataque ucraniano contra la ciudad rusa de Taganrog causó la muerte de 14 personas y dejó nueve desaparecidos, según las autoridades locales.",
+   "place": "Taganrog, Rusia",
+   "lat": 47.2167,
+   "lon": 38.9333,
+   "affected": 14,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure?traffic_source=rss",
@@ -765,22 +781,6 @@
    "place": "Nueva York, Estados Unidos",
    "lat": 40.7128,
    "lon": -74.006,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796761923000,
-   "cat": "Infraestructura",
-   "sev": 4,
-   "title": "Ataque iraní a buque gasero catarí",
-   "summary": "Un ataque iraní afectó al buque gasero 'Umm Slal' de Catar, generando preocupación regional y cuestionamientos sobre el rol mediador de Doha.",
-   "place": "Catar",
-   "lat": 25.3548,
-   "lon": 51.1839,
    "affected": null,
    "loss": null,
    "ai": null
