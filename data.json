@@ -1,5 +1,5 @@
 {
- "updated": 1796913099556,
+ "updated": 1796919614662,
  "events": [
   {
    "id": "NhbXBhaWduPXJzcw",
@@ -832,38 +832,6 @@
    "affected": null,
    "loss": null,
    "ai": "El caso involucra el desvío ilegal de tecnología de aceleración de IA fabricada por Nvidia hacia China."
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-kill-dozens-in-coordinated-attacks-in-nigeria?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796742546000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataques coordinados de hombres armados en Nigeria dejan decenas de muertos",
-   "summary": "Hombres armados masacraron al menos a 80 personas en ataques coordinados que arrasaron aldeas en el estado de Plateau, afectando a residentes locales.",
-   "place": "Plateau, Nigeria",
-   "lat": 9.2182,
-   "lon": 9.5179,
-   "affected": 80,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796742282000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Evacuación masiva en Papúa tras disturbios letales",
-   "summary": "El ejército de Indonesia evacuó a miles de personas de la ciudad de Wamena, en Papúa, tras una serie de disturbios que dejaron al menos 60 muertos.",
-   "place": "Wamena, Indonesia",
-   "lat": -4.0933,
-   "lon": 138.9478,
-   "affected": 60,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -877,9 +845,9 @@
     "lon": -77.04
    },
    "live": {
-    "lat": 39.067555,
-    "lon": -75.421953,
-    "t": 1796748533020,
+    "lat": 38.267318,
+    "lon": -76.227944,
+    "t": 1796919614662,
     "status": "vuelo",
     "callsign": ""
    },
