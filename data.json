@@ -1,6 +1,22 @@
 {
- "updated": 1796919614662,
+ "updated": 1796925620026,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796920444000,
+   "cat": "Infraestructura",
+   "sev": 3,
+   "title": "Cierre de escuelas en Irán por escasez de energía",
+   "summary": "Irán cierra escuelas y universidades en al menos cinco provincias debido a una severa escasez de energía y presión económica, afectando a estudiantes y personal educativo.",
+   "place": "Teherán, Irán",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
@@ -784,54 +800,6 @@
    "affected": null,
    "loss": null,
    "ai": "El caso involucra el contrabando y desvío ilegal de chips avanzados de Nvidia diseñados para cargas de trabajo de inteligencia artificial."
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/convicted-murderer-escapes-belgian-prison-dressed-as-her-daughter?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796751686000,
-   "cat": "Infraestructura",
-   "sev": 2,
-   "title": "Fuga de prisión en Bélgica",
-   "summary": "Una asesina convicta escapó de una prisión en Bélgica disfrazada de su hija, lo que desató una búsqueda policial a nivel nacional.",
-   "place": "Bélgica",
-   "lat": 50.8503,
-   "lon": 4.3517,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796750756000,
-   "cat": "Ciber",
-   "sev": 3,
-   "title": "EE. UU. acusa a ejecutivo de Megaspeed por desviar chips de Nvidia a China",
-   "summary": "Un alto cargo de la firma singapurense Megaspeed fue acusado de conspirar para desviar tecnología de semiconductores de Nvidia hacia China, evadiendo controles de exportación.",
-   "place": "Singapur, Singapur",
-   "lat": 1.3521,
-   "lon": 103.8198,
-   "affected": null,
-   "loss": null,
-   "ai": "La medida busca restringir el acceso de China a microprocesadores avanzados de Nvidia fundamentales para el entrenamiento y desarrollo de inteligencia artificial."
-  },
-  {
-   "id": "MtY2hpbmEuaHRtbA",
-   "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-   "source": "NYT",
-   "t": 1796748383000,
-   "cat": "IA",
-   "sev": 3,
-   "title": "EE. UU. acusa a Megaspeed de desviar tecnología de Nvidia a China",
-   "summary": "Las autoridades estadounidenses presentaron cargos penales contra la empresa Megaspeed por desviar ilegalmente tecnología de inteligencia artificial de Nvidia hacia China, en medio de investigaciones sobre los vínculos del director ejecutivo.",
-   "place": "Washington D.C., Estados Unidos",
-   "lat": 38.8951,
-   "lon": -77.0364,
-   "affected": null,
-   "loss": null,
-   "ai": "El caso involucra el desvío ilegal de tecnología de aceleración de IA fabricada por Nvidia hacia China."
   }
  ],
  "leaders": [
@@ -845,9 +813,9 @@
     "lon": -77.04
    },
    "live": {
-    "lat": 38.267318,
-    "lon": -76.227944,
-    "t": 1796919614662,
+    "lat": 38.570306,
+    "lon": -76.791999,
+    "t": 1796925620026,
     "status": "vuelo",
     "callsign": ""
    },
