@@ -1,5 +1,5 @@
 {
- "updated": 1796905767373,
+ "updated": 1796913099556,
  "events": [
   {
    "id": "NhbXBhaWduPXJzcw",
@@ -862,38 +862,6 @@
    "lat": -4.0933,
    "lon": 138.9478,
    "affected": 60,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796739091000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Ataques de las RSF en Kordofán del Sur dejan 14 civiles muertos",
-   "summary": "Fuerzas sudanesas avanzan hacia las regiones de Darfur y Kordofán, matando a civiles y forzando la huida de miles de personas.",
-   "place": "Kordofán del Sur, Sudán",
-   "lat": 11.4556,
-   "lon": 30.1558,
-   "affected": 14,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/8/mpox-outbreak-declared-in-toronto-what-we-know?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796737343000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Declaran brote de viruela del mono en Toronto",
-   "summary": "Autoridades sanitarias de Toronto confirman nuevos casos de la infección viral desde septiembre.",
-   "place": "Toronto, Canadá",
-   "lat": 43.6532,
-   "lon": -79.3832,
-   "affected": 113,
    "loss": null,
    "ai": null
   }
