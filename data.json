@@ -1,6 +1,38 @@
 {
- "updated": 1796859361216,
+ "updated": 1796863758624,
  "events": [
+  {
+   "id": "liZXItYXR0YWNrLw",
+   "url": "https://www.eastlothiancourier.com/news/national/26804765.investment-giant-hargreaves-lansdown-hit-cyber-attack/",
+   "source": "eastlothiancourier.com",
+   "t": 1796859900000,
+   "cat": "Ciber",
+   "sev": 3,
+   "title": "Ciberataque afecta al gigante de inversiones Hargreaves Lansdown",
+   "summary": "La firma británica de inversiones Hargreaves Lansdown sufrió un ciberataque que compromete la seguridad de sus sistemas. Afecta a clientes y usuarios de la plataforma financiera.",
+   "place": "Londres, Reino Unido",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "pYy1wcmVzc3VyZS8",
+   "url": "https://kesq.com/news/national-world/cnn-world/2026/12/09/iran-imposes-public-sector-shutdown-amid-gas-shortages-as-us-ramps-up-economic-pressure/",
+   "source": "kesq.com",
+   "t": 1796859900000,
+   "cat": "Infraestructura",
+   "sev": 3,
+   "title": "Corte y cierre en Irán por escasez de gas",
+   "summary": "Irán impuso un cierre del sector público debido a una severa escasez de gas agravada por la presión económica internacional. Afecta a los trabajadores y servicios públicos del país.",
+   "place": "Teherán, Irán",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "LWF0dGFjay5odG1s",
    "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
@@ -750,22 +782,6 @@
    "lat": 2.0469,
    "lon": 45.3182,
    "affected": 100,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796688000000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Misil derribado sobre Riad en medio de tensiones con Irán",
-   "summary": "Un misil fue interceptado sobre la capital saudí mientras la diplomacia busca frenar el conflicto bélico.",
-   "place": "Riad, Arabia Saudita",
-   "lat": 24.7136,
-   "lon": 46.6753,
-   "affected": null,
    "loss": null,
    "ai": null
   }
