@@ -1,6 +1,22 @@
 {
- "updated": 1796940973053,
+ "updated": 1796946333807,
  "events": [
+  {
+   "id": "dGF0dW1iby5odG1s",
+   "url": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
+   "source": "NYT",
+   "t": 1796946001000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Ataques con drones en Colombia",
+   "summary": "Ataques con drones explosivos amenazan a civiles en ciudades y pueblos colombianos, marcando una expansión táctica.",
+   "place": "Colombia",
+   "lat": 4.570868,
+   "lon": -74.297333,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
@@ -765,22 +781,6 @@
    "place": "Riad, Arabia Saudita",
    "lat": 24.7136,
    "lon": 46.6753,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796769528000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Patrullas de la Guardia Nacional en el metro de Nueva York",
-   "summary": "Se reforzó la seguridad en el sistema de transporte de Nueva York con la Guardia Nacional tras el asesinato a golpes de un ciudadano chino.",
-   "place": "Nueva York, Estados Unidos",
-   "lat": 40.7128,
-   "lon": -74.006,
    "affected": null,
    "loss": null,
    "ai": null
