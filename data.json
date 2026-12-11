@@ -1,6 +1,22 @@
 {
- "updated": 1796990217587,
+ "updated": 1796995799303,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796994993000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Asesinato de general ucraniano con coche bomba en Kyiv",
+   "summary": "Un coche bomba mató al general de brigada Serhi Sirchenko en el centro de Kyiv, un ataque clasificado como acto terrorista que afecta la seguridad en la capital de Ucrania.",
+   "place": "Kyiv, Ucrania",
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
@@ -718,38 +734,6 @@
    "lat": 35.6762,
    "lon": 139.6503,
    "affected": 14000,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796821541000,
-   "cat": "Ciber",
-   "sev": 4,
-   "title": "Reino Unido advierte sobre ciberataque de Irán a dispositivos industriales",
-   "summary": "El gobierno británico advierte que es altamente probable que Irán esté detrás de un ciberataque dirigido a dispositivos industriales.",
-   "place": "Londres, Reino Unido",
-   "lat": 51.5074,
-   "lon": -0.1278,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796820583000,
-   "cat": "Infraestructura",
-   "sev": 4,
-   "title": "Corte en Irán por brote de gripe y escasez de gas",
-   "summary": "Irán realiza un cierre público y suspensión de oficinas debido a un brote de gripe y escasez de gas agravada por ataques a su infraestructura energética.",
-   "place": "Teherán, Irán",
-   "lat": 35.6892,
-   "lon": 51.389,
-   "affected": null,
    "loss": null,
    "ai": null
   }
