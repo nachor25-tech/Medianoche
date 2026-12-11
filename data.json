@@ -1,6 +1,38 @@
 {
- "updated": 1796970833075,
+ "updated": 1796978442303,
  "events": [
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796977672000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Barrio de Puerto Príncipe bajo asedio por enfrentamientos con pandillas",
+   "summary": "Residentes del barrio Carrefour en Puerto Príncipe se encuentran atrapados mientras las tropas combaten a bandas armadas en la zona.",
+   "place": "Puerto Príncipe, Haití",
+   "lat": 18.5944,
+   "lon": -72.3074,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796975996000,
+   "cat": "Finanzas",
+   "sev": 3,
+   "title": "Desplome de mercados bursátiles en Asia por temor a la IA y tasas",
+   "summary": "Las bolsas de Taiwán y Corea del Sur lideran una fuerte caída bursátil, con descensos del 5,3% en sus índices de referencia.",
+   "place": "Seúl, Corea del Sur",
+   "lat": 37.5665,
+   "lon": 126.978,
+   "affected": null,
+   "loss": null,
+   "ai": "El temor de los inversores sobre el impacto y los riesgos del avance de la inteligencia artificial contribuyó a la fuerte caída bursátil."
+  },
   {
    "id": "F0dGFja3MuaHRtbA",
    "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
@@ -48,6 +80,22 @@
    "affected": null,
    "loss": 10000000000,
    "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796962738000,
+   "cat": "IA",
+   "sev": 3,
+   "title": "Anthropic advierte sobre el aumento de riesgos catastróficos en IA",
+   "summary": "Los creadores de Claude afirman que los peligros cataclísmicos por desalineación y desarrollo automatizado de la IA han aumentado desde agosto.",
+   "place": "San Francisco, Estados Unidos",
+   "lat": 37.7749,
+   "lon": -122.4194,
+   "affected": null,
+   "loss": null,
+   "ai": "La empresa advierte sobre riesgos existenciales y de desalineación en sistemas avanzados de inteligencia artificial."
   },
   {
    "id": "NhbXBhaWduPXJzcw",
@@ -672,86 +720,6 @@
    "affected": 200000,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/9/india-quarantines-over-400-people-after-nipah-outbreak-deaths?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796805314000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Brote del virus Nipah en el sur de India deja cuatro muertos",
-   "summary": "Las autoridades sanitarias de India han puesto en cuarentena a más de 400 personas e intensificado las medidas de saneamiento tras la muerte de cuatro personas por el virus Nipah.",
-   "place": "Kerala, India",
-   "lat": 10.8505,
-   "lon": 76.2711,
-   "affected": 404,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796804614000,
-   "cat": "Infraestructura",
-   "sev": 4,
-   "title": "Ataque con misil hutí a la Torre Kingdom en Riad deja 13 heridos",
-   "summary": "Un proyectil lanzado por los rebeldes hutíes impactó un rascacielos en Riad, dejando al menos 13 heridos y afectando la seguridad civil en Arabia Saudita.",
-   "place": "Riad, Arabia Saudita",
-   "lat": 24.7136,
-   "lon": 46.6753,
-   "affected": 13,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "cmF0dGFjay5odG1s",
-   "url": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
-   "source": "NYT",
-   "t": 1796803917000,
-   "cat": "Ciber",
-   "sev": 4,
-   "title": "Ciberataque afecta operaciones en línea de Woolworths",
-   "summary": "El supermercado más grande de Australia se vio obligado a cerrar sus operaciones en línea durante dos días tras un importante ciberataque.",
-   "place": "Sídney, Australia",
-   "lat": -33.8688,
-   "lon": 151.2093,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796803111000,
-   "cat": "Ciber",
-   "sev": 4,
-   "title": "Hackeo masivo a base de datos de Woolworths en Australia",
-   "summary": "Hackeos habilitados por IA permitieron la brecha de una base de datos con 14 millones de registros de clientes, forzando el cierre de compras en línea.",
-   "place": "Sídney, Australia",
-   "lat": -33.8688,
-   "lon": 151.2093,
-   "affected": 14000000,
-   "loss": null,
-   "ai": "Los atacantes utilizaron herramientas habilitadas por inteligencia artificial para vulnerar la base de datos."
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796802226000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Corea del Norte dispara múltiples misiles balísticos de corto alcance",
-   "summary": "El ejército de Corea del Sur reportó el lanzamiento de proyectiles desde el área de Pionyang hacia el Mar de Japón.",
-   "place": "Pionyang, Corea del Norte",
-   "lat": 39.0392,
-   "lon": 125.7625,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -772,10 +740,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Washington D. C., Estados Unidos",
-    "lat": 38.8951,
-    "lon": -77.0364,
-    "t": 1796877724258
+    "place": "Miami, Estados Unidos",
+    "lat": 25.7617,
+    "lon": -80.1918,
+    "t": 1796978442303
    }
   },
   {
@@ -789,10 +757,10 @@
    },
    "live": null,
    "news": {
-    "place": "Pekín, China",
-    "lat": 39.9042,
-    "lon": 116.4074,
-    "t": 1796203807055
+    "place": "Miami, Estados Unidos",
+    "lat": 25.7617,
+    "lon": -80.1918,
+    "t": 1796978442303
    }
   },
   {
