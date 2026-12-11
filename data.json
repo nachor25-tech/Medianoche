@@ -1,5 +1,5 @@
 {
- "updated": 1796995799303,
+ "updated": 1797001898064,
  "events": [
   {
    "id": "NhbXBhaWduPXJzcw",
@@ -702,38 +702,6 @@
    "lat": 51.5074,
    "lon": -0.1278,
    "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/massive-fire-torches-21-warehouses-in-indonesia?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796828715000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Incendio masivo destruye 21 almacenes en Indonesia",
-   "summary": "Un voraz incendio afectó a 21 bodegas, requiriendo el uso de un robot bombero debido al riesgo de colapso estructural.",
-   "place": "Yakarta, Indonesia",
-   "lat": -6.2088,
-   "lon": 106.8456,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796825669000,
-   "cat": "Transporte",
-   "sev": 3,
-   "title": "Caída del sistema Amadeus cancela vuelos en Japón",
-   "summary": "Una falla en el software de la empresa de servicios de viaje afectó a 14,000 viajeros en aeropuertos japoneses.",
-   "place": "Tokio, Japón",
-   "lat": 35.6762,
-   "lon": 139.6503,
-   "affected": 14000,
    "loss": null,
    "ai": null
   }
