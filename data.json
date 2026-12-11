@@ -1,5 +1,5 @@
 {
- "updated": 1797019010924,
+ "updated": 1797023015288,
  "events": [
   {
    "id": "Y19zb3VyY2U9cnNz",
@@ -640,22 +640,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796850157000,
-   "cat": "Finanzas",
-   "sev": 3,
-   "title": "Reserva Federal de EE. UU. sube las tasas de interés",
-   "summary": "La Reserva Federal incrementó las tasas de interés y proyecta nuevas alzas para 2027, a pesar de las críticas de la administración.",
-   "place": "Washington D. C., Estados Unidos",
-   "lat": 38.8951,
-   "lon": -77.0364,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -727,10 +711,10 @@
    },
    "live": null,
    "news": {
-    "place": "Canadá",
-    "lat": 56.1304,
-    "lon": -106.3468,
-    "t": 1797019010924
+    "place": "Canada",
+    "lat": 56.130366,
+    "lon": -106.346771,
+    "t": 1797023015288
    }
   },
   {
