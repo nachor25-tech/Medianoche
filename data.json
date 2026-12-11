@@ -1,5 +1,5 @@
 {
- "updated": 1797027533527,
+ "updated": 1797032004289,
  "events": [
   {
    "id": "NhbXBhaWduPXJzcw",
@@ -711,10 +711,10 @@
    },
    "live": null,
    "news": {
-    "place": "Canadá",
-    "lat": 56.1304,
-    "lon": -106.3468,
-    "t": 1797027533527
+    "place": "Canada",
+    "lat": 56.130366,
+    "lon": -106.346771,
+    "t": 1797032004289
    }
   },
   {
