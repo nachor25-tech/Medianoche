@@ -1,6 +1,22 @@
 {
- "updated": 1796958716338,
+ "updated": 1796964947278,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Tech",
+   "t": 1796958179000,
+   "cat": "Ciber",
+   "sev": 4,
+   "title": "Brecha de seguridad expone pasaportes de la realeza británica y ex-PMs",
+   "summary": "Una investigación gubernamental analiza una filtración de datos que expone documentos de identidad, afectando a figuras públicas como los duques de Sussex.",
+   "place": "Londres, Reino Unido",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Nfc291cmNlPXJzcw",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss",
