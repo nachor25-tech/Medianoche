@@ -1,6 +1,38 @@
 {
- "updated": 1796946333807,
+ "updated": 1796951996332,
  "events": [
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796947200000,
+   "cat": "Infraestructura",
+   "sev": 3,
+   "title": "Cierre de escuelas en Irán por escasez de energía",
+   "summary": "Irán cierra algunas escuelas y universidades para ahorrar energía ante la escasez durante la guerra.",
+   "place": "Teherán, Irán",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796946440000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Inundaciones devastadoras en el noreste de Afganistán",
+   "summary": "Fuertes inundaciones azotan partes de la provincia de Badajshán, causando daños materiales y desplazamientos.",
+   "place": "Badajshán, Afganistán",
+   "lat": 36.7347,
+   "lon": 70.8116,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "dGF0dW1iby5odG1s",
    "url": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
@@ -750,38 +782,6 @@
    "lat": 38.8951,
    "lon": -77.0364,
    "affected": 250,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796778990000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Arabia Saudita intercepta misiles de los hutíes sobre Riad",
-   "summary": "Una explosión sacudió Riad tras la intercepción de dos misiles lanzados desde Yemen por parte de la coalición liderada por Arabia Saudita.",
-   "place": "Riad, Arabia Saudita",
-   "lat": 24.7136,
-   "lon": 46.6753,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796774400000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Misil de los hutíes impacta torre en Riad",
-   "summary": "Los hutíes dispararon misiles balísticos y de cruce contra Arabia Saudita, impactando una torre en Riad, en medio de tensiones con Irán.",
-   "place": "Riad, Arabia Saudita",
-   "lat": 24.7136,
-   "lon": 46.6753,
-   "affected": null,
    "loss": null,
    "ai": null
   }
