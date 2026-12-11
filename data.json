@@ -1,6 +1,38 @@
 {
- "updated": 1796984610002,
+ "updated": 1796990217587,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1796987753000,
+   "cat": "IA",
+   "sev": 3,
+   "title": "Jensen Huang testifica en EE. UU. tras admitir contrabando de chips de IA a China",
+   "summary": "El director ejecutivo de Nvidia declaró ante legisladores estadounidenses en medio de preocupaciones de seguridad nacional por la venta y contrabando de semiconductores de IA hacia China.",
+   "place": "Washington D. C., Estados Unidos",
+   "lat": 38.8951,
+   "lon": -77.0364,
+   "affected": null,
+   "loss": null,
+   "ai": "El suceso gira en torno al contrabando y control comercial de chips especializados en inteligencia artificial."
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796984784000,
+   "cat": "Infraestructura",
+   "sev": 4,
+   "title": "Ataques rusos matan al menos a 16 personas y dañan infraestructura en Ucrania",
+   "summary": "Bombardeos rusos dirigidos a puentes clave e infraestructura dividen el territorio ucraniano y dejan al menos 16 muertos, según informó el presidente Volodímir Zelenski.",
+   "place": "Ucrania",
+   "lat": 48.3794,
+   "lon": 31.1656,
+   "affected": 16,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege?traffic_source=rss",
@@ -16,6 +48,22 @@
    "affected": null,
    "loss": null,
    "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1796977280000,
+   "cat": "IA",
+   "sev": 4,
+   "title": "Alerta en el Reino Unido por ataques automatizados con IA",
+   "summary": "Un alto cargo de tecnología de defensa advirtió que una guerra cibernética impulsada por inteligencia artificial podría paralizar naciones en pocos minutos.",
+   "place": "Londres, Reino Unido",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "affected": null,
+   "loss": null,
+   "ai": "La alerta se centra en la capacidad de la inteligencia artificial para ejecutar ciberataques bélicos a gran escala de forma automatizada."
   },
   {
    "id": "Nfc291cmNlPXJzcw",
@@ -704,22 +752,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-sv-bangladesh-dengue-outbreak-hospitals-climate-weather?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796812723000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Brote de dengue colapsa hospitales en Bangladesh",
-   "summary": "Un severo brote de dengue ha dejado cerca de 200.000 casos y al menos 538 muertes, tensionando los hospitales en Bangladesh.",
-   "place": "Daca, Bangladesh",
-   "lat": 23.8103,
-   "lon": 90.4125,
-   "affected": 200000,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -743,7 +775,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1796978442303
+    "t": 1796990217587
    }
   },
   {
@@ -760,7 +792,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1796978442303
+    "t": 1796990217587
    }
   },
   {
@@ -888,10 +920,10 @@
    },
    "live": null,
    "news": {
-    "place": "London, Reino Unido",
-    "lat": 51.5074,
-    "lon": -0.1278,
-    "t": 1796667867242
+    "place": "Ucrania",
+    "lat": 48.3794,
+    "lon": 31.1656,
+    "t": 1796990217587
    }
   },
   {
@@ -1025,10 +1057,10 @@
    },
    "live": null,
    "news": {
-    "place": "Nvidia",
-    "lat": 37.3688,
-    "lon": -122.0363,
-    "t": 1796893063676
+    "place": "Washington D. C., Estados Unidos",
+    "lat": 38.8951,
+    "lon": -77.0364,
+    "t": 1796990217587
    }
   },
   {
