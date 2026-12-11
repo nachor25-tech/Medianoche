@@ -1,6 +1,38 @@
 {
- "updated": 1797023015288,
+ "updated": 1797027533527,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Tech",
+   "t": 1797024147000,
+   "cat": "Ciber",
+   "sev": 3,
+   "title": "Brecha de datos en Ryanair y Gumtree afecta a medio millón de pasajeros",
+   "summary": "Una filtración de seguridad expuso información privada de clientes en la aerolínea Ryanair y la plataforma Gumtree. Afecta a medio millón de pasajeros y usuarios de Reino Unido.",
+   "place": "Londres, Reino Unido",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "affected": 500000,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797023744000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataque ruso contra un autobús en Zaporiyia deja 20 muertos",
+   "summary": "Un ataque de las fuerzas rusas impactó contra un autobús municipal en Zaporiyia, matando a 20 personas en Ucrania.",
+   "place": "Zaporiyia, Ucrania",
+   "lat": 47.8388,
+   "lon": 35.1396,
+   "affected": 20,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss",
@@ -14,6 +46,22 @@
    "lat": 51.5074,
    "lon": -0.1278,
    "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/are-the-uks-border-policies-making-small-boat-crossings-deadlier?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797013897000,
+   "cat": "Transporte",
+   "sev": 3,
+   "title": "Niña de 11 años muere en cruce del Canal de la Mancha",
+   "summary": "Una niña de 11 años falleció mientras intentaba cruzar el Canal de la Mancha en una pequeña embarcación, en medio de tensiones por políticas migratorias.",
+   "place": "Canal de la Mancha, Reino Unido",
+   "lat": 50.8278,
+   "lon": 1.3324,
+   "affected": 1,
    "loss": null,
    "ai": null
   },
@@ -592,54 +640,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/haiti-gang-violence-drives-families-from-their-homes-in-carrefour?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796854212000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Violencia de pandillas en Haití desplaza familias",
-   "summary": "Ataques de pandillas y enfrentamientos con las fuerzas de seguridad obligan a los residentes a huir de sus hogares en Carrefour.",
-   "place": "Carrefour, Haití",
-   "lat": 18.5333,
-   "lon": -72.4167,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "LWF0dGFjay5odG1s",
-   "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
-   "source": "NYT",
-   "t": 1796852328000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataque con dron explosivo contra el helicóptero del presidente de Colombia",
-   "summary": "Un dron explosivo atacó el helicóptero del presidente colombiano Abelardo De La Espriella, matando a una persona a varias cuadras de la zona de aterrizaje. El atentado afecta la seguridad del mandatario y genera alta tensión institucional.",
-   "place": "Bogotá, Colombia",
-   "lat": 4.711,
-   "lon": -74.0721,
-   "affected": 1,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jay1taW5lLmh0bWw",
-   "url": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
-   "source": "NYT",
-   "t": 1796850896000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Pakistán y Afganistán intercambian ataques tras asalto a proyecto minero",
-   "summary": "Un ataque insurgente contra un importante proyecto minero en Pakistán desató enfrentamientos y bombardeos cruzados con Afganistán, expandiendo el conflicto abierto entre ambos países a una nueva región.",
-   "place": "Islamabad, Pakistán",
-   "lat": 33.6844,
-   "lon": 73.0479,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -711,10 +711,10 @@
    },
    "live": null,
    "news": {
-    "place": "Canada",
-    "lat": 56.130366,
-    "lon": -106.346771,
-    "t": 1797023015288
+    "place": "Canadá",
+    "lat": 56.1304,
+    "lon": -106.3468,
+    "t": 1797027533527
    }
   },
   {
@@ -808,10 +808,10 @@
    },
    "live": null,
    "news": {
-    "place": "Ucrania",
-    "lat": 48.3794,
-    "lon": 31.1656,
-    "t": 1796990217587
+    "place": "Kyiv, Ucrania",
+    "lat": 50.4501,
+    "lon": 30.5234,
+    "t": 1797027533527
    }
   },
   {
