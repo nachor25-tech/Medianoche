@@ -1,6 +1,22 @@
 {
- "updated": 1797013163788,
+ "updated": 1797019010924,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797015038000,
+   "cat": "Ciber",
+   "sev": 4,
+   "title": "Brecha expone datos de pasaportes de Modi, Altman y figuras públicas",
+   "summary": "Fallos en sistemas de inmigración de seis países permitieron a un hacker acceder a detalles de pasaportes, afectando a personalidades destacadas.",
+   "place": "Londres, Reino Unido",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "wtZ2F0ZXMuaHRtbA",
    "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
@@ -46,6 +62,22 @@
    "lat": 50.4501,
    "lon": 30.5234,
    "affected": 4,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797001353000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Casos de ébola en RD Congo superan los 13,000 por inseguridad",
+   "summary": "La escalada de violencia y la falta de vacunas dificultan el control de la epidemia de ébola en la República Democrática del Congo.",
+   "place": "Kinshasa, República Democrática del Congo",
+   "lat": -4.4419,
+   "lon": 15.2663,
+   "affected": 13000,
    "loss": null,
    "ai": null
   },
@@ -624,38 +656,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796845734000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Brote del virus Nipah en el sur de India deja cinco muertos",
-   "summary": "Un brote del virus Nipah causa cinco muertes en el sur de India, vinculado al consumo de bebidas contaminadas.",
-   "place": "Kerala, India",
-   "lat": 10.8505,
-   "lon": 76.2711,
-   "affected": 5,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Tech",
-   "t": 1796843108000,
-   "cat": "Ciber",
-   "sev": 3,
-   "title": "Vulnerabilidad en software de Microsoft exige parche urgente",
-   "summary": "La NCSC advierte sobre una debilidad en el software de Microsoft que podría permitir a actores maliciosos ejecutar código de forma remota.",
-   "place": "Londres, Reino Unido",
-   "lat": 51.5074,
-   "lon": -0.1278,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -727,10 +727,10 @@
    },
    "live": null,
    "news": {
-    "place": "Europa y Canadá",
-    "lat": 50.8503,
-    "lon": 4.3517,
-    "t": 1796893063676
+    "place": "Canadá",
+    "lat": 56.1304,
+    "lon": -106.3468,
+    "t": 1797019010924
    }
   },
   {
