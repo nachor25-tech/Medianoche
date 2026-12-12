@@ -1,6 +1,22 @@
 {
- "updated": 1797042874516,
+ "updated": 1797048915137,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797045254000,
+   "cat": "Ciber",
+   "sev": 4,
+   "title": "Maryland declara estado de emergencia por ciberataques",
+   "summary": "Ciberataques masivos cerraron sitios web gubernamentales en EE. UU., obligando al gobernador de Maryland a declarar estado de emergencia.",
+   "place": "Maryland, Estados Unidos",
+   "lat": 39.0458,
+   "lon": -76.6413,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss",
@@ -576,38 +592,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796875628000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Brote mortal de ébola en el este de la República Democrática del Congo",
-   "summary": "La violencia en el este del país complica los esfuerzos de la OMS para contener el peor brote de ébola registrado.",
-   "place": "Kivu del Norte, República Democrática del Congo",
-   "lat": -1.5,
-   "lon": 29.2,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796874176000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Intensos ataques aéreos en Saná tras escalada entre Arabia Saudita y hutíes",
-   "summary": "Fuerzas gubernamentales informaron de 133 ataques aéreos en 24 horas contra posiciones hutíes en Saná.",
-   "place": "Saná, Yemen",
-   "lat": 15.3694,
-   "lon": 44.191,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -682,7 +666,7 @@
     "place": "Toronto, Canadá",
     "lat": 43.6532,
     "lon": -79.3832,
-    "t": 1797042874516
+    "t": 1797048915137
    }
   },
   {
