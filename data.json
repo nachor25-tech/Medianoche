@@ -1,6 +1,22 @@
 {
- "updated": 1797054832821,
+ "updated": 1797060038935,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797058315000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Explosiones en fábrica de explosivos en Serbia obligan a evacuaciones",
+   "summary": "Fuertes explosiones en una planta de explosivos en Baric obligaron a la evacuación de residentes locales sin reportes inmediatos de víctimas.",
+   "place": "Belgrado, Serbia",
+   "lat": 44.65,
+   "lon": 20.28,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
@@ -30,6 +46,38 @@
    "lat": 53.3498,
    "lon": -6.2603,
    "affected": 500000,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797039708000,
+   "cat": "Ciber",
+   "sev": 4,
+   "title": "Brecha de seguridad global expone datos de pasaportes",
+   "summary": "Fallas de seguridad en seis países expusieron millones de registros de pasaportes, afectando a figuras públicas como el príncipe Enrique y Narendra Modi.",
+   "place": "Global",
+   "lat": 0,
+   "lon": 0,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1797038730000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Ataque armado en centro islámico en Milwaukee deja víctimas",
+   "summary": "Un tiroteo dirigido contra la comunidad musulmana en un centro islámico de Milwaukee dejó un muerto y al sospechoso abatido.",
+   "place": "Milwaukee, Estados Unidos",
+   "lat": 43.0389,
+   "lon": -87.9065,
+   "affected": 1,
    "loss": null,
    "ai": null
   },
@@ -560,22 +608,6 @@
    "affected": 25,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/cyberattacks-against-australias-retailers-expand?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796885432000,
-   "cat": "Ciber",
-   "sev": 4,
-   "title": "Ciberataques masivos contra comercios en Australia",
-   "summary": "Al menos 14 empresas australianas, incluyendo Woolworths y Australia Post, reportaron ciberataques que afectan sus operaciones.",
-   "place": "Australia",
-   "lat": -25.2744,
-   "lon": 133.7751,
-   "affected": 14,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -650,7 +682,7 @@
     "place": "Toronto, Canadá",
     "lat": 43.6532,
     "lon": -79.3832,
-    "t": 1797054832821
+    "t": 1797060038935
    }
   },
   {
