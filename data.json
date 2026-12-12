@@ -1,6 +1,38 @@
 {
- "updated": 1797060038935,
+ "updated": 1797065969273,
  "events": [
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797064515000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Explosión en fábrica de defensa en Serbia deja cientos de heridos",
+   "summary": "Una potente explosión en una planta de explosivos y defensa cerca de Belgrado dejó cientos de heridos y temor por víctimas mortales, afectando a la población local.",
+   "place": "Belgrado, Serbia",
+   "lat": 44.8176,
+   "lon": 20.4633,
+   "affected": 700,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797058790000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Ataque israelí en Gaza mata al basquetbolista palestino Musa",
+   "summary": "Un ataque israelí en el campamento de refugiados de Maghazi mató al jugador de baloncesto Musa Khaled Musa, afectando a la comunidad deportiva palestina.",
+   "place": "Gaza, Territorios Palestinos",
+   "lat": 31.4167,
+   "lon": 34.3333,
+   "affected": 1,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
@@ -590,22 +622,6 @@
    "lat": 39.0392,
    "lon": 125.7625,
    "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796887666000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Secuestro masivo en escuela de Nigeria",
-   "summary": "Homombres armados irrumpieron en una escuela en Nigeria, matando a un profesor y secuestrando a 25 estudiantes.",
-   "place": "Nigeria",
-   "lat": 9.082,
-   "lon": 8.6753,
-   "affected": 25,
    "loss": null,
    "ai": null
   }
