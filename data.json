@@ -1,5 +1,5 @@
 {
- "updated": 1797048915137,
+ "updated": 1797054832821,
  "events": [
   {
    "id": "Y19zb3VyY2U9cnNz",
@@ -14,6 +14,22 @@
    "lat": 39.0458,
    "lon": -76.6413,
    "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797041127000,
+   "cat": "Ciber",
+   "sev": 3,
+   "title": "Brecha de datos en Ryanair afecta a medio millón de pasajeros",
+   "summary": "Una filtración de datos en la aerolínea Ryanair afectó a 500,000 pasajeros, aunque se confirmó que no se expusieron detalles de pago.",
+   "place": "Dublín, Irlanda",
+   "lat": 53.3498,
+   "lon": -6.2603,
+   "affected": 500000,
    "loss": null,
    "ai": null
   },
@@ -560,38 +576,6 @@
    "affected": 14,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/10/half-country-iran-azerbaijan-ties-sour-following-aliyevs-us-visit?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796878997000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Tensión diplomática entre Irán y Azerbaiyán tras visita de Aliyev a EE. UU.",
-   "summary": "Las relaciones entre Irán y Azerbaiyán se deterioran tras la visita del presidente a EE. UU., en un contexto de tensiones regionales.",
-   "place": "Teherán, Irán",
-   "lat": 35.6892,
-   "lon": 51.389,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "1dGJyZWFrLmh0bWw",
-   "url": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
-   "source": "NYT",
-   "t": 1796878870000,
-   "cat": "Infraestructura",
-   "sev": 4,
-   "title": "Crisis médica en Irán por sanciones y guerra económica de EE. UU.",
-   "summary": "El sistema médico de Irán colapsa debido a las sanciones, bloqueos y el conflicto con Estados Unidos e Israel, afectando a la población.",
-   "place": "Teherán, Irán",
-   "lat": 35.6892,
-   "lon": 51.389,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -666,7 +650,7 @@
     "place": "Toronto, Canadá",
     "lat": 43.6532,
     "lon": -79.3832,
-    "t": 1797048915137
+    "t": 1797054832821
    }
   },
   {
