@@ -1,6 +1,38 @@
 {
- "updated": 1797097396139,
+ "updated": 1797100849222,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797099174000,
+   "cat": "Ciber",
+   "sev": 3,
+   "title": "Incidente de ciberseguridad en la Autoridad de Energía Atómica del Reino Unido",
+   "summary": "La agencia de investigación de fusión nuclear sufrió un incidente cibernético. Las instalaciones se mantienen seguras.",
+   "place": "Londres, Reino Unido",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jYW1wYWlnbj1yc3M",
+   "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1797098361000,
+   "cat": "Infraestructura",
+   "sev": 4,
+   "title": "Explosión masiva en fábrica de explosivos en Serbia deja muertos y heridos",
+   "summary": "Una potente explosión en una planta de explosivos en Serbia dejó 11 muertos y cerca de 1.800 heridos, generando escenas apocalípticas.",
+   "place": "Belgrado, Serbia",
+   "lat": 44.7866,
+   "lon": 20.4489,
+   "affected": 1811,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
