@@ -1,5 +1,5 @@
 {
- "updated": 1797032004289,
+ "updated": 1797036070535,
  "events": [
   {
    "id": "NhbXBhaWduPXJzcw",
@@ -30,6 +30,22 @@
    "lat": 47.8388,
    "lon": 35.1396,
    "affected": 20,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797021120000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Tiroteo en centro islamico de Milwaukee deja dos muertos",
+   "summary": "Un ataque armado calificado como dirigido contra la comunidad musulmana en un centro islamico de Milwaukee dejo dos muertos, incluido el atacante.",
+   "place": "Milwaukee, Estados Unidos",
+   "lat": 43.0389,
+   "lon": -87.9065,
+   "affected": 2,
    "loss": null,
    "ai": null
   },
@@ -608,38 +624,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "liZXItYXR0YWNrLw",
-   "url": "https://www.eastlothiancourier.com/news/national/26804765.investment-giant-hargreaves-lansdown-hit-cyber-attack/",
-   "source": "eastlothiancourier.com",
-   "t": 1796859900000,
-   "cat": "Ciber",
-   "sev": 3,
-   "title": "Ciberataque afecta al gigante de inversiones Hargreaves Lansdown",
-   "summary": "La firma británica de inversiones Hargreaves Lansdown sufrió un ciberataque que compromete la seguridad de sus sistemas. Afecta a clientes y usuarios de la plataforma financiera.",
-   "place": "Londres, Reino Unido",
-   "lat": 51.5074,
-   "lon": -0.1278,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "pYy1wcmVzc3VyZS8",
-   "url": "https://kesq.com/news/national-world/cnn-world/2026/12/09/iran-imposes-public-sector-shutdown-amid-gas-shortages-as-us-ramps-up-economic-pressure/",
-   "source": "kesq.com",
-   "t": 1796859900000,
-   "cat": "Infraestructura",
-   "sev": 3,
-   "title": "Corte y cierre en Irán por escasez de gas",
-   "summary": "Irán impuso un cierre del sector público debido a una severa escasez de gas agravada por la presión económica internacional. Afecta a los trabajadores y servicios públicos del país.",
-   "place": "Teherán, Irán",
-   "lat": 35.6892,
-   "lon": 51.389,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -712,9 +696,9 @@
    "live": null,
    "news": {
     "place": "Canada",
-    "lat": 56.130366,
-    "lon": -106.346771,
-    "t": 1797032004289
+    "lat": 56.1304,
+    "lon": -106.3468,
+    "t": 1797036070535
    }
   },
   {
