@@ -1,6 +1,22 @@
 {
- "updated": 1797088761431,
+ "updated": 1797093305114,
  "events": [
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797091794000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Explosiones en fábrica de defensa en Serbia dejan muertos y heridos",
+   "summary": "Una serie de explosiones en una instalación estatal de defensa en Serbia dejó al menos 11 muertos y más de 1,700 heridos.",
+   "place": "Serbia",
+   "lat": 44.0165,
+   "lon": 21.0059,
+   "affected": 1711,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "FjdG9yeS1ibGFzdA",
    "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/the-authorities-are-not-ruling-out-sabotage-in-explosives-factory-blast",
@@ -606,22 +622,6 @@
    "lat": 47.2167,
    "lon": 38.9333,
    "affected": 14,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796920444000,
-   "cat": "Infraestructura",
-   "sev": 3,
-   "title": "Cierre de escuelas en Irán por escasez de energía",
-   "summary": "Irán cierra escuelas y universidades en al menos cinco provincias debido a una severa escasez de energía y presión económica, afectando a estudiantes y personal educativo.",
-   "place": "Teherán, Irán",
-   "lat": 35.6892,
-   "lon": 51.389,
-   "affected": null,
    "loss": null,
    "ai": null
   }
