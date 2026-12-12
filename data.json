@@ -1,6 +1,38 @@
 {
- "updated": 1797093305114,
+ "updated": 1797097396139,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1797094000000,
+   "cat": "Infraestructura",
+   "sev": 4,
+   "title": "Explosiones en fábrica de explosivos en Serbia",
+   "summary": "Una serie de explosiones en una fábrica de explosivos dejó al menos 11 muertos y más de 1.600 heridos, afectando a los residentes locales.",
+   "place": "Serbia",
+   "lat": 44.0165,
+   "lon": 21.0059,
+   "affected": 1611,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797092857000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Ataque con drones en cuartel de la guardia costera en Yemen",
+   "summary": "Un ataque con tres drones suicidas de los hutíes contra el cuartel de la guardia costera en Adén dejó cuatro muertos.",
+   "place": "Adén, Yemen",
+   "lat": 12.7855,
+   "lon": 45.0187,
+   "affected": 4,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss",
