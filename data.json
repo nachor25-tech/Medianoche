@@ -1,6 +1,22 @@
 {
- "updated": 1797084292184,
+ "updated": 1797088761431,
  "events": [
+  {
+   "id": "FjdG9yeS1ibGFzdA",
+   "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/the-authorities-are-not-ruling-out-sabotage-in-explosives-factory-blast",
+   "source": "NYT",
+   "t": 1797086882000,
+   "cat": "Infraestructura",
+   "sev": 4,
+   "title": "Posible sabotaje en explosión de fábrica en Serbia",
+   "summary": "Las autoridades investigan la posibilidad de sabotaje tras una grave explosión en una fábrica de explosivos que dejó múltiples víctimas. El incidente genera alarma en la región.",
+   "place": "Serbia",
+   "lat": 44.0165,
+   "lon": 21.0059,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "J5LWV4cGxvc2lvbg",
    "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion",
