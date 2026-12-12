@@ -1,6 +1,22 @@
 {
- "updated": 1797100849222,
+ "updated": 1797105602591,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1797099340000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Explosión masiva en fábrica de explosivos en Serbia",
+   "summary": "Una explosión nocturna en una planta de TNT en Barič dejó al menos 11 muertos y más de 1.700 heridos, obligando a declarar tres días de luto nacional.",
+   "place": "Barič, Serbia",
+   "lat": 44.65,
+   "lon": 20.2333,
+   "affected": 1711,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss",
@@ -672,22 +688,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796930591000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataque ucraniano en Taganrog deja 14 muertos",
-   "summary": "Un ataque ucraniano contra la ciudad rusa de Taganrog causó la muerte de 14 personas y dejó nueve desaparecidos, según las autoridades locales.",
-   "place": "Taganrog, Rusia",
-   "lat": 47.2167,
-   "lon": 38.9333,
-   "affected": 14,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -708,10 +708,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Miami, Estados Unidos",
-    "lat": 25.7617,
-    "lon": -80.1918,
-    "t": 1796990217587
+    "place": "Washington D.C., Estados Unidos",
+    "lat": 38.8951,
+    "lon": -77.0364,
+    "t": 1797105602591
    }
   },
   {
