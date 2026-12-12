@@ -1,6 +1,22 @@
 {
- "updated": 1797070946500,
+ "updated": 1797075378019,
  "events": [
+  {
+   "id": "YWxpdGllcy5odG1s",
+   "url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+   "source": "NYT",
+   "t": 1797075282000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataque aéreo contra prisión en Yemen deja decenas de muertos",
+   "summary": "Un bombardeo atribuido a Arabia Saudita impactó una prisión en Yemen, causando decenas de víctimas mortales según el Ministerio de Salud hutí.",
+   "place": "Saná, Yemen",
+   "lat": 15.3694,
+   "lon": 44.191,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/large-blasts-in-explosives-factory-near-belgrade?traffic_source=rss",
@@ -576,22 +592,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796901953000,
-   "cat": "Ciber",
-   "sev": 4,
-   "title": "Robo de datos de 1,7 millones de pasajeros en el aeropuerto de Singapur",
-   "summary": "Un ataque informático en el aeropuerto Changi de Singapur expuso los datos de 1,7 millones de pasajeros, alertando sobre posibles estafas.",
-   "place": "Singapur",
-   "lat": 1.3521,
-   "lon": 103.8198,
-   "affected": 1700000,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -666,7 +666,7 @@
     "place": "Toronto, Canadá",
     "lat": 43.6532,
     "lon": -79.3832,
-    "t": 1797070946500
+    "t": 1797075378019
    }
   },
   {
