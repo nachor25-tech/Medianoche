@@ -1,6 +1,22 @@
 {
- "updated": 1797075378019,
+ "updated": 1797079147967,
  "events": [
+  {
+   "id": "J5LWV4cGxvc2lvbg",
+   "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion",
+   "source": "NYT",
+   "t": 1797078140000,
+   "cat": "Infraestructura",
+   "sev": 4,
+   "title": "Explosiones en fábrica de explosivos en Serbia",
+   "summary": "Múltiples explosiones en una fábrica de explosivos en Serbia dejaron muertos, más de 100 heridos y forzaron evacuaciones cerca de Belgrado.",
+   "place": "Belgrado, Serbia",
+   "lat": 44.7866,
+   "lon": 20.4489,
+   "affected": 100,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "YWxpdGllcy5odG1s",
    "url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
