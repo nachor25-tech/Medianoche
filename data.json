@@ -1,6 +1,22 @@
 {
- "updated": 1797188390745,
+ "updated": 1797193252358,
  "events": [
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797190730000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Explosiones en fábrica de explosivos en Serbia dejan 13 muertos",
+   "summary": "Una serie de explosiones en una planta de explosivos cerca de Belgrado dejó al menos 13 personas fallecidas. El incidente afectó a los trabajadores y a la comunidad local.",
+   "place": "Belgrado, Serbia",
+   "lat": 44.7866,
+   "lon": 20.4489,
+   "affected": 13,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "jZXNzb3ItYXBleHg",
    "url": "http://www.austinglobe.com/news/279500144/ryanair-jet2-hit-by-breach-at-payment-processor-apexx",
