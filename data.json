@@ -1,6 +1,22 @@
 {
- "updated": 1797151491593,
+ "updated": 1797156628142,
  "events": [
+  {
+   "id": "RvLWtub3cuaHRtbA",
+   "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
+   "source": "NYT",
+   "t": 1797155781000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Al menos 11 muertos en explosiones en fábrica en Serbia",
+   "summary": "Una serie de explosiones en una fábrica de explosivos sacudió un suburbio de la capital, obligando a miles de residentes a evacuar.",
+   "place": "Belgrado, Serbia",
+   "lat": 44.7866,
+   "lon": 20.4489,
+   "affected": 11,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
@@ -14,6 +30,22 @@
    "lat": 44.0165,
    "lon": 21.0059,
    "affected": 111,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797135539000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Haití evacúa a miles de personas por enfrentamientos con pandillas",
+   "summary": "Comenzó un éxodo masivo en una ciudad cercana a la capital mientras las fuerzas combaten a las pandillas armadas.",
+   "place": "Carrefour, Haití",
+   "lat": 18.5422,
+   "lon": -72.3944,
+   "affected": null,
    "loss": null,
    "ai": null
   },
@@ -564,10 +596,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Milwaukee, Estados Unidos",
-    "lat": 43.0389,
-    "lon": -87.9065,
-    "t": 1797135367484
+    "place": "Miami, Estados Unidos",
+    "lat": 25.7617,
+    "lon": -80.1918,
+    "t": 1797156628142
    }
   },
   {
@@ -584,7 +616,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1796990217587
+    "t": 1797156628142
    }
   },
   {
