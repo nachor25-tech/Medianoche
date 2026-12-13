@@ -1,5 +1,5 @@
 {
- "updated": 1797118130055,
+ "updated": 1797122255728,
  "events": [
   {
    "id": "aXNhc3Rlci5odG1s",
@@ -669,54 +669,6 @@
    "place": "Londres, Reino Unido",
    "lat": 51.5074,
    "lon": -0.1278,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796947200000,
-   "cat": "Infraestructura",
-   "sev": 3,
-   "title": "Cierre de escuelas en Irán por escasez de energía",
-   "summary": "Irán cierra algunas escuelas y universidades para ahorrar energía ante la escasez durante la guerra.",
-   "place": "Teherán, Irán",
-   "lat": 35.6892,
-   "lon": 51.389,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796946440000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Inundaciones devastadoras en el noreste de Afganistán",
-   "summary": "Fuertes inundaciones azotan partes de la provincia de Badajshán, causando daños materiales y desplazamientos.",
-   "place": "Badajshán, Afganistán",
-   "lat": 36.7347,
-   "lon": 70.8116,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "dGF0dW1iby5odG1s",
-   "url": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
-   "source": "NYT",
-   "t": 1796946001000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Ataques con drones en Colombia",
-   "summary": "Ataques con drones explosivos amenazan a civiles en ciudades y pueblos colombianos, marcando una expansión táctica.",
-   "place": "Colombia",
-   "lat": 4.570868,
-   "lon": -74.297333,
    "affected": null,
    "loss": null,
    "ai": null
