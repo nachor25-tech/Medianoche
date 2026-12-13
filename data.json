@@ -1,6 +1,22 @@
 {
- "updated": 1797143944176,
+ "updated": 1797151491593,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1797143645000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Explosión mortal en fábrica de defensa en Serbia",
+   "summary": "Múltiples explosiones en una fábrica de defensa en Serbia dejaron 11 muertos y cientos de heridos, sin descartar sabotaje.",
+   "place": "Serbia",
+   "lat": 44.0165,
+   "lon": 21.0059,
+   "affected": 111,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "aXNhc3Rlci5odG1s",
    "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
@@ -528,54 +544,6 @@
    "affected": 16,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796977672000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Barrio de Puerto Príncipe bajo asedio por enfrentamientos con pandillas",
-   "summary": "Residentes del barrio Carrefour en Puerto Príncipe se encuentran atrapados mientras las tropas combaten a bandas armadas en la zona.",
-   "place": "Puerto Príncipe, Haití",
-   "lat": 18.5944,
-   "lon": -72.3074,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796977280000,
-   "cat": "IA",
-   "sev": 4,
-   "title": "Alerta en el Reino Unido por ataques automatizados con IA",
-   "summary": "Un alto cargo de tecnología de defensa advirtió que una guerra cibernética impulsada por inteligencia artificial podría paralizar naciones en pocos minutos.",
-   "place": "Londres, Reino Unido",
-   "lat": 51.5074,
-   "lon": -0.1278,
-   "affected": null,
-   "loss": null,
-   "ai": "La alerta se centra en la capacidad de la inteligencia artificial para ejecutar ciberataques bélicos a gran escala de forma automatizada."
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796975996000,
-   "cat": "Finanzas",
-   "sev": 3,
-   "title": "Desplome de mercados bursátiles en Asia por temor a la IA y tasas",
-   "summary": "Las bolsas de Taiwán y Corea del Sur lideran una fuerte caída bursátil, con descensos del 5,3% en sus índices de referencia.",
-   "place": "Seúl, Corea del Sur",
-   "lat": 37.5665,
-   "lon": 126.978,
-   "affected": null,
-   "loss": null,
-   "ai": "El temor de los inversores sobre el impacto y los riesgos del avance de la inteligencia artificial contribuyó a la fuerte caída bursátil."
   }
  ],
  "leaders": [
