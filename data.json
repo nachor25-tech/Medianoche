@@ -1,6 +1,38 @@
 {
- "updated": 1797156628142,
+ "updated": 1797161678729,
  "events": [
+  {
+   "id": "jYW1wYWlnbj1yc3M",
+   "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1797158288000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Explosión en fábrica en Serbia deja 13 muertos y heridos",
+   "summary": "Una fuerte explosión en una fábrica en Serbia causó la muerte de 13 personas y dejó a casi 1.800 heridas, impidiendo que los residentes regresen a sus hogares.",
+   "place": "Serbia",
+   "lat": 44.0165,
+   "lon": 21.0059,
+   "affected": 1813,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "2YWxiYXJkLmh0bWw",
+   "url": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
+   "source": "NYT",
+   "t": 1797156015000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Fuerzas ucranianas capturan buque de investigación ruso",
+   "summary": "Fuerzas ucranianas interceptaron y capturaron el buque de investigación ruso Profesor Molchanov en aguas del norte como parte de acciones para recuperar fondos.",
+   "place": "Svalbard, Noruega",
+   "lat": 77.875,
+   "lon": 20.975,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "RvLWtub3cuaHRtbA",
    "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
@@ -544,38 +576,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796987753000,
-   "cat": "IA",
-   "sev": 3,
-   "title": "Jensen Huang testifica en EE. UU. tras admitir contrabando de chips de IA a China",
-   "summary": "El director ejecutivo de Nvidia declaró ante legisladores estadounidenses en medio de preocupaciones de seguridad nacional por la venta y contrabando de semiconductores de IA hacia China.",
-   "place": "Washington D. C., Estados Unidos",
-   "lat": 38.8951,
-   "lon": -77.0364,
-   "affected": null,
-   "loss": null,
-   "ai": "El suceso gira en torno al contrabando y control comercial de chips especializados en inteligencia artificial."
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1796984784000,
-   "cat": "Infraestructura",
-   "sev": 4,
-   "title": "Ataques rusos matan al menos a 16 personas y dañan infraestructura en Ucrania",
-   "summary": "Bombardeos rusos dirigidos a puentes clave e infraestructura dividen el territorio ucraniano y dejan al menos 16 muertos, según informó el presidente Volodímir Zelenski.",
-   "place": "Ucrania",
-   "lat": 48.3794,
-   "lon": 31.1656,
-   "affected": 16,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -599,7 +599,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797156628142
+    "t": 1797161678729
    }
   },
   {
@@ -616,7 +616,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797156628142
+    "t": 1797161678729
    }
   },
   {
