@@ -1,5 +1,5 @@
 {
- "updated": 1797183950454,
+ "updated": 1797188390745,
  "events": [
   {
    "id": "jZXNzb3ItYXBleHg",
@@ -46,6 +46,22 @@
    "lat": 44.0165,
    "lon": 21.0059,
    "affected": 1713,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797178062000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Ataques en Gaza dejan muertos",
+   "summary": "Fuerzas israelíes mataron a una niña palestina y a otras personas en un ataque a una tienda en Gaza, a pesar del alto el fuego.",
+   "place": "Gaza, Territorios Palestinos",
+   "lat": 31.5,
+   "lon": 34.4667,
+   "affected": 3,
    "loss": null,
    "ai": null
   },
@@ -606,38 +622,6 @@
    "lat": 43.0389,
    "lon": -87.9065,
    "affected": 2,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797015038000,
-   "cat": "Ciber",
-   "sev": 4,
-   "title": "Brecha expone datos de pasaportes de Modi, Altman y figuras públicas",
-   "summary": "Fallos en sistemas de inmigración de seis países permitieron a un hacker acceder a detalles de pasaportes, afectando a personalidades destacadas.",
-   "place": "Londres, Reino Unido",
-   "lat": 51.5074,
-   "lon": -0.1278,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/are-the-uks-border-policies-making-small-boat-crossings-deadlier?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797013897000,
-   "cat": "Transporte",
-   "sev": 3,
-   "title": "Niña de 11 años muere en cruce del Canal de la Mancha",
-   "summary": "Una niña de 11 años falleció mientras intentaba cruzar el Canal de la Mancha en una pequeña embarcación, en medio de tensiones por políticas migratorias.",
-   "place": "Canal de la Mancha, Reino Unido",
-   "lat": 50.8278,
-   "lon": 1.3324,
-   "affected": 1,
    "loss": null,
    "ai": null
   }
