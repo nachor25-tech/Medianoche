@@ -1,6 +1,22 @@
 {
- "updated": 1797176436656,
+ "updated": 1797180267325,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797177603000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Seis soldados colombianos muertos en ataque cerca de la frontera con Venezuela",
+   "summary": "Un ataque armado cerca de la frontera venezolana dejó seis militares muertos, lo que generó una respuesta del presidente colombiano.",
+   "place": "Frontera Colombia-Venezuela, Colombia",
+   "lat": 7.3364,
+   "lon": -72.4172,
+   "affected": 6,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "dWtyYWluZS5odG1s",
    "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
@@ -606,22 +622,6 @@
    "lat": 14,
    "lon": 38,
    "affected": 62,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jYW1wYWlnbj1yc3M",
-   "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1797007428000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Atentado con coche bomba en Kyiv mata a altos mandos militares",
-   "summary": "Un ataque con explosivos en la capital ucraniana mató a cuatro personas, incluidos tres altos cargos militares.",
-   "place": "Kyiv, Ucrania",
-   "lat": 50.4501,
-   "lon": 30.5234,
-   "affected": 4,
    "loss": null,
    "ai": null
   }
