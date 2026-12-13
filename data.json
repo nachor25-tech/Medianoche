@@ -1,5 +1,5 @@
 {
- "updated": 1797128765433,
+ "updated": 1797135367484,
  "events": [
   {
    "id": "aXNhc3Rlci5odG1s",
@@ -656,22 +656,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Tech",
-   "t": 1796958179000,
-   "cat": "Ciber",
-   "sev": 4,
-   "title": "Brecha de seguridad expone pasaportes de la realeza británica y ex-PMs",
-   "summary": "Una investigación gubernamental analiza una filtración de datos que expone documentos de identidad, afectando a figuras públicas como los duques de Sussex.",
-   "place": "Londres, Reino Unido",
-   "lat": 51.5074,
-   "lon": -0.1278,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -692,10 +676,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Washington D.C., Estados Unidos",
-    "lat": 38.8951,
-    "lon": -77.0364,
-    "t": 1797105602591
+    "place": "Milwaukee, Estados Unidos",
+    "lat": 43.0389,
+    "lon": -87.9065,
+    "t": 1797135367484
    }
   },
   {
