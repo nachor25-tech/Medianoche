@@ -1,6 +1,22 @@
 {
- "updated": 1797165910542,
+ "updated": 1797171866704,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/residents-remain-in-shock-after-serbias-baric-explosion?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797169929000,
+   "cat": "Infraestructura",
+   "sev": 4,
+   "title": "Explosión en fábrica en Baric",
+   "summary": "Una fuerte explosión en la planta Prva Iskra-Namenska genera destrucción y conmoción en la zona.",
+   "place": "Baric, Serbia",
+   "lat": 44.6461,
+   "lon": 20.2458,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
@@ -576,22 +592,6 @@
    "affected": 13000,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1796994993000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Asesinato de general ucraniano con coche bomba en Kyiv",
-   "summary": "Un coche bomba mató al general de brigada Serhi Sirchenko en el centro de Kyiv, un ataque clasificado como acto terrorista que afecta la seguridad en la capital de Ucrania.",
-   "place": "Kyiv, Ucrania",
-   "lat": 50.4501,
-   "lon": 30.5234,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -615,7 +615,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797165910542
+    "t": 1797171866704
    }
   },
   {
@@ -632,7 +632,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797165910542
+    "t": 1797171866704
    }
   },
   {
