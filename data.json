@@ -1,6 +1,22 @@
 {
- "updated": 1797193252358,
+ "updated": 1797197520496,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1797195581000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Suman 14 muertos por explosión en fábrica en Serbia",
+   "summary": "La cifra de muertos por la explosión en una planta en Barič asciende a 14, con más de 1.700 heridos y miles de desplazados.",
+   "place": "Barič, Serbia",
+   "lat": 44.65,
+   "lon": 20.2333,
+   "affected": 1700,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Nfc291cmNlPXJzcw",
    "url": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss",
@@ -590,54 +606,6 @@
    "lat": 24.7136,
    "lon": 46.6753,
    "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Tech",
-   "t": 1797024147000,
-   "cat": "Ciber",
-   "sev": 3,
-   "title": "Brecha de datos en Ryanair y Gumtree afecta a medio millón de pasajeros",
-   "summary": "Una filtración de seguridad expuso información privada de clientes en la aerolínea Ryanair y la plataforma Gumtree. Afecta a medio millón de pasajeros y usuarios de Reino Unido.",
-   "place": "Londres, Reino Unido",
-   "lat": 51.5074,
-   "lon": -0.1278,
-   "affected": 500000,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797023744000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataque ruso contra un autobús en Zaporiyia deja 20 muertos",
-   "summary": "Un ataque de las fuerzas rusas impactó contra un autobús municipal en Zaporiyia, matando a 20 personas en Ucrania.",
-   "place": "Zaporiyia, Ucrania",
-   "lat": 47.8388,
-   "lon": 35.1396,
-   "affected": 20,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797021120000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Tiroteo en centro islamico de Milwaukee deja dos muertos",
-   "summary": "Un ataque armado calificado como dirigido contra la comunidad musulmana en un centro islamico de Milwaukee dejo dos muertos, incluido el atacante.",
-   "place": "Milwaukee, Estados Unidos",
-   "lat": 43.0389,
-   "lon": -87.9065,
-   "affected": 2,
    "loss": null,
    "ai": null
   }
