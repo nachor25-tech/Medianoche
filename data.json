@@ -1,6 +1,22 @@
 {
- "updated": 1797223547350,
+ "updated": 1797231655698,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797217335000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Terremoto en el noroeste de China deja al menos 61 muertos",
+   "summary": "Un sismo de magnitud sacudió la provincia de Gansu y regiones vecinas, provocando el colapso de miles de viviendas y víctimas fatales.",
+   "place": "Gansu, China",
+   "lat": 35.4,
+   "lon": 103.8,
+   "affected": 61,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
@@ -528,38 +544,6 @@
    "affected": 700,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797058790000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Ataque israelí en Gaza mata al basquetbolista palestino Musa",
-   "summary": "Un ataque israelí en el campamento de refugiados de Maghazi mató al jugador de baloncesto Musa Khaled Musa, afectando a la comunidad deportiva palestina.",
-   "place": "Gaza, Territorios Palestinos",
-   "lat": 31.4167,
-   "lon": 34.3333,
-   "affected": 1,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797058315000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Explosiones en fábrica de explosivos en Serbia obligan a evacuaciones",
-   "summary": "Fuertes explosiones en una planta de explosivos en Baric obligaron a la evacuación de residentes locales sin reportes inmediatos de víctimas.",
-   "place": "Belgrado, Serbia",
-   "lat": 44.65,
-   "lon": 20.28,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -580,10 +564,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Mar-a-Lago, Estados Unidos",
-    "lat": 26.6762,
-    "lon": -80.0396,
-    "t": 1797216783735
+    "place": "Miami, Estados Unidos",
+    "lat": 25.7617,
+    "lon": -80.1918,
+    "t": 1797231655698
    }
   },
   {
