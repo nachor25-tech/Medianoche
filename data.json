@@ -1,5 +1,5 @@
 {
- "updated": 1797205354260,
+ "updated": 1797209361921,
  "events": [
   {
    "id": "NhbXBhaWduPXJzcw",
@@ -576,38 +576,6 @@
    "affected": 1,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797033640000,
-   "cat": "Transporte",
-   "sev": 3,
-   "title": "Helicóptero militar de Somalia se estrella",
-   "summary": "Un helicóptero militar de Somalia se estrelló al regresar a Mogadiscio desde Baidoa, matando a 13 personas a bordo.",
-   "place": "Mogadiscio, Somalia",
-   "lat": 2.0469,
-   "lon": 45.3182,
-   "affected": 13,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797033600000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Misiles hutíes apuntan a Riad mientras escala el conflicto en Yemen",
-   "summary": "Misiles balísticos lanzados por los hutíes fueron derribados cerca de Riad en medio de una escalada de combates en Yemen.",
-   "place": "Riad, Arabia Saudita",
-   "lat": 24.7136,
-   "lon": 46.6753,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -628,10 +596,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Miami, Estados Unidos",
-    "lat": 25.7617,
-    "lon": -80.1918,
-    "t": 1797171866704
+    "place": "Mar-a-Lago, Estados Unidos",
+    "lat": 26.6766,
+    "lon": -80.0397,
+    "t": 1797209361921
    }
   },
   {
