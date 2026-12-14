@@ -1,5 +1,5 @@
 {
- "updated": 1797274676984,
+ "updated": 1797279570376,
  "events": [
   {
    "id": "d2FybmluZy5odG1s",
@@ -557,22 +557,6 @@
    "place": "Carrefour, Haití",
    "lat": 18.5422,
    "lon": -72.3944,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "aXNhc3Rlci5odG1s",
-   "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
-   "source": "NYT",
-   "t": 1797104490000,
-   "cat": "Infraestructura",
-   "sev": 4,
-   "title": "Explosión masiva en fábrica de explosivos en Serbia",
-   "summary": "Una serie de explosiones en una planta de TNT cerca de Belgrado dejó al menos 11 muertos y cientos de heridos, sin descartar posible sabotaje.",
-   "place": "Belgrado, Serbia",
-   "lat": 44.7866,
-   "lon": 20.4489,
    "affected": null,
    "loss": null,
    "ai": null
