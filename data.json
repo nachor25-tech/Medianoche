@@ -1,5 +1,5 @@
 {
- "updated": 1797216783735,
+ "updated": 1797223547350,
  "events": [
   {
    "id": "NhbXBhaWduPXJzcw",
@@ -557,22 +557,6 @@
    "place": "Belgrado, Serbia",
    "lat": 44.65,
    "lon": 20.28,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797045254000,
-   "cat": "Ciber",
-   "sev": 4,
-   "title": "Maryland declara estado de emergencia por ciberataques",
-   "summary": "Ciberataques masivos cerraron sitios web gubernamentales en EE. UU., obligando al gobernador de Maryland a declarar estado de emergencia.",
-   "place": "Maryland, Estados Unidos",
-   "lat": 39.0458,
-   "lon": -76.6413,
    "affected": null,
    "loss": null,
    "ai": null
