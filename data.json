@@ -1,6 +1,38 @@
 {
- "updated": 1797241583491,
+ "updated": 1797248981092,
  "events": [
+  {
+   "id": "YW0tZG93bi5odG1s",
+   "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+   "source": "NYT",
+   "t": 1797248420000,
+   "cat": "Ciber",
+   "sev": 3,
+   "title": "Interrupción de servicios en la nube de Microsoft y Meta",
+   "summary": "Problemas en los servicios de Azure de Microsoft y plataformas de Meta afectaron temporalmente la conectividad global.",
+   "place": "Redmond, Estados Unidos",
+   "lat": 47.674,
+   "lon": -122.121,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797242085000,
+   "cat": "Ciber",
+   "sev": 4,
+   "title": "Reino Unido acusa a Rusia de ciberataque al sector energético",
+   "summary": "Londres sancionó a una unidad de inteligencia rusa tras un ciberataque dirigido al sector energético este verano.",
+   "place": "Londres, Reino Unido",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss",
@@ -526,22 +558,6 @@
    "lat": 44.7866,
    "lon": 20.4489,
    "affected": 100,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "YWxpdGllcy5odG1s",
-   "url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
-   "source": "NYT",
-   "t": 1797075282000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataque aéreo contra prisión en Yemen deja decenas de muertos",
-   "summary": "Un bombardeo atribuido a Arabia Saudita impactó una prisión en Yemen, causando decenas de víctimas mortales según el Ministerio de Salud hutí.",
-   "place": "Saná, Yemen",
-   "lat": 15.3694,
-   "lon": 44.191,
-   "affected": null,
    "loss": null,
    "ai": null
   }
