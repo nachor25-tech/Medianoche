@@ -1,6 +1,22 @@
 {
- "updated": 1797248981092,
+ "updated": 1797255915273,
  "events": [
+  {
+   "id": "dGFyaWZmcy5odG1s",
+   "url": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
+   "source": "NYT",
+   "t": 1797252046000,
+   "cat": "Geopolítica",
+   "sev": 2,
+   "title": "Xi advierte a Europa que no intente excluir a China",
+   "summary": "El líder chino Xi Jinping minimizó las quejas comerciales de Europa considerándolas dificultades temporales mientras el déficit comercial supera los mil millones de dólares diarios.",
+   "place": "Beijing, China",
+   "lat": 39.9042,
+   "lon": 116.4074,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "YW0tZG93bi5odG1s",
    "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
@@ -542,22 +558,6 @@
    "lat": 44.0165,
    "lon": 21.0059,
    "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "J5LWV4cGxvc2lvbg",
-   "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion",
-   "source": "NYT",
-   "t": 1797078140000,
-   "cat": "Infraestructura",
-   "sev": 4,
-   "title": "Explosiones en fábrica de explosivos en Serbia",
-   "summary": "Múltiples explosiones en una fábrica de explosivos en Serbia dejaron muertos, más de 100 heridos y forzaron evacuaciones cerca de Belgrado.",
-   "place": "Belgrado, Serbia",
-   "lat": 44.7866,
-   "lon": 20.4489,
-   "affected": 100,
    "loss": null,
    "ai": null
   }
