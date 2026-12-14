@@ -1,6 +1,38 @@
 {
- "updated": 1797231655698,
+ "updated": 1797241583491,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797239181000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataques de drones y misiles de Irán contra base en Kuwait",
+   "summary": "Irán lanzó drones y misiles contra un centro de control de comunicaciones de EE. UU. en la base aérea Ali al Salem en Kuwait. El gobierno kuwaití condenó el ataque.",
+   "place": "Kuwait",
+   "lat": 29.3759,
+   "lon": 47.9774,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1797234847000,
+   "cat": "Infraestructura",
+   "sev": 3,
+   "title": "IndiGo cancela más de 200 vuelos tras apagón de Microsoft",
+   "summary": "La aerolínea más grande de la India canceló más de 200 vuelos debido a un fallo en los sistemas de Microsoft, aunque las operaciones comenzaron a normalizarse.",
+   "place": "Nueva Delhi, India",
+   "lat": 28.6139,
+   "lon": 77.209,
+   "affected": 200,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
@@ -510,38 +542,6 @@
    "lat": 15.3694,
    "lon": 44.191,
    "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/large-blasts-in-explosives-factory-near-belgrade?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797064701000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Explosiones en fábrica de explosivos en Serbia",
-   "summary": "Una serie de potentes explosiones en una fábrica de explosivos en las cercanías de Belgrado sacudió el área industrial, obligando a operativos de emergencia.",
-   "place": "Belgrado, Serbia",
-   "lat": 44.7866,
-   "lon": 20.4489,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797064515000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Explosión en fábrica de defensa en Serbia deja cientos de heridos",
-   "summary": "Una potente explosión en una planta de explosivos y defensa cerca de Belgrado dejó cientos de heridos y temor por víctimas mortales, afectando a la población local.",
-   "place": "Belgrado, Serbia",
-   "lat": 44.8176,
-   "lon": 20.4633,
-   "affected": 700,
    "loss": null,
    "ai": null
   }
