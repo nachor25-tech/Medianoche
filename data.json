@@ -1,6 +1,22 @@
 {
- "updated": 1797367979291,
+ "updated": 1797372276062,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1797370358000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Rusia y Ucrania realizan el mayor intercambio de prisioneros de la guerra",
+   "summary": "Rusia y Ucrania llevaron a cabo un intercambio masivo de prisioneros en Bielorrusia tras acuerdos previos en Abu Dabi, afectando a cientos de detenidos.",
+   "place": "Bielorrusia",
+   "lat": 53.7098,
+   "lon": 27.9534,
+   "affected": 1000,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
@@ -14,6 +30,22 @@
    "lat": 53.7098,
    "lon": 27.9534,
    "affected": 1000,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-forces-kill-palestinian-man-during-raid-in-the-occupied-west-bank?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797363226000,
+   "cat": "Geopolítica",
+   "sev": 2,
+   "title": "Fuerzas israelíes matan a palestino durante incursión en Cisjordania",
+   "summary": "Un hombre palestino identificado como Abdulkarim Saqqa murió tras ser golpeado por fuerzas israelíes durante una redada en el campamento de refugiados de Balata, en Nablus.",
+   "place": "Nablus, Cisjordania",
+   "lat": 32.2211,
+   "lon": 35.2544,
+   "affected": 1,
    "loss": null,
    "ai": null
   },
@@ -66,6 +98,22 @@
    "ai": null
   },
   {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/french-mp-decries-inaction-over-babies-dying-from-cold-in-gaza?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797355058000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Dos bebés mueren de hipotermia en Gaza ante falta de ayuda humanitaria",
+   "summary": "Dos lactantes fallecieron a causa de hipotermia en Gaza mientras legisladores franceses exigen la entrada urgente de ayuda humanitaria.",
+   "place": "Gaza, Territorios Palestinos",
+   "lat": 31.5017,
+   "lon": 34.4668,
+   "affected": 2,
+   "loss": null,
+   "ai": null
+  },
+  {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine?traffic_source=rss",
    "source": "Al Jazeera",
@@ -94,6 +142,22 @@
    "lat": 18.5944,
    "lon": -72.3074,
    "affected": 300,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "ZHJpZ3Vlei5odG1s",
+   "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
+   "source": "NYT",
+   "t": 1797351626000,
+   "cat": "Geopolítica",
+   "sev": 2,
+   "title": "Venezuela indulta a más de 1.000 personas, incluidos presos políticos",
+   "summary": "El gobierno venezolano liberó a centenares de detenidos y presos políticos mediante un decreto previo a las festividades navideñas.",
+   "place": "Caracas, Venezuela",
+   "lat": 10.4806,
+   "lon": -66.9036,
+   "affected": 1000,
    "loss": null,
    "ai": null
   },
@@ -656,38 +720,6 @@
    "affected": 40,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/12/13/indonesia-military-helicopter-crash-kills-six-soldiers-injures-another?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797199235000,
-   "cat": "Transporte",
-   "sev": 3,
-   "title": "Accidente de helicóptero militar en Indonesia deja seis soldados muertos",
-   "summary": "Un helicóptero militar desplegado para un ejercicio de entrenamiento se estrelló, matando a seis soldados y dejando un herido.",
-   "place": "Indonesia",
-   "lat": -0.7893,
-   "lon": 113.9213,
-   "affected": 7,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1797195581000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Suman 14 muertos por explosión en fábrica en Serbia",
-   "summary": "La cifra de muertos por la explosión en una planta en Barič asciende a 14, con más de 1.700 heridos y miles de desplazados.",
-   "place": "Barič, Serbia",
-   "lat": 44.65,
-   "lon": 20.2333,
-   "affected": 1700,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -708,10 +740,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Rio de Janeiro, Brasil",
+    "place": "Río de Janeiro, Brasil",
     "lat": -22.9068,
     "lon": -43.1729,
-    "t": 1797367979291
+    "t": 1797372276062
    }
   },
   {
@@ -725,10 +757,10 @@
    },
    "live": null,
    "news": {
-    "place": "Rio de Janeiro, Brasil",
+    "place": "Río de Janeiro, Brasil",
     "lat": -22.9068,
     "lon": -43.1729,
-    "t": 1797367979291
+    "t": 1797372276062
    }
   },
   {
@@ -742,10 +774,10 @@
    },
    "live": null,
    "news": {
-    "place": "Rio de Janeiro, Brasil",
+    "place": "Río de Janeiro, Brasil",
     "lat": -22.9068,
     "lon": -43.1729,
-    "t": 1797367979291
+    "t": 1797372276062
    }
   },
   {
@@ -810,10 +842,10 @@
    },
    "live": null,
    "news": {
-    "place": "Bruselas, Bélgica",
-    "lat": 50.8503,
-    "lon": 4.3517,
-    "t": 1797363596084
+    "place": "París, Francia",
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "t": 1797372276062
    }
   },
   {
@@ -856,10 +888,10 @@
    },
    "live": null,
    "news": {
-    "place": "Rio de Janeiro, Brasil",
+    "place": "Río de Janeiro, Brasil",
     "lat": -22.9068,
     "lon": -43.1729,
-    "t": 1797367979291
+    "t": 1797372276062
    }
   },
   {
@@ -959,10 +991,10 @@
     "callsign": "N628TS"
    },
    "news": {
-    "place": "Rio de Janeiro, Brasil",
+    "place": "Río de Janeiro, Brasil",
     "lat": -22.9068,
     "lon": -43.1729,
-    "t": 1797367979291
+    "t": 1797372276062
    }
   },
   {
