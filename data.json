@@ -1,6 +1,22 @@
 {
- "updated": 1797372276062,
+ "updated": 1797377394894,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797372042000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Explosión en fábrica en Barić, Serbia, deja al menos 14 muertos",
+   "summary": "Una explosión en una fábrica destruyó viviendas y dejó al menos 14 muertos en la localidad de Barić, afectando a los residentes que regresaron a sus hogares.",
+   "place": "Barić, Serbia",
+   "lat": 44.6464,
+   "lon": 20.2456,
+   "affected": 14,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
@@ -740,10 +756,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Río de Janeiro, Brasil",
-    "lat": -22.9068,
-    "lon": -43.1729,
-    "t": 1797372276062
+    "place": "Miami, Estados Unidos",
+    "lat": 25.7617,
+    "lon": -80.1918,
+    "t": 1797377394894
    }
   },
   {
@@ -774,10 +790,10 @@
    },
    "live": null,
    "news": {
-    "place": "Río de Janeiro, Brasil",
-    "lat": -22.9068,
-    "lon": -43.1729,
-    "t": 1797372276062
+    "place": "Miami, Estados Unidos",
+    "lat": 25.7617,
+    "lon": -80.1918,
+    "t": 1797377394894
    }
   },
   {
@@ -888,10 +904,10 @@
    },
    "live": null,
    "news": {
-    "place": "Río de Janeiro, Brasil",
-    "lat": -22.9068,
-    "lon": -43.1729,
-    "t": 1797372276062
+    "place": "Miami, Estados Unidos",
+    "lat": 25.7617,
+    "lon": -80.1918,
+    "t": 1797377394894
    }
   },
   {
@@ -991,10 +1007,10 @@
     "callsign": "N628TS"
    },
    "news": {
-    "place": "Río de Janeiro, Brasil",
-    "lat": -22.9068,
-    "lon": -43.1729,
-    "t": 1797372276062
+    "place": "Miami, Estados Unidos",
+    "lat": 25.7617,
+    "lon": -80.1918,
+    "t": 1797377394894
    }
   },
   {
