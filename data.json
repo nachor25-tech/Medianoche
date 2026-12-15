@@ -1,5 +1,5 @@
 {
- "updated": 1797305557954,
+ "updated": 1797312055965,
  "events": [
   {
    "id": "Y19zb3VyY2U9cnNz",
@@ -16,6 +16,38 @@
    "affected": null,
    "loss": null,
    "ai": "La herramienta utiliza capacidades avanzadas de inteligencia artificial para interpretar comandos de voz y controlar sistemas informáticos."
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797301335000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Israel ataca Líbano tras la llegada del nuevo gobierno",
+   "summary": "Las fuerzas israelíes realizaron ataques en el este de Líbano con el objetivo de detener la producción de armas, marcando la primera ofensiva bajo la administración de Eisenkot.",
+   "place": "Líbano",
+   "lat": 33.8547,
+   "lon": 35.8623,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797300189000,
+   "cat": "Finanzas",
+   "sev": 3,
+   "title": "Senegal aprueba por decreto el presupuesto para rescate del FMI",
+   "summary": "El presidente de Senegal, Bassirou Diomaye Faye, evitó al Parlamento para decretar el presupuesto de 2027 y así destrabar un préstamo de 2.200 millones de dólares del FMI.",
+   "place": "Dakar, Senegal",
+   "lat": 14.7167,
+   "lon": -17.4677,
+   "affected": null,
+   "loss": 2200000000,
+   "ai": null
   },
   {
    "id": "jX3NvdXJjZT1yc3M",
@@ -640,22 +672,6 @@
    "affected": 111,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797135539000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Haití evacúa a miles de personas por enfrentamientos con pandillas",
-   "summary": "Comenzó un éxodo masivo en una ciudad cercana a la capital mientras las fuerzas combaten a las pandillas armadas.",
-   "place": "Carrefour, Haití",
-   "lat": 18.5422,
-   "lon": -72.3944,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -676,10 +692,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Doral, Estados Unidos",
-    "lat": 25.8195,
-    "lon": -80.3553,
-    "t": 1797305557954
+    "place": "Miami, Estados Unidos",
+    "lat": 25.7617,
+    "lon": -80.1918,
+    "t": 1797312055965
    }
   },
   {
@@ -693,10 +709,10 @@
    },
    "live": null,
    "news": {
-    "place": "Doral, Estados Unidos",
-    "lat": 25.8195,
-    "lon": -80.3553,
-    "t": 1797305557954
+    "place": "Miami, Estados Unidos",
+    "lat": 25.7617,
+    "lon": -80.1918,
+    "t": 1797312055965
    }
   },
   {
@@ -710,10 +726,10 @@
    },
    "live": null,
    "news": {
-    "place": "Moscú, Rusia",
-    "lat": 55.7558,
-    "lon": 37.6173,
-    "t": 1797013163788
+    "place": "Miami, Estados Unidos",
+    "lat": 25.7617,
+    "lon": -80.1918,
+    "t": 1797312055965
    }
   },
   {
@@ -727,10 +743,10 @@
    },
    "live": null,
    "news": {
-    "place": "Toronto, Canadá",
-    "lat": 43.6532,
-    "lon": -79.3832,
-    "t": 1797075378019
+    "place": "Miami, Estados Unidos",
+    "lat": 25.7617,
+    "lon": -80.1918,
+    "t": 1797312055965
    }
   },
   {
