@@ -1,5 +1,5 @@
 {
- "updated": 1797312055965,
+ "updated": 1797318766590,
  "events": [
   {
    "id": "Y19zb3VyY2U9cnNz",
@@ -656,22 +656,6 @@
    "affected": 11,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1797143645000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Explosión mortal en fábrica de defensa en Serbia",
-   "summary": "Múltiples explosiones en una fábrica de defensa en Serbia dejaron 11 muertos y cientos de heridos, sin descartar sabotaje.",
-   "place": "Serbia",
-   "lat": 44.0165,
-   "lon": 21.0059,
-   "affected": 111,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -695,7 +679,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797312055965
+    "t": 1797318766590
    }
   },
   {
@@ -712,7 +696,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797312055965
+    "t": 1797318766590
    }
   },
   {
@@ -729,7 +713,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797312055965
+    "t": 1797318766590
    }
   },
   {
@@ -746,7 +730,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797312055965
+    "t": 1797318766590
    }
   },
   {
