@@ -1,6 +1,22 @@
 {
- "updated": 1797338751647,
+ "updated": 1797346042699,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1797339078000,
+   "cat": "Transporte",
+   "sev": 2,
+   "title": "Choque de aviones en aeropuerto JFK de Nueva York",
+   "summary": "Tres personas sufrieron heridas menores después de que dos aviones colisionaran sus colas en el aeropuerto JFK de Nueva York.",
+   "place": "Nueva York, Estados Unidos",
+   "lat": 40.6413,
+   "lon": -73.7781,
+   "affected": 3,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "jYW1wYWlnbj1yc3M",
    "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
@@ -624,38 +640,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797170096000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Dron de los hutíes derribado cerca de Riad",
-   "summary": "Las fuerzas de Yemen reportan enfrentamientos intensificados en Taiz mientras un dron hutí es derribado cerca de la capital saudí.",
-   "place": "Riad, Arabia Saudita",
-   "lat": 24.7136,
-   "lon": 46.6753,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/residents-remain-in-shock-after-serbias-baric-explosion?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797169929000,
-   "cat": "Infraestructura",
-   "sev": 4,
-   "title": "Explosión en fábrica en Baric",
-   "summary": "Una fuerte explosión en la planta Prva Iskra-Namenska genera destrucción y conmoción en la zona.",
-   "place": "Baric, Serbia",
-   "lat": 44.6461,
-   "lon": 20.2458,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -679,7 +663,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797338751647
+    "t": 1797346042699
    }
   },
   {
@@ -696,7 +680,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797326475987
+    "t": 1797346042699
    }
   },
   {
@@ -713,7 +697,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797332815061
+    "t": 1797346042699
    }
   },
   {
