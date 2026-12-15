@@ -1,5 +1,5 @@
 {
- "updated": 1797346042699,
+ "updated": 1797352303708,
  "events": [
   {
    "id": "NhbXBhaWduPXJzcw",
@@ -592,54 +592,6 @@
    "affected": 1713,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797178062000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Ataques en Gaza dejan muertos",
-   "summary": "Fuerzas israelíes mataron a una niña palestina y a otras personas en un ataque a una tienda en Gaza, a pesar del alto el fuego.",
-   "place": "Gaza, Territorios Palestinos",
-   "lat": 31.5,
-   "lon": 34.4667,
-   "affected": 3,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797177603000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Seis soldados colombianos muertos en ataque cerca de la frontera con Venezuela",
-   "summary": "Un ataque armado cerca de la frontera venezolana dejó seis militares muertos, lo que generó una respuesta del presidente colombiano.",
-   "place": "Frontera Colombia-Venezuela, Colombia",
-   "lat": 7.3364,
-   "lon": -72.4172,
-   "affected": 6,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "dWtyYWluZS5odG1s",
-   "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
-   "source": "NYT",
-   "t": 1797174091000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Explosiones en fábricas y plantas militares en Serbia",
-   "summary": "Explosiones en un sitio de explosivos y un incendio en una planta de vehículos militares generan alarma e investigación sobre posibles patrones de sabotaje.",
-   "place": "Serbia",
-   "lat": 44.0165,
-   "lon": 21.0059,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -660,10 +612,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Miami, Estados Unidos",
-    "lat": 25.7617,
-    "lon": -80.1918,
-    "t": 1797346042699
+    "place": "Johannesburgo, Sudáfrica",
+    "lat": -26.2041,
+    "lon": 28.0473,
+    "t": 1797352303708
    }
   },
   {
@@ -677,10 +629,10 @@
    },
    "live": null,
    "news": {
-    "place": "Miami, Estados Unidos",
-    "lat": 25.7617,
-    "lon": -80.1918,
-    "t": 1797346042699
+    "place": "Johannesburgo, Sudáfrica",
+    "lat": -26.2041,
+    "lon": 28.0473,
+    "t": 1797352303708
    }
   },
   {
