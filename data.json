@@ -1,6 +1,22 @@
 {
- "updated": 1797363596084,
+ "updated": 1797367979291,
  "events": [
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797364709000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Rusia y Ucrania realizan intercambio masivo de prisioneros",
+   "summary": "Rusia y Ucrania liberaron a 1.000 prisioneros de guerra en Bielorrusia con mediación de EE. UU. y Emiratos Árabes Unidos. Afecta a los prisioneros y sus familias.",
+   "place": "Bielorrusia",
+   "lat": 53.7098,
+   "lon": 27.9534,
+   "affected": 1000,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "4Y2hhbmdlLmh0bWw",
    "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
@@ -692,10 +708,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Río de Janeiro, Brasil",
+    "place": "Rio de Janeiro, Brasil",
     "lat": -22.9068,
     "lon": -43.1729,
-    "t": 1797363596084
+    "t": 1797367979291
    }
   },
   {
@@ -709,10 +725,10 @@
    },
    "live": null,
    "news": {
-    "place": "Río de Janeiro, Brasil",
+    "place": "Rio de Janeiro, Brasil",
     "lat": -22.9068,
     "lon": -43.1729,
-    "t": 1797363596084
+    "t": 1797367979291
    }
   },
   {
@@ -726,10 +742,10 @@
    },
    "live": null,
    "news": {
-    "place": "Río de Janeiro, Brasil",
+    "place": "Rio de Janeiro, Brasil",
     "lat": -22.9068,
     "lon": -43.1729,
-    "t": 1797363596084
+    "t": 1797367979291
    }
   },
   {
@@ -840,10 +856,10 @@
    },
    "live": null,
    "news": {
-    "place": "Río de Janeiro, Brasil",
+    "place": "Rio de Janeiro, Brasil",
     "lat": -22.9068,
     "lon": -43.1729,
-    "t": 1797363596084
+    "t": 1797367979291
    }
   },
   {
@@ -943,10 +959,10 @@
     "callsign": "N628TS"
    },
    "news": {
-    "place": "Río de Janeiro, Brasil",
+    "place": "Rio de Janeiro, Brasil",
     "lat": -22.9068,
     "lon": -43.1729,
-    "t": 1797363596084
+    "t": 1797367979291
    }
   },
   {
