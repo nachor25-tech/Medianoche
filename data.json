@@ -1,6 +1,38 @@
 {
- "updated": 1797357747507,
+ "updated": 1797363596084,
  "events": [
+  {
+   "id": "4Y2hhbmdlLmh0bWw",
+   "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+   "source": "NYT",
+   "t": 1797359222000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Rusia y Ucrania realizan el mayor intercambio de prisioneros de la guerra",
+   "summary": "Rusia y Ucrania llevaron a cabo el mayor intercambio de prisioneros del conflicto hasta la fecha, con más de 3,000 prisioneros regresando a casa gracias a la mediación de Estados Unidos.",
+   "place": "Belarus",
+   "lat": 53.7098,
+   "lon": 27.9534,
+   "affected": 3000,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Tech",
+   "t": 1797357763000,
+   "cat": "IA",
+   "sev": 3,
+   "title": "Anthropic advierte que ha comenzado la era donde los humanos no pueden seguir el ritmo de la IA",
+   "summary": "El cofundador de Anthropic, Jack Clark, afirmó que la llamada singularidad tecnológica, donde los humanos ya no pueden seguir el ritmo de la IA, ha comenzado.",
+   "place": "San Francisco, Estados Unidos",
+   "lat": 37.7749,
+   "lon": -122.4194,
+   "affected": null,
+   "loss": null,
+   "ai": "El suceso marca el inicio de la singularidad tecnológica, donde las capacidades de la IA superan la velocidad de adaptación humana."
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
@@ -30,6 +62,22 @@
    "lat": 23.6102,
    "lon": 85.2799,
    "affected": 50,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797353691000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "ONU denuncia saldo de casi 300 muertos en Haití durante operación anti-pandillas",
+   "summary": "La oficina de derechos humanos de la ONU denunció que las fuerzas anti-pandillas en Haití, incluidas tropas salvadoreñas, habrían fallado en respetar el derecho internacional con un saldo de casi 300 muertos.",
+   "place": "Puerto Príncipe, Haití",
+   "lat": 18.5944,
+   "lon": -72.3074,
+   "affected": 300,
    "loss": null,
    "ai": null
   },
@@ -624,22 +672,6 @@
    "affected": 1700,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797190730000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Explosiones en fábrica de explosivos en Serbia dejan 13 muertos",
-   "summary": "Una serie de explosiones en una planta de explosivos cerca de Belgrado dejó al menos 13 personas fallecidas. El incidente afectó a los trabajadores y a la comunidad local.",
-   "place": "Belgrado, Serbia",
-   "lat": 44.7866,
-   "lon": 20.4489,
-   "affected": 13,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -660,10 +692,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Johannesburgo, Sudáfrica",
-    "lat": -26.2041,
-    "lon": 28.0473,
-    "t": 1797357747507
+    "place": "Río de Janeiro, Brasil",
+    "lat": -22.9068,
+    "lon": -43.1729,
+    "t": 1797363596084
    }
   },
   {
@@ -677,10 +709,10 @@
    },
    "live": null,
    "news": {
-    "place": "Johannesburgo, Sudáfrica",
-    "lat": -26.2041,
-    "lon": 28.0473,
-    "t": 1797357747507
+    "place": "Río de Janeiro, Brasil",
+    "lat": -22.9068,
+    "lon": -43.1729,
+    "t": 1797363596084
    }
   },
   {
@@ -694,10 +726,10 @@
    },
    "live": null,
    "news": {
-    "place": "Miami, Estados Unidos",
-    "lat": 25.7617,
-    "lon": -80.1918,
-    "t": 1797346042699
+    "place": "Río de Janeiro, Brasil",
+    "lat": -22.9068,
+    "lon": -43.1729,
+    "t": 1797363596084
    }
   },
   {
@@ -762,10 +794,10 @@
    },
    "live": null,
    "news": {
-    "place": "París, Francia",
-    "lat": 48.8566,
-    "lon": 2.3522,
-    "t": 1797357747507
+    "place": "Bruselas, Bélgica",
+    "lat": 50.8503,
+    "lon": 4.3517,
+    "t": 1797363596084
    }
   },
   {
@@ -808,10 +840,10 @@
    },
    "live": null,
    "news": {
-    "place": "Johannesburgo, Sudáfrica",
-    "lat": -26.2041,
-    "lon": 28.0473,
-    "t": 1797357747507
+    "place": "Río de Janeiro, Brasil",
+    "lat": -22.9068,
+    "lon": -43.1729,
+    "t": 1797363596084
    }
   },
   {
@@ -911,10 +943,10 @@
     "callsign": "N628TS"
    },
    "news": {
-    "place": "Johannesburgo, Sudáfrica",
-    "lat": -26.2041,
-    "lon": 28.0473,
-    "t": 1797357747507
+    "place": "Río de Janeiro, Brasil",
+    "lat": -22.9068,
+    "lon": -43.1729,
+    "t": 1797363596084
    }
   },
   {
