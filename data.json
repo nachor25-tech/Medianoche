@@ -1,6 +1,70 @@
 {
- "updated": 1797326475987,
+ "updated": 1797332815061,
  "events": [
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797332005000,
+   "cat": "Infraestructura",
+   "sev": 4,
+   "title": "Mineros atrapados tras explosión en mina de carbón en India",
+   "summary": "Al menos 50 mineros quedaron atrapados bajo tierra tras una explosión en una mina de carbón en India, afectando a los trabajadores y sus familias.",
+   "place": "West Bengal, India",
+   "lat": 22.9868,
+   "lon": 87.855,
+   "affected": 50,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Tech",
+   "t": 1797331798000,
+   "cat": "IA",
+   "sev": 3,
+   "title": "Advierten sobre incidente peligroso de IA en las próximas semanas",
+   "summary": "El político Andy Burnham advirtió sobre un inminente incidente peligroso relacionado con la inteligencia artificial tras reunirse con líderes del sector.",
+   "place": "Miami, Estados Unidos",
+   "lat": 25.7617,
+   "lon": -80.1918,
+   "affected": null,
+   "loss": null,
+   "ai": "El suceso se relaciona con la inteligencia artificial al advertir sobre los riesgos inminentes del mal uso o fallos en sistemas avanzados de IA."
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797323678000,
+   "cat": "Transporte",
+   "sev": 3,
+   "title": "Transportador de GNL de Catar impactado en el Estrecho de Ormuz",
+   "summary": "Un barco de transporte de gas natural licuado de Catar fue alcanzado por un objeto no identificado en el Estrecho de Ormuz, sin dejar heridos.",
+   "place": "Estrecho de Ormuz",
+   "lat": 26.5667,
+   "lon": 56.25,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797322816000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ejército de Sudán bombardea cuartel general paramilitar en Nyala",
+   "summary": "Un ataque aéreo del ejército sudanés contra la sede de las Fuerzas de Apoyo Rápido en Nyala dejó al menos 150 combatientes muertos.",
+   "place": "Nyala, Sudán",
+   "lat": 12.05,
+   "lon": 24.8833,
+   "affected": 150,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss",
@@ -592,70 +656,6 @@
    "affected": 1713,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "kLXB1dGluLmh0bWw",
-   "url": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
-   "source": "NYT",
-   "t": 1797159821000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Incremento militar ruso en el exclave de Kaliningrado",
-   "summary": "El Kremlin anuncia un despliegue militar en Kaliningrado tras acusaciones mutuas con potencias europeas.",
-   "place": "Kaliningrado, Rusia",
-   "lat": 54.7104,
-   "lon": 20.4522,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jYW1wYWlnbj1yc3M",
-   "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1797158288000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Explosión en fábrica en Serbia deja 13 muertos y heridos",
-   "summary": "Una fuerte explosión en una fábrica en Serbia causó la muerte de 13 personas y dejó a casi 1.800 heridas, impidiendo que los residentes regresen a sus hogares.",
-   "place": "Serbia",
-   "lat": 44.0165,
-   "lon": 21.0059,
-   "affected": 1813,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "2YWxiYXJkLmh0bWw",
-   "url": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
-   "source": "NYT",
-   "t": 1797156015000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Fuerzas ucranianas capturan buque de investigación ruso",
-   "summary": "Fuerzas ucranianas interceptaron y capturaron el buque de investigación ruso Profesor Molchanov en aguas del norte como parte de acciones para recuperar fondos.",
-   "place": "Svalbard, Noruega",
-   "lat": 77.875,
-   "lon": 20.975,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "RvLWtub3cuaHRtbA",
-   "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
-   "source": "NYT",
-   "t": 1797155781000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Al menos 11 muertos en explosiones en fábrica en Serbia",
-   "summary": "Una serie de explosiones en una fábrica de explosivos sacudió un suburbio de la capital, obligando a miles de residentes a evacuar.",
-   "place": "Belgrado, Serbia",
-   "lat": 44.7866,
-   "lon": 20.4489,
-   "affected": 11,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -679,7 +679,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797326475987
+    "t": 1797332815061
    }
   },
   {
@@ -713,7 +713,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797326475987
+    "t": 1797332815061
    }
   },
   {
@@ -907,7 +907,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797284149482
+    "t": 1797332815061
    }
   },
   {
