@@ -1,6 +1,54 @@
 {
- "updated": 1797293072830,
+ "updated": 1797299716043,
  "events": [
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797294828000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Ataque aéreo en prisión en Yemen deja decenas de muertos",
+   "summary": "Un ataque aéreo de la coalición liderada por Arabia Saudita impactó un centro penitenciario en Saada, causando decenas de víctimas mortales.",
+   "place": "Saada, Yemen",
+   "lat": 16.9402,
+   "lon": 43.7642,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797292800000,
+   "cat": "Infraestructura",
+   "sev": 4,
+   "title": "Minas navales impactan ocho petroleros en el Estrecho de Ormuz",
+   "summary": "Fuerzas armadas de Irán reportan que ocho petroleros han colisionado con minas navales en el Estrecho de Ormuz, aumentando la tensión en la región.",
+   "place": "Estrecho de Ormuz, Irán",
+   "lat": 26.5667,
+   "lon": 56.25,
+   "affected": 8,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/14/cyprus-operation-breaks-up-48-million-euro-crypto-scam-with-2600-victims?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797289269000,
+   "cat": "Finanzas",
+   "sev": 3,
+   "title": "Desarticulan estafa criptográfica de 48 millones de euros en Chipre",
+   "summary": "Fiscales franceses informaron sobre el desmantelamiento de una estafa con criptomonedas que afectó a 2.600 víctimas en Europa.",
+   "place": "Nicosia, Chipre",
+   "lat": 35.1856,
+   "lon": 33.3823,
+   "affected": 2600,
+   "loss": 48000000,
+   "ai": null
+  },
   {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20?traffic_source=rss",
@@ -615,7 +663,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797284149482
+    "t": 1797299716043
    }
   },
   {
@@ -632,7 +680,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797284149482
+    "t": 1797299716043
    }
   },
   {
