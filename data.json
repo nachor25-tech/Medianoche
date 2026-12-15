@@ -1,6 +1,102 @@
 {
- "updated": 1797352303708,
+ "updated": 1797357747507,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1797355947000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "ONU denuncia redadas en Haití con saldo de casi 300 muertos",
+   "summary": "La ONU condena las tácticas empleadas por las pandillas y las fuerzas de seguridad en operativos que dejaron cerca de 300 muertos en Haití, afectando a la población civil.",
+   "place": "Puerto Príncipe, Haití",
+   "lat": 18.5944,
+   "lon": -72.3074,
+   "affected": 300,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797354622000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Gas tóxico frena rescate de 50 mineros atrapados en India",
+   "summary": "Equipos de rescate luchan por llegar a al menos 50 mineros atrapados bajo tierra en el este de India debido a la presencia de gas tóxico tras una explosión.",
+   "place": "Jharkhand, India",
+   "lat": 23.6102,
+   "lon": 85.2799,
+   "affected": 50,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797351497000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Rusia y Ucrania realizan el mayor intercambio de prisioneros de la guerra",
+   "summary": "Rusia y Ucrania intercambiaron un total de 1.000 prisioneros en una operación mediada por Estados Unidos y los Emiratos Árabes Unidos.",
+   "place": "Abu Dabi, Emiratos Árabes Unidos",
+   "lat": 24.4539,
+   "lon": 54.3773,
+   "affected": 1000,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797350783000,
+   "cat": "Transporte",
+   "sev": 2,
+   "title": "Colisión de aviones en el aeropuerto JFK deja tres heridos",
+   "summary": "Al menos tres personas resultaron heridas tras el impacto entre las colas de dos aeronaves en el Aeropuerto Internacional John F. Kennedy de Nueva York.",
+   "place": "Nueva York, Estados Unidos",
+   "lat": 40.6413,
+   "lon": -73.7781,
+   "affected": 3,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797350006000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Más de 50 heridos en explosión durante concierto en Colombia",
+   "summary": "Un ataque con explosivos en un concierto en Colombia dejó más de 50 heridos en medio de un recrudecimiento del conflicto armado.",
+   "place": "Colombia",
+   "lat": 4.5709,
+   "lon": -74.2973,
+   "affected": 50,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/un-report-warns-of-ai-safety-risk-to-childrens-safety?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797344494000,
+   "cat": "IA",
+   "sev": 2,
+   "title": "Informe de la ONU advierte sobre riesgos de la IA para la seguridad infantil",
+   "summary": "Un nuevo informe de las Naciones Unidas identifica diez áreas críticas en las que el desarrollo de la inteligencia artificial representa amenazas para la seguridad de los niños.",
+   "place": "Nueva York, Estados Unidos",
+   "lat": 40.7128,
+   "lon": -74.006,
+   "affected": null,
+   "loss": null,
+   "ai": "El informe detalla cómo los sistemas de inteligencia artificial pueden ser utilizados de formas que dañan o ponen en riesgo a los menores en múltiples áreas."
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
@@ -544,54 +640,6 @@
    "affected": 13,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "jZXNzb3ItYXBleHg",
-   "url": "http://www.austinglobe.com/news/279500144/ryanair-jet2-hit-by-breach-at-payment-processor-apexx",
-   "source": "austinglobe.com",
-   "t": 1797180300000,
-   "cat": "Ciber",
-   "sev": 3,
-   "title": "Brecha en procesador de pagos APEXX afecta a aerolíneas",
-   "summary": "Las aerolíneas Ryanair y Jet2 se vieron afectadas por un incidente de seguridad en su procesador de pagos APEXX.",
-   "place": "Londres, Reino Unido",
-   "lat": 51.5074,
-   "lon": -0.1278,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "0eS1pbmNpZGVudC8",
-   "url": "https://www.irishtimes.com/ireland/education/2026/12/13/trinity-college-systems-face-disruption-after-cybersecurity-incident/",
-   "source": "irishtimes.com",
-   "t": 1797180300000,
-   "cat": "Ciber",
-   "sev": 3,
-   "title": "Incidente de ciberseguridad perturba sistemas del Trinity College",
-   "summary": "Los sistemas informáticos del Trinity College sufrieron interrupciones debido a un ataque cibernético.",
-   "place": "Dublín, Irlanda",
-   "lat": 53.344,
-   "lon": -6.2557,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "yeS8yMDE1NjgyNi8",
-   "url": "https://abc7.com/story/13-dead-1700-injured-blast-serbian-explosives-factory/20156826/",
-   "source": "abc7.com",
-   "t": 1797180300000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Explosión en fábrica de explosivos en Serbia deja muertos y heridos",
-   "summary": "Una fuerte explosión en una planta de explosivos en Serbia causó 13 muertes y más de 1.700 heridos.",
-   "place": "Serbia",
-   "lat": 44.0165,
-   "lon": 21.0059,
-   "affected": 1713,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -615,7 +663,7 @@
     "place": "Johannesburgo, Sudáfrica",
     "lat": -26.2041,
     "lon": 28.0473,
-    "t": 1797352303708
+    "t": 1797357747507
    }
   },
   {
@@ -632,7 +680,7 @@
     "place": "Johannesburgo, Sudáfrica",
     "lat": -26.2041,
     "lon": 28.0473,
-    "t": 1797352303708
+    "t": 1797357747507
    }
   },
   {
@@ -717,7 +765,7 @@
     "place": "París, Francia",
     "lat": 48.8566,
     "lon": 2.3522,
-    "t": 1796752330893
+    "t": 1797357747507
    }
   },
   {
@@ -760,10 +808,10 @@
    },
    "live": null,
    "news": {
-    "place": "Kyiv, Ucrania",
-    "lat": 50.4501,
-    "lon": 30.5234,
-    "t": 1797027533527
+    "place": "Johannesburgo, Sudáfrica",
+    "lat": -26.2041,
+    "lon": 28.0473,
+    "t": 1797357747507
    }
   },
   {
@@ -863,10 +911,10 @@
     "callsign": "N628TS"
    },
    "news": {
-    "place": "Washington D. C., Estados Unidos",
-    "lat": 38.9072,
-    "lon": -77.0369,
-    "t": 1795509693199
+    "place": "Johannesburgo, Sudáfrica",
+    "lat": -26.2041,
+    "lon": 28.0473,
+    "t": 1797357747507
    }
   },
   {
