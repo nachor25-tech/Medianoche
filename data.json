@@ -1,5 +1,5 @@
 {
- "updated": 1797420514681,
+ "updated": 1797423371171,
  "events": [
   {
    "id": "Y19zb3VyY2U9cnNz",
@@ -877,38 +877,6 @@
    "place": "Beijing, China",
    "lat": 39.9042,
    "lon": 116.4074,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797248912000,
-   "cat": "Infraestructura",
-   "sev": 3,
-   "title": "Hospital impactado en Taiz por intensificación de combates",
-   "summary": "Un centro de atención médica en Taiz fue alcanzado en medio de enfrentamientos, afectando a civiles y servicios de salud.",
-   "place": "Taiz, Yemen",
-   "lat": 13.5795,
-   "lon": 44.0215,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "YW0tZG93bi5odG1s",
-   "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
-   "source": "NYT",
-   "t": 1797248420000,
-   "cat": "Ciber",
-   "sev": 3,
-   "title": "Interrupción de servicios en la nube de Microsoft y Meta",
-   "summary": "Problemas en los servicios de Azure de Microsoft y plataformas de Meta afectaron temporalmente la conectividad global.",
-   "place": "Redmond, Estados Unidos",
-   "lat": 47.674,
-   "lon": -122.121,
    "affected": null,
    "loss": null,
    "ai": null
