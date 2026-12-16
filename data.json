@@ -1,6 +1,38 @@
 {
- "updated": 1797449577520,
+ "updated": 1797452162910,
  "events": [
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797451732000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataque israelí mata a pacificadores de la ONU en Siria",
+   "summary": "Un ataque israelí causó la muerte a cuatro pacificadores de la ONU en Siria, generando tensiones diplomáticas y un desafío para el gobierno israelí.",
+   "place": "Siria",
+   "lat": 34.802075,
+   "lon": 38.996815,
+   "affected": 4,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "1YXRpb25zLmh0bWw",
+   "url": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
+   "source": "NYT",
+   "t": 1797451331000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Miles huyen por mar tras ofensiva de pandillas en Haití",
+   "summary": "Una ofensiva masiva contra las pandillas en Carrefour no pudo proteger a medio millón de civiles, obligando a miles a huir por mar arriesgando sus vidas.",
+   "place": "Carrefour, Haití",
+   "lat": 18.5333,
+   "lon": -72.4,
+   "affected": 500000,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "ktZ2FuZ3MuaHRtbA",
    "url": "https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html",
@@ -928,38 +960,6 @@
    "affected": 8,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/14/cyprus-operation-breaks-up-48-million-euro-crypto-scam-with-2600-victims?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797289269000,
-   "cat": "Finanzas",
-   "sev": 3,
-   "title": "Desarticulan estafa criptográfica de 48 millones de euros en Chipre",
-   "summary": "Fiscales franceses informaron sobre el desmantelamiento de una estafa con criptomonedas que afectó a 2.600 víctimas en Europa.",
-   "place": "Nicosia, Chipre",
-   "lat": 35.1856,
-   "lon": 33.3823,
-   "affected": 2600,
-   "loss": 48000000,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797282540000,
-   "cat": "IA",
-   "sev": 3,
-   "title": "Presidente de Finlandia advierte sobre catástrofe de IA",
-   "summary": "Alexander Stubb advirtió en la cumbre del G20 sobre una inminente catástrofe relacionada con la inteligencia artificial en los próximos meses.",
-   "place": "Miami, Estados Unidos",
-   "lat": 25.7617,
-   "lon": -80.1918,
-   "affected": null,
-   "loss": null,
-   "ai": "El presidente finlandés alertó sobre riesgos catastróficos asociados al desarrollo y avance de la inteligencia artificial."
   }
  ],
  "leaders": [
