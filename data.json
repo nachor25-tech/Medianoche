@@ -1,5 +1,5 @@
 {
- "updated": 1797452162910,
+ "updated": 1797455405966,
  "events": [
   {
    "id": "Nfc291cmNlPXJzcw",
@@ -46,6 +46,22 @@
    "lat": 18.5944,
    "lon": -72.3074,
    "affected": 16000,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797445352000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataque israelí mata a pacificadores de la ONU en Siria",
+   "summary": "Un ataque israelí causó la muerte de dos pacificadores de la ONU en Siria, generando condena internacional y luto en la organización.",
+   "place": "Damasco, Siria",
+   "lat": 33.5138,
+   "lon": 36.2765,
+   "affected": 2,
    "loss": null,
    "ai": null
   },
@@ -942,22 +958,6 @@
    "lat": 16.9402,
    "lon": 43.7642,
    "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797292800000,
-   "cat": "Infraestructura",
-   "sev": 4,
-   "title": "Minas navales impactan ocho petroleros en el Estrecho de Ormuz",
-   "summary": "Fuerzas armadas de Irán reportan que ocho petroleros han colisionado con minas navales en el Estrecho de Ormuz, aumentando la tensión en la región.",
-   "place": "Estrecho de Ormuz, Irán",
-   "lat": 26.5667,
-   "lon": 56.25,
-   "affected": 8,
    "loss": null,
    "ai": null
   }
