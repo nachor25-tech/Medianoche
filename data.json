@@ -1,6 +1,38 @@
 {
- "updated": 1797402251168,
+ "updated": 1797406404841,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797404111000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Explosión en mina de carbón en India deja 18 muertos",
+   "summary": "Una explosión en una mina de carbón en India dejó al menos 18 muertos, afectando a los mineros y dificultando las tareas de rescate.",
+   "place": "India",
+   "lat": 20.5937,
+   "lon": 78.9629,
+   "affected": 18,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "LXA2MW12NS5odG1s",
+   "url": "https://www.theage.com.au/national/nsw/nsw-police-shut-down-sex-assault-firearm-portals-amid-cyberattacks-20261216-p61mv5.html",
+   "source": "theage.com.au",
+   "t": 1797399000000,
+   "cat": "Ciber",
+   "sev": 3,
+   "title": "Ciberataque contra la Policía de Nueva Gales del Sur fuerza caída de webs",
+   "summary": "Un hackeo afectó los sitios web de la policía en Australia ante el temor de filtraciones de datos sensibles.",
+   "place": "Sídney, Australia",
+   "lat": -33.8688,
+   "lon": 151.2093,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "td2ludGVyLmh0bWw",
    "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
@@ -903,7 +935,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797399632419
+    "t": 1797406404841
    }
   },
   {
@@ -920,7 +952,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797399632419
+    "t": 1797406404841
    }
   },
   {
@@ -1051,7 +1083,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797399632419
+    "t": 1797406404841
    }
   },
   {
