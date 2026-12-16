@@ -1,5 +1,5 @@
 {
- "updated": 1797444093750,
+ "updated": 1797447382902,
  "events": [
   {
    "id": "Mtc3lyaWEuaHRtbA",
@@ -30,6 +30,22 @@
    "lat": 34.802075,
    "lon": 38.996815,
    "affected": 2,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797438050000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataque israelí a posición de la ONU en Siria deja 4 muertos",
+   "summary": "Un ataque del ejército israelí impactó una posición de la ONU en Siria, causando cuatro muertes y varios heridos. El ejército israelí calificó el hecho de inadvertido.",
+   "place": "Siria",
+   "lat": 34.8021,
+   "lon": 38.9968,
+   "affected": 4,
    "loss": null,
    "ai": null
   },
@@ -942,22 +958,6 @@
    "lat": 0,
    "lon": 0,
    "affected": 40000,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "d2FybmluZy5odG1s",
-   "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
-   "source": "NYT",
-   "t": 1797273968000,
-   "cat": "Ciber",
-   "sev": 4,
-   "title": "Reino Unido acusa a Rusia de ciberataque al sector energético",
-   "summary": "El gobierno británico responsabilizó a Rusia por un ataque cibernético dirigido contra el sector energético nacional, advirtiendo sobre un aumento de ataques híbridos.",
-   "place": "Londres, Reino Unido",
-   "lat": 51.5074,
-   "lon": -0.1278,
-   "affected": null,
    "loss": null,
    "ai": null
   }
