@@ -1,6 +1,102 @@
 {
- "updated": 1797397045718,
+ "updated": 1797399632419,
  "events": [
+  {
+   "id": "td2ludGVyLmh0bWw",
+   "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+   "source": "NYT",
+   "t": 1797397267000,
+   "cat": "Infraestructura",
+   "sev": 4,
+   "title": "Crisis energética en Irán por escasez de gas y falta de inversión",
+   "summary": "Graves problemas de suministro energético afectan a Irán debido a la escasez de gas y décadas de falta de inversión, agravados por el conflicto actual. La crisis impacta a toda la población del país.",
+   "place": "Teherán, Irán",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797396845000,
+   "cat": "Finanzas",
+   "sev": 3,
+   "title": "Incautan 3,4 toneladas de cocaína en un semisumergible en el Pacífico",
+   "summary": "La marina de Colombia, con apoyo de fuerzas estadounidenses, confiscó 3,4 toneladas de droga ocultas en una embarcación en el Océano Pacífico.",
+   "place": "Océano Pacífico, Colombia",
+   "lat": 4.5709,
+   "lon": -74.2973,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797396541000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Tres soldados salvadoreños muertos en Haití durante ofensiva contra pandillas",
+   "summary": "La ONU expresó su preocupación por las muertes durante una operación en Carrefour, al oeste de Puerto Príncipe, afectando la seguridad local.",
+   "place": "Puerto Príncipe, Haití",
+   "lat": 18.5944,
+   "lon": -72.3074,
+   "affected": 3,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "NoYXJnZXMuaHRtbA",
+   "url": "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html",
+   "source": "NYT",
+   "t": 1797396241000,
+   "cat": "Infraestructura",
+   "sev": 4,
+   "title": "Cargos de homicidio imprudente por tragedia en mina de carbón en Nueva Zelanda",
+   "summary": "Un sospechoso arrestado en el extranjero será extraditado por la muerte de 29 mineros en uno de los peores desastres del país.",
+   "place": "Greymouth, Nueva Zelanda",
+   "lat": -42.4503,
+   "lon": 171.2107,
+   "affected": 29,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797394897000,
+   "cat": "Ciber",
+   "sev": 3,
+   "title": "Empresas tecnológicas desarticulan campaña de reclutamiento para Rusia",
+   "summary": "Anthropic, OpenAI y Meta informaron que una red utilizó sus servicios para reclutar extranjeros para el ejército ruso.",
+   "place": "San Francisco, Estados Unidos",
+   "lat": 37.7749,
+   "lon": -122.4194,
+   "affected": null,
+   "loss": null,
+   "ai": "La inteligencia artificial fue utilizada por una red para coordinar el reclutamiento de combatientes extranjeros."
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/16/us-soldier-charged-over-polymarket-bets-on-maduro-raid-denies-wrongdoing?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797392914000,
+   "cat": "Finanzas",
+   "sev": 2,
+   "title": "Soldado de EE. UU. acusado por apuestas en Polymarket sobre redada en Venezuela",
+   "summary": "Un sospechoso vinculado al secuestro del líder venezolano es acusado de usar información privilegiada para ganar 400.000 dólares.",
+   "place": "Washington D. C., Estados Unidos",
+   "lat": 38.8951,
+   "lon": -77.0364,
+   "affected": 1,
+   "loss": 400000,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
@@ -45,6 +141,22 @@
    "place": "Berlín, Alemania",
    "lat": 52.52,
    "lon": 13.405,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797379200000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Irán toma medidas para romper el bloqueo naval de EE. UU.",
+   "summary": "El jefe de seguridad de Irán anunció que se están implementando acciones para neutralizar y romper el bloqueo naval impuesto por Estados Unidos.",
+   "place": "Teherán, Irán",
+   "lat": 35.6892,
+   "lon": 51.389,
    "affected": null,
    "loss": null,
    "ai": null
@@ -791,7 +903,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797394331717
+    "t": 1797399632419
    }
   },
   {
@@ -808,7 +920,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797394331717
+    "t": 1797399632419
    }
   },
   {
@@ -825,7 +937,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797394331717
+    "t": 1797399632419
    }
   },
   {
@@ -839,10 +951,10 @@
    },
    "live": null,
    "news": {
-    "place": "Miami, Estados Unidos",
-    "lat": 25.7617,
-    "lon": -80.1918,
-    "t": 1797326475987
+    "place": "Bruselas, Bélgica",
+    "lat": 50.8503,
+    "lon": 4.3517,
+    "t": 1797399632419
    }
   },
   {
@@ -939,7 +1051,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797394331717
+    "t": 1797399632419
    }
   },
   {
