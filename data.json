@@ -1,6 +1,22 @@
 {
- "updated": 1797462187100,
+ "updated": 1797464637043,
  "events": [
+  {
+   "id": "lci1zd2FwLmh0bWw",
+   "url": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+   "source": "NYT",
+   "t": 1797464182000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Intercambio masivo de prisioneros entre Rusia y Ucrania en Bielorrusia",
+   "summary": "Rusia y Ucrania realizan el mayor intercambio de prisioneros de guerra del conflicto, liberando a 1,702 soldados cada lado. Afecta a prisioneros de guerra y sus familias.",
+   "place": "Gomel, Bielorrusia",
+   "lat": 52.4383,
+   "lon": 30.9824,
+   "affected": 3404,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
@@ -29,6 +45,22 @@
    "place": "Toronto, Canadá",
    "lat": 43.6532,
    "lon": -79.3832,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1797459330000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Condenan a guardia letón por espionaje a favor de Rusia",
+   "summary": "Igors Andrejevs fue condenado a ocho años de prisión por recopilar información sobre defensores de Ucrania y defensas fronterizas en Letonia.",
+   "place": "Riga, Letonia",
+   "lat": 56.9496,
+   "lon": 24.1052,
    "affected": null,
    "loss": null,
    "ai": null
@@ -80,6 +112,38 @@
    "affected": null,
    "loss": 1000000000,
    "ai": "Google acordó un pago récord por la implementación y promoción de herramientas de inteligencia artificial en escuelas y niños."
+  },
+  {
+   "id": "3LXNldHRsZW1lbnQ",
+   "url": "https://chicago.suntimes.com/education/2026/12/16/google-must-allow-chicago-schools-and-other-districts-to-use-search-without-ai-under-new-settlement",
+   "source": "chicago.suntimes.com",
+   "t": 1797455700000,
+   "cat": "Finanzas",
+   "sev": 3,
+   "title": "Google acuerda un pago de mil millones en demanda sobre IA",
+   "summary": "Google acuerda permitir que los distritos escolares usen su buscador sin inteligencia artificial tras un acuerdo por mil millones de dólares. Afecta a estudiantes y distritos escolares.",
+   "place": "Chicago, Estados Unidos",
+   "lat": 41.8781,
+   "lon": -87.6298,
+   "affected": null,
+   "loss": 1000000000,
+   "ai": "El acuerdo surge por el uso obligatorio de herramientas de búsqueda basadas en inteligencia artificial en las escuelas."
+  },
+  {
+   "id": "cy1jb25zdWxhdGUv",
+   "url": "https://www.cp24.com/news/canada/2026/12/16/head-of-canadas-spy-agency-links-iran-to-attacks-on-jewish-community-shooting-at-us-consulate/",
+   "source": "cp24.com",
+   "t": 1797455700000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Inteligencia canadiense vincula a Irán con tiroteo consular",
+   "summary": "La agencia de inteligencia de Canadá (CSIS) vincula a Irán con un tiroteo en el consulado de Estados Unidos. Afecta a la seguridad diplomática en la región.",
+   "place": "Toronto, Canadá",
+   "lat": 43.6532,
+   "lon": -79.3832,
+   "affected": null,
+   "loss": null,
+   "ai": null
   },
   {
    "id": "jb25kb2xlbmNlcy8",
@@ -896,70 +960,6 @@
    "affected": 1000,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797350783000,
-   "cat": "Transporte",
-   "sev": 2,
-   "title": "Colisión de aviones en el aeropuerto JFK deja tres heridos",
-   "summary": "Al menos tres personas resultaron heridas tras el impacto entre las colas de dos aeronaves en el Aeropuerto Internacional John F. Kennedy de Nueva York.",
-   "place": "Nueva York, Estados Unidos",
-   "lat": 40.6413,
-   "lon": -73.7781,
-   "affected": 3,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797350006000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Más de 50 heridos en explosión durante concierto en Colombia",
-   "summary": "Un ataque con explosivos en un concierto en Colombia dejó más de 50 heridos en medio de un recrudecimiento del conflicto armado.",
-   "place": "Colombia",
-   "lat": 4.5709,
-   "lon": -74.2973,
-   "affected": 50,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/un-report-warns-of-ai-safety-risk-to-childrens-safety?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797344494000,
-   "cat": "IA",
-   "sev": 2,
-   "title": "Informe de la ONU advierte sobre riesgos de la IA para la seguridad infantil",
-   "summary": "Un nuevo informe de las Naciones Unidas identifica diez áreas críticas en las que el desarrollo de la inteligencia artificial representa amenazas para la seguridad de los niños.",
-   "place": "Nueva York, Estados Unidos",
-   "lat": 40.7128,
-   "lon": -74.006,
-   "affected": null,
-   "loss": null,
-   "ai": "El informe detalla cómo los sistemas de inteligencia artificial pueden ser utilizados de formas que dañan o ponen en riesgo a los menores en múltiples áreas."
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1797339078000,
-   "cat": "Transporte",
-   "sev": 2,
-   "title": "Choque de aviones en aeropuerto JFK de Nueva York",
-   "summary": "Tres personas sufrieron heridas menores después de que dos aviones colisionaran sus colas en el aeropuerto JFK de Nueva York.",
-   "place": "Nueva York, Estados Unidos",
-   "lat": 40.6413,
-   "lon": -73.7781,
-   "affected": 3,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -981,9 +981,9 @@
    },
    "news": {
     "place": "G20 Summit",
-    "lat": -30,
-    "lon": -51,
-    "t": 1797462187100
+    "lat": -8.3405,
+    "lon": 115.092,
+    "t": 1797464637043
    }
   },
   {
