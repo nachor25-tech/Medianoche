@@ -1,6 +1,22 @@
 {
- "updated": 1797447382902,
+ "updated": 1797449577520,
  "events": [
+  {
+   "id": "ktZ2FuZ3MuaHRtbA",
+   "url": "https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html",
+   "source": "NYT",
+   "t": 1797447858000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Ofensiva en Haití desplaza a miles",
+   "summary": "Una ofensiva militar contra pandillas en Haití ha desplazado al menos a 16,000 personas de sus hogares, afectando a la población civil.",
+   "place": "Puerto Príncipe, Haití",
+   "lat": 18.5944,
+   "lon": -72.3074,
+   "affected": 16000,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Mtc3lyaWEuaHRtbA",
    "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
@@ -944,22 +960,6 @@
    "affected": null,
    "loss": null,
    "ai": "El presidente finlandés alertó sobre riesgos catastróficos asociados al desarrollo y avance de la inteligencia artificial."
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797274856000,
-   "cat": "Ciber",
-   "sev": 2,
-   "title": "Apagón masivo afecta servicios de Meta en múltiples plataformas",
-   "summary": "Instagram, Facebook y WhatsApp sufrieron una interrupción generalizada que afectó a más de 40.000 usuarios en todo el mundo.",
-   "place": "Global",
-   "lat": 0,
-   "lon": 0,
-   "affected": 40000,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
