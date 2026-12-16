@@ -1,6 +1,38 @@
 {
- "updated": 1797410201156,
+ "updated": 1797413765680,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797412313000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Intercambio masivo de prisioneros entre Rusia y Ucrania",
+   "summary": "Rusia y Ucrania realizan un intercambio de más de 3.000 prisioneros en dos días, mientras continúan los ataques mortales en territorio ucraniano.",
+   "place": "Ucrania",
+   "lat": 48.3794,
+   "lon": 31.1656,
+   "affected": 3000,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/16/mapping-the-growing-threats-facing-mosques-across-the-us?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797411393000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Ataque armado deja un voluntario muerto en mezquita en Milwaukee",
+   "summary": "Las amenazas y ataques contra mezquitas en EE. UU. se duplicaron este año, culminando con el asesinato de un voluntario en Milwaukee por un hombre armado.",
+   "place": "Milwaukee, Estados Unidos",
+   "lat": 43.0389,
+   "lon": -87.9065,
+   "affected": 1,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
@@ -896,22 +928,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797239181000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataques de drones y misiles de Irán contra base en Kuwait",
-   "summary": "Irán lanzó drones y misiles contra un centro de control de comunicaciones de EE. UU. en la base aérea Ali al Salem en Kuwait. El gobierno kuwaití condenó el ataque.",
-   "place": "Kuwait",
-   "lat": 29.3759,
-   "lon": 47.9774,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -935,7 +951,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797410201156
+    "t": 1797413765680
    }
   },
   {
@@ -952,7 +968,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797410201156
+    "t": 1797413765680
    }
   },
   {
@@ -986,7 +1002,7 @@
     "place": "Bruselas, Bélgica",
     "lat": 50.8503,
     "lon": 4.3517,
-    "t": 1797410201156
+    "t": 1797413765680
    }
   },
   {
@@ -1083,7 +1099,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797406404841
+    "t": 1797413765680
    }
   },
   {
@@ -1100,7 +1116,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797410201156
+    "t": 1797413765680
    }
   },
   {
@@ -1163,7 +1179,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797332815061
+    "t": 1797413765680
    }
   },
   {
