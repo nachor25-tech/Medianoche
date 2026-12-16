@@ -1,6 +1,22 @@
 {
- "updated": 1797427776437,
+ "updated": 1797431024585,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1797430978000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Intercambio masivo de prisioneros de guerra entre Rusia y Ucrania",
+   "summary": "Más de 2.000 prisioneros de guerra fueron intercambiados en Bielorrusia, marcando el mayor canje desde el inicio del conflicto.",
+   "place": "Bielorrusia",
+   "lat": 53.7098,
+   "lon": 27.9534,
+   "affected": 2000,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/news/2026/12/16/killer-bread-how-aluminium-flakes-triggered-sliced-loaves-recall-in-us?traffic_source=rss",
@@ -912,22 +928,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797256938000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Ataque con dron en Jartum deja un muerto",
-   "summary": "Un ataque con dron en la capital de Sudán dejó una persona muerta. El ejército sudanés atribuyó el hecho a las Fuerzas de Apoyo Rápido.",
-   "place": "Jartum, Sudán",
-   "lat": 15.5007,
-   "lon": 32.5599,
-   "affected": 1,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -948,10 +948,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Miami, Estados Unidos",
-    "lat": 25.7617,
-    "lon": -80.1918,
-    "t": 1797413765680
+    "place": "Florida, Estados Unidos",
+    "lat": 27.6648,
+    "lon": -81.5158,
+    "t": 1797431024585
    }
   },
   {
