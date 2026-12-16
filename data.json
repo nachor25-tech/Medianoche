@@ -1,6 +1,22 @@
 {
- "updated": 1797377394894,
+ "updated": 1797381419069,
  "events": [
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797379353000,
+   "cat": "Geopolítica",
+   "sev": 2,
+   "title": "Choques en Berlín por desalojos",
+   "summary": "La policía alemana se enfrentó a cientos de manifestantes en Berlín tras un desalojo ordenado por un tribunal, afectando a los residentes y manifestantes locales.",
+   "place": "Berlín, Alemania",
+   "lat": 52.52,
+   "lon": 13.405,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
@@ -759,7 +775,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797377394894
+    "t": 1797381419069
    }
   },
   {
@@ -773,10 +789,10 @@
    },
    "live": null,
    "news": {
-    "place": "Río de Janeiro, Brasil",
-    "lat": -22.9068,
-    "lon": -43.1729,
-    "t": 1797372276062
+    "place": "Miami, Estados Unidos",
+    "lat": 25.7617,
+    "lon": -80.1918,
+    "t": 1797381419069
    }
   },
   {
@@ -793,7 +809,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797377394894
+    "t": 1797381419069
    }
   },
   {
@@ -875,10 +891,10 @@
    },
    "live": null,
    "news": {
-    "place": "Maguncia, Alemania",
-    "lat": 52.1205,
-    "lon": 11.6276,
-    "t": 1796836487606
+    "place": "Miami, Estados Unidos",
+    "lat": 25.7617,
+    "lon": -80.1918,
+    "t": 1797381419069
    }
   },
   {
@@ -907,7 +923,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797377394894
+    "t": 1797381419069
    }
   },
   {
@@ -1010,7 +1026,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797377394894
+    "t": 1797381419069
    }
   },
   {
