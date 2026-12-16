@@ -1,6 +1,22 @@
 {
- "updated": 1797460117184,
+ "updated": 1797462187100,
  "events": [
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797460320000,
+   "cat": "Infraestructura",
+   "sev": 2,
+   "title": "Protestas de Hezbollah bloquean la recolección de basura en Beirut",
+   "summary": "Partidarios de Hezbollah bloquearon el acceso a un vertedero, interrumpiendo los servicios de recolección de basura en la capital libanesa y afectando a sus habitantes.",
+   "place": "Beirut, Líbano",
+   "lat": 33.8938,
+   "lon": 35.5018,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "bnN1bGF0ZS5odG1s",
    "url": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
@@ -32,6 +48,38 @@
    "affected": null,
    "loss": 1000000000,
    "ai": "El acuerdo surge por la integración y promoción de herramientas de inteligencia artificial en entornos educativos sin el consentimiento adecuado de los padres."
+  },
+  {
+   "id": "YmVsYXJ1cy5odG1s",
+   "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
+   "source": "NYT",
+   "t": 1797456212000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Enviados de EE. UU. observan intercambio de prisioneros entre Rusia y Ucrania",
+   "summary": "Los enviados estadounidenses Witkof y Kushner presenciaron un intercambio masivo de prisioneros de guerra entre Rusia y Ucrania para impulsar conversaciones de paz.",
+   "place": "Frontera entre Rusia y Ucrania",
+   "lat": 48.3794,
+   "lon": 31.1656,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Tech",
+   "t": 1797455758000,
+   "cat": "IA",
+   "sev": 3,
+   "title": "Google acuerda pago récord de mil millones por uso de IA en escuelas",
+   "summary": "Google acordó pagar mil millones de dólares tras controversias por la introducción de herramientas de inteligencia artificial en instituciones educativas y menores.",
+   "place": "Mountain View, Estados Unidos",
+   "lat": 37.3861,
+   "lon": -122.0839,
+   "affected": null,
+   "loss": 1000000000,
+   "ai": "Google acordó un pago récord por la implementación y promoción de herramientas de inteligencia artificial en escuelas y niños."
   },
   {
    "id": "jb25kb2xlbmNlcy8",
@@ -141,6 +189,22 @@
    "place": "Damasco, Siria",
    "lat": 33.5138,
    "lon": 36.2765,
+   "affected": 2,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797443533000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Mueren bebés siameses en Gaza por falta de suministros médicos",
+   "summary": "Unos bebés siameses fallecieron en el hospital al-Shifa en Gaza tras retrasarse su evacuación médica y la falta de suministros esenciales.",
+   "place": "Gaza, Palestina",
+   "lat": 31.5,
+   "lon": 34.4667,
    "affected": 2,
    "loss": null,
    "ai": null
@@ -896,70 +960,6 @@
    "affected": 3,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "jYW1wYWlnbj1yc3M",
-   "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1797333307000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Explosión en mina de carbón en India atrapa a más de 50 mineros",
-   "summary": "Una explosión en una mina de carbón en Bengala Occidental dejó a más de 50 mineros atrapados, desencadenando una masiva operación de rescate.",
-   "place": "West Bengal, India",
-   "lat": 22.9868,
-   "lon": 87.855,
-   "affected": 50,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797332005000,
-   "cat": "Infraestructura",
-   "sev": 4,
-   "title": "Mineros atrapados tras explosión en mina de carbón en India",
-   "summary": "Al menos 50 mineros quedaron atrapados bajo tierra tras una explosión en una mina de carbón en India, afectando a los trabajadores y sus familias.",
-   "place": "West Bengal, India",
-   "lat": 22.9868,
-   "lon": 87.855,
-   "affected": 50,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Tech",
-   "t": 1797331798000,
-   "cat": "IA",
-   "sev": 3,
-   "title": "Advierten sobre incidente peligroso de IA en las próximas semanas",
-   "summary": "El político Andy Burnham advirtió sobre un inminente incidente peligroso relacionado con la inteligencia artificial tras reunirse con líderes del sector.",
-   "place": "Miami, Estados Unidos",
-   "lat": 25.7617,
-   "lon": -80.1918,
-   "affected": null,
-   "loss": null,
-   "ai": "El suceso se relaciona con la inteligencia artificial al advertir sobre los riesgos inminentes del mal uso o fallos en sistemas avanzados de IA."
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797323678000,
-   "cat": "Transporte",
-   "sev": 3,
-   "title": "Transportador de GNL de Catar impactado en el Estrecho de Ormuz",
-   "summary": "Un barco de transporte de gas natural licuado de Catar fue alcanzado por un objeto no identificado en el Estrecho de Ormuz, sin dejar heridos.",
-   "place": "Estrecho de Ormuz",
-   "lat": 26.5667,
-   "lon": 56.25,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -980,10 +980,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Florida, Estados Unidos",
-    "lat": 27.664827,
-    "lon": -81.515754,
-    "t": 1797436640393
+    "place": "G20 Summit",
+    "lat": -30,
+    "lon": -51,
+    "t": 1797462187100
    }
   },
   {
