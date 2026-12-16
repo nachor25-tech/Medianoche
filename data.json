@@ -1,5 +1,5 @@
 {
- "updated": 1797381419069,
+ "updated": 1797385643083,
  "events": [
   {
    "id": "jX3NvdXJjZT1yc3M",
@@ -14,6 +14,38 @@
    "lat": 52.52,
    "lon": 13.405,
    "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797377396000,
+   "cat": "IA",
+   "sev": 2,
+   "title": "La UE busca prohibir el uso de IA para disciplinar y despedir empleados",
+   "summary": "La Unión Europea propone prohibir el uso de inteligencia artificial para disciplinar o despedir trabajadores, buscando además garantizar el derecho a la desconexión.",
+   "place": "Bruselas, Bélgica",
+   "lat": 50.8503,
+   "lon": 4.3517,
+   "affected": null,
+   "loss": null,
+   "ai": "La normativa se centra específicamente en regular y restringir el uso de sistemas de inteligencia artificial en el ámbito laboral de la UE."
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797372204000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Agente de inmigración de EE. UU. acusado de asesinato en segundo grado",
+   "summary": "Un agente fue acusado de disparar mortalmente a un enfermero que observaba operaciones de inmigración en Estados Unidos.",
+   "place": "Estados Unidos",
+   "lat": 37.0902,
+   "lon": -95.7129,
+   "affected": 1,
    "loss": null,
    "ai": null
   },
@@ -775,7 +807,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797381419069
+    "t": 1797385643083
    }
   },
   {
@@ -792,7 +824,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797381419069
+    "t": 1797385643083
    }
   },
   {
@@ -809,7 +841,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797381419069
+    "t": 1797385643083
    }
   },
   {
@@ -894,7 +926,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797381419069
+    "t": 1797385643083
    }
   },
   {
@@ -923,7 +955,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797381419069
+    "t": 1797385643083
    }
   },
   {
@@ -937,10 +969,10 @@
    },
    "live": null,
    "news": {
-    "place": "Ankara, Turquía",
-    "lat": 39.9334,
-    "lon": 32.8597,
-    "t": 1796070419104
+    "place": "Miami, Estados Unidos",
+    "lat": 25.7617,
+    "lon": -80.1918,
+    "t": 1797385643083
    }
   },
   {
@@ -1026,7 +1058,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797381419069
+    "t": 1797385643083
    }
   },
   {
