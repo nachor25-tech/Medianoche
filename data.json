@@ -1,5 +1,5 @@
 {
- "updated": 1797413765680,
+ "updated": 1797417117816,
  "events": [
   {
    "id": "Y19zb3VyY2U9cnNz",
@@ -909,22 +909,6 @@
    "place": "Redmond, Estados Unidos",
    "lat": 47.674,
    "lon": -122.121,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797242085000,
-   "cat": "Ciber",
-   "sev": 4,
-   "title": "Reino Unido acusa a Rusia de ciberataque al sector energético",
-   "summary": "Londres sancionó a una unidad de inteligencia rusa tras un ciberataque dirigido al sector energético este verano.",
-   "place": "Londres, Reino Unido",
-   "lat": 51.5074,
-   "lon": -0.1278,
    "affected": null,
    "loss": null,
    "ai": null
