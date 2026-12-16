@@ -1,5 +1,5 @@
 {
- "updated": 1797388721373,
+ "updated": 1797391475237,
  "events": [
   {
    "id": "Y19zb3VyY2U9cnNz",
@@ -768,38 +768,6 @@
    "affected": 200,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797217335000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Terremoto en el noroeste de China deja al menos 61 muertos",
-   "summary": "Un sismo de magnitud sacudió la provincia de Gansu y regiones vecinas, provocando el colapso de miles de viviendas y víctimas fatales.",
-   "place": "Gansu, China",
-   "lat": 35.4,
-   "lon": 103.8,
-   "affected": 61,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1797215983000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Terremoto de magnitud 5.8 en el noroeste de China deja 39 muertos",
-   "summary": "Un sismo sacudió la provincia de Gansu, causando decenas de heridos y destrucciones significativas en la región.",
-   "place": "Gansu, China",
-   "lat": 36.0611,
-   "lon": 103.8343,
-   "affected": 39,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -823,7 +791,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797388721373
+    "t": 1797391475237
    }
   },
   {
@@ -840,7 +808,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797385643083
+    "t": 1797391475237
    }
   },
   {
@@ -942,7 +910,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797388721373
+    "t": 1797391475237
    }
   },
   {
