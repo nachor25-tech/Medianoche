@@ -1,6 +1,38 @@
 {
- "updated": 1797385643083,
+ "updated": 1797388721373,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797386962000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataques aéreos rusos en Kiev dejan al menos 12 muertos",
+   "summary": "Bombardeos rusos sobre Kiev mataron al menos a 12 personas y dejaron a varios heridos, incluidos niños.",
+   "place": "Kiev, Ucrania",
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "affected": 21,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797386176000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Separatistas atacan autopista en Pakistán y matan a 10 civiles",
+   "summary": "Un ataque armado de separatistas en la provincia de Balochistan dejó un saldo de 10 civiles muertos.",
+   "place": "Balochistan, Pakistán",
+   "lat": 28.4922,
+   "lon": 65.0958,
+   "affected": 10,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss",
@@ -768,22 +800,6 @@
    "affected": 39,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797214528000,
-   "cat": "Infraestructura",
-   "sev": 3,
-   "title": "Explosión en mina de carbón en India deja dos muertos y mineros atrapados",
-   "summary": "Una explosión en una mina en West Bengal dejó al menos dos muertos y se teme que decenas de mineros estén atrapados.",
-   "place": "West Bengal, India",
-   "lat": 22.9868,
-   "lon": 87.855,
-   "affected": 40,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -807,7 +823,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797385643083
+    "t": 1797388721373
    }
   },
   {
@@ -841,7 +857,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797385643083
+    "t": 1797388721373
    }
   },
   {
@@ -926,7 +942,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797385643083
+    "t": 1797388721373
    }
   },
   {
@@ -955,7 +971,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797385643083
+    "t": 1797388721373
    }
   },
   {
