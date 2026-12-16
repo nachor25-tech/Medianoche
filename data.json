@@ -1,6 +1,22 @@
 {
- "updated": 1797441494477,
+ "updated": 1797444093750,
  "events": [
+  {
+   "id": "Mtc3lyaWEuaHRtbA",
+   "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
+   "source": "NYT",
+   "t": 1797441817000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataque israelí en el sur de Siria mata a pacificadores de la ONU",
+   "summary": "Un ataque con proyectil de artillería del ejército israelí impactó una instalación de la ONU en el sur de Siria, dejando dos pacificadores muertos. El hecho generó conmoción internacional y el gobierno israelí abrió una investigación.",
+   "place": "Siria",
+   "lat": 34.802075,
+   "lon": 38.996815,
+   "affected": 2,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
@@ -941,22 +957,6 @@
    "place": "Londres, Reino Unido",
    "lat": 51.5074,
    "lon": -0.1278,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797273888000,
-   "cat": "Ciber",
-   "sev": 3,
-   "title": "UE impone sanciones a unidad cibernética iraní por ataques",
-   "summary": "Bruselas sancionó a la unidad 'Shahid Kaveh' del Cuerpo de la Guardia Revolucionaria Islámica por ataques informáticos a supermercados que provocaron incendios y desperdicio de alimentos.",
-   "place": "Bruselas, Bélgica",
-   "lat": 50.8503,
-   "lon": 4.3517,
    "affected": null,
    "loss": null,
    "ai": null
