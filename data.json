@@ -1,6 +1,38 @@
 {
- "updated": 1797434091864,
+ "updated": 1797436640393,
  "events": [
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797432796000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataque a puesto de la ONU en Siria deja 2 muertos",
+   "summary": "Fuerzas israelíes dispararon inadvertidamente contra un puesto de la ONU en Siria, causando la muerte de dos personas y heridas a otras.",
+   "place": "Siria",
+   "lat": 34.802075,
+   "lon": 38.996815,
+   "affected": 2,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Tech",
+   "t": 1797432360000,
+   "cat": "IA",
+   "sev": 3,
+   "title": "Demanda contra OpenAI, Anthropic y Google por IA ultrapeligrosa",
+   "summary": "Varios estados de EE. UU. demandaron a empresas de IA para exigir medidas de seguridad y que asuman responsabilidades por los daños de sus modelos.",
+   "place": "Estados Unidos",
+   "lat": 37.09024,
+   "lon": -95.712891,
+   "affected": null,
+   "loss": null,
+   "ai": "La demanda busca frenar sistemas de inteligencia artificial considerados ultrapeligrosos y establecer responsabilidad legal directa para sus desarrolladores."
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
@@ -912,22 +944,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/several-killed-as-five-storey-building-collapses-in-dr-congo?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797262968000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Colapso de edificio de cinco pisos deja varios muertos en RD Congo",
-   "summary": "Más de una decena de personas murieron tras el derrumbe de un edificio residencial de cinco plantas en la ciudad oriental de Bukavu.",
-   "place": "Bukavu, República Democrática del Congo",
-   "lat": -2.5083,
-   "lon": 28.8603,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -941,17 +957,17 @@
     "lon": -77.04
    },
    "live": {
-    "lat": 38.809601,
-    "lon": -76.635429,
-    "t": 1797118130055,
+    "lat": 40.24492,
+    "lon": -76.877985,
+    "t": 1797436640393,
     "status": "vuelo",
     "callsign": ""
    },
    "news": {
     "place": "Florida, Estados Unidos",
-    "lat": 27.6648,
-    "lon": -81.5158,
-    "t": 1797431024585
+    "lat": 27.664827,
+    "lon": -81.515754,
+    "t": 1797436640393
    }
   },
   {
