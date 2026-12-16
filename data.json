@@ -1,6 +1,22 @@
 {
- "updated": 1797406404841,
+ "updated": 1797410201156,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Tech",
+   "t": 1797406960000,
+   "cat": "Ciber",
+   "sev": 4,
+   "title": "Ciberataque masivo mantiene caídos sitios web de Woolworths en Australia",
+   "summary": "Un ataque cibernético afectó las plataformas digitales del gigante minorista Woolworths y otras organizaciones australianas, dejándolas fuera de servicio por semanas.",
+   "place": "Sídney, Australia",
+   "lat": -33.8688,
+   "lon": 151.2093,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
@@ -896,22 +912,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1797234847000,
-   "cat": "Infraestructura",
-   "sev": 3,
-   "title": "IndiGo cancela más de 200 vuelos tras apagón de Microsoft",
-   "summary": "La aerolínea más grande de la India canceló más de 200 vuelos debido a un fallo en los sistemas de Microsoft, aunque las operaciones comenzaron a normalizarse.",
-   "place": "Nueva Delhi, India",
-   "lat": 28.6139,
-   "lon": 77.209,
-   "affected": 200,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -935,7 +935,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797406404841
+    "t": 1797410201156
    }
   },
   {
@@ -952,7 +952,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797406404841
+    "t": 1797410201156
    }
   },
   {
@@ -986,7 +986,7 @@
     "place": "Bruselas, Bélgica",
     "lat": 50.8503,
     "lon": 4.3517,
-    "t": 1797399632419
+    "t": 1797410201156
    }
   },
   {
@@ -1100,7 +1100,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797385643083
+    "t": 1797410201156
    }
   },
   {
