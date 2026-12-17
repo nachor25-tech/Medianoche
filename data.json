@@ -1,6 +1,70 @@
 {
- "updated": 1797474349075,
+ "updated": 1797497110202,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1797495212000,
+   "cat": "Infraestructura",
+   "sev": 4,
+   "title": "Colapso total de la red eléctrica en Nigeria causa apagón nacional",
+   "summary": "Un fallo masivo en la red eléctrica dejó a todo Nigeria sin suministro, evidenciando las graves deficiencias del sector energético del país.",
+   "place": "Abuya, Nigeria",
+   "lat": 9.0765,
+   "lon": 7.3986,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797492563000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Aumentan a 33 los muertos por explosión en mina de carbón en India",
+   "summary": "Una trágica explosión en una mina de carbón en la India dejó 33 fallecidos, mientras los equipos de rescate enfrentan grandes dificultades para buscar sobrevivientes.",
+   "place": "Dhanbad, India",
+   "lat": 23.7957,
+   "lon": 86.4304,
+   "affected": 33,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/massive-fire-engulfs-texas-petrochemical-plant?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797490582000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Incendio masivo en planta petroquímica de Texas",
+   "summary": "Un fuerte incendio desató densas columnas de humo negro sobre una planta petroquímica en Channelview, afectando a los residentes locales.",
+   "place": "Channelview, Estados Unidos",
+   "lat": 29.8329,
+   "lon": -95.1189,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797483679000,
+   "cat": "Finanzas",
+   "sev": 3,
+   "title": "Policía de California recupera 200 millones en chips de Nvidia robados",
+   "summary": "Las autoridades policiales recuperaron chips valorados en millones tras una persecución en autopista e investigan una red de robos.",
+   "place": "California, Estados Unidos",
+   "lat": 36.7783,
+   "lon": -119.4179,
+   "affected": null,
+   "loss": 200000000,
+   "ai": "Los componentes robados son unidades de procesamiento gráfico avanzadas fundamentales para el desarrollo de inteligencia artificial."
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
@@ -896,70 +960,6 @@
    "affected": 1000,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797364709000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Rusia y Ucrania realizan intercambio masivo de prisioneros",
-   "summary": "Rusia y Ucrania liberaron a 1.000 prisioneros de guerra en Bielorrusia con mediación de EE. UU. y Emiratos Árabes Unidos. Afecta a los prisioneros y sus familias.",
-   "place": "Bielorrusia",
-   "lat": 53.7098,
-   "lon": 27.9534,
-   "affected": 1000,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-forces-kill-palestinian-man-during-raid-in-the-occupied-west-bank?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797363226000,
-   "cat": "Geopolítica",
-   "sev": 2,
-   "title": "Fuerzas israelíes matan a palestino durante incursión en Cisjordania",
-   "summary": "Un hombre palestino identificado como Abdulkarim Saqqa murió tras ser golpeado por fuerzas israelíes durante una redada en el campamento de refugiados de Balata, en Nablus.",
-   "place": "Nablus, Cisjordania",
-   "lat": 32.2211,
-   "lon": 35.2544,
-   "affected": 1,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "4Y2hhbmdlLmh0bWw",
-   "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
-   "source": "NYT",
-   "t": 1797359222000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Rusia y Ucrania realizan el mayor intercambio de prisioneros de la guerra",
-   "summary": "Rusia y Ucrania llevaron a cabo el mayor intercambio de prisioneros del conflicto hasta la fecha, con más de 3,000 prisioneros regresando a casa gracias a la mediación de Estados Unidos.",
-   "place": "Belarus",
-   "lat": 53.7098,
-   "lon": 27.9534,
-   "affected": 3000,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Tech",
-   "t": 1797357763000,
-   "cat": "IA",
-   "sev": 3,
-   "title": "Anthropic advierte que ha comenzado la era donde los humanos no pueden seguir el ritmo de la IA",
-   "summary": "El cofundador de Anthropic, Jack Clark, afirmó que la llamada singularidad tecnológica, donde los humanos ya no pueden seguir el ritmo de la IA, ha comenzado.",
-   "place": "San Francisco, Estados Unidos",
-   "lat": 37.7749,
-   "lon": -122.4194,
-   "affected": null,
-   "loss": null,
-   "ai": "El suceso marca el inicio de la singularidad tecnológica, donde las capacidades de la IA superan la velocidad de adaptación humana."
   }
  ],
  "leaders": [
@@ -980,10 +980,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Cumbre del G20",
-    "lat": 30.0444,
-    "lon": 31.2357,
-    "t": 1797471029636
+    "place": "Miami, Estados Unidos",
+    "lat": 25.7617,
+    "lon": -80.1918,
+    "t": 1797497110202
    }
   },
   {
@@ -1131,7 +1131,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797413765680
+    "t": 1797497110202
    }
   },
   {
