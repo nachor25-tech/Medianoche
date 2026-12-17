@@ -1,6 +1,86 @@
 {
- "updated": 1797521993037,
+ "updated": 1797537566209,
  "events": [
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797535329000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Ataque a mezquita en Cisjordania",
+   "summary": "Colonos israelíes intentaron incendiar una mezquita en la aldea de Kour y quemaron un camión cercano. Afecta a la comunidad palestina local.",
+   "place": "Tulkarem, Territorios Palestinos",
+   "lat": 32.3167,
+   "lon": 35.0292,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "sLXN5cmlhLmh0bWw",
+   "url": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
+   "source": "NYT",
+   "t": 1797533824000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataque israelí mata a pacificadores en Siria",
+   "summary": "Un ataque israelí mató a 4 pacificadores de la ONU en Siria, generando reclamos diplomáticos de Nepal. Afecta al personal de la misión internacional.",
+   "place": "Siria",
+   "lat": 34.8021,
+   "lon": 38.9968,
+   "affected": 4,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "bmV6dWVsYS5odG1s",
+   "url": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html",
+   "source": "NYT",
+   "t": 1797528845000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "CPI emite órdenes de captura para funcionarios de Venezuela",
+   "summary": "La Corte Penal Internacional hizo públicas órdenes de arresto contra dos altos funcionarios de seguridad venezolanos acusados de tortura y persecución.",
+   "place": "Caracas, Venezuela",
+   "lat": 10.4806,
+   "lon": -66.9036,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797525788000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Deslizamiento de tierra mortal en los Andes de Perú",
+   "summary": "Fuertes lluvias vinculadas a El Niño provocaron un deslizamiento que dejó al menos 13 muertos y desplazados en Perú.",
+   "place": "Perú",
+   "lat": -9.19,
+   "lon": -75.0152,
+   "affected": 194,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797521449000,
+   "cat": "Ciber",
+   "sev": 3,
+   "title": "Escándalo por contrabando de chips de Nvidia",
+   "summary": "Se anticipan imputaciones inminentes contra Alice Huang y Kang Wei por el contrabando masivo de chips de inteligencia artificial hacia China.",
+   "place": "Estados Unidos",
+   "lat": 37.0902,
+   "lon": -95.7129,
+   "affected": null,
+   "loss": null,
+   "ai": "El caso involucra el contrabando ilegal de chips de Nvidia utilizados para el desarrollo de inteligencia artificial."
+  },
   {
    "id": "luc2hhc2EuaHRtbA",
    "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
@@ -880,86 +960,6 @@
    "affected": 29,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797394897000,
-   "cat": "Ciber",
-   "sev": 3,
-   "title": "Empresas tecnológicas desarticulan campaña de reclutamiento para Rusia",
-   "summary": "Anthropic, OpenAI y Meta informaron que una red utilizó sus servicios para reclutar extranjeros para el ejército ruso.",
-   "place": "San Francisco, Estados Unidos",
-   "lat": 37.7749,
-   "lon": -122.4194,
-   "affected": null,
-   "loss": null,
-   "ai": "La inteligencia artificial fue utilizada por una red para coordinar el reclutamiento de combatientes extranjeros."
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/16/us-soldier-charged-over-polymarket-bets-on-maduro-raid-denies-wrongdoing?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797392914000,
-   "cat": "Finanzas",
-   "sev": 2,
-   "title": "Soldado de EE. UU. acusado por apuestas en Polymarket sobre redada en Venezuela",
-   "summary": "Un sospechoso vinculado al secuestro del líder venezolano es acusado de usar información privilegiada para ganar 400.000 dólares.",
-   "place": "Washington D. C., Estados Unidos",
-   "lat": 38.8951,
-   "lon": -77.0364,
-   "affected": 1,
-   "loss": 400000,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797386962000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataques aéreos rusos en Kiev dejan al menos 12 muertos",
-   "summary": "Bombardeos rusos sobre Kiev mataron al menos a 12 personas y dejaron a varios heridos, incluidos niños.",
-   "place": "Kiev, Ucrania",
-   "lat": 50.4501,
-   "lon": 30.5234,
-   "affected": 21,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797386176000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Separatistas atacan autopista en Pakistán y matan a 10 civiles",
-   "summary": "Un ataque armado de separatistas en la provincia de Balochistan dejó un saldo de 10 civiles muertos.",
-   "place": "Balochistan, Pakistán",
-   "lat": 28.4922,
-   "lon": 65.0958,
-   "affected": 10,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797379353000,
-   "cat": "Geopolítica",
-   "sev": 2,
-   "title": "Choques en Berlín por desalojos",
-   "summary": "La policía alemana se enfrentó a cientos de manifestantes en Berlín tras un desalojo ordenado por un tribunal, afectando a los residentes y manifestantes locales.",
-   "place": "Berlín, Alemania",
-   "lat": 52.52,
-   "lon": 13.405,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -983,7 +983,7 @@
     "place": "Mar-a-Lago, Estados Unidos",
     "lat": 26.6762,
     "lon": -80.0382,
-    "t": 1797521993037
+    "t": 1797537566209
    }
   },
   {
@@ -1131,7 +1131,7 @@
     "place": "Miami, Estados Unidos",
     "lat": 25.7617,
     "lon": -80.1918,
-    "t": 1797497110202
+    "t": 1797537566209
    }
   },
   {
