@@ -1,6 +1,38 @@
 {
- "updated": 1797537566209,
+ "updated": 1797550291893,
  "events": [
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797543978000,
+   "cat": "Ciber",
+   "sev": 3,
+   "title": "Newsweek demanda a OpenAI por violaciones de derechos de autor",
+   "summary": "Newsweek se suma a una ola de demandas de editores contra OpenAI por el uso no autorizado de contenidos para entrenar sus modelos de IA. Afecta a la industria editorial y tecnológica.",
+   "place": "Nueva York, Estados Unidos",
+   "lat": 40.7128,
+   "lon": -74.006,
+   "affected": null,
+   "loss": null,
+   "ai": "La demanda alega infracciones de derechos de autor en el entrenamiento de modelos de inteligencia artificial de OpenAI."
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797536649000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Irán ataca el mayor número de petroleros en un solo día",
+   "summary": "Seis de los ocho petroleros atacados en el Golfo transportaban petróleo crudo, marcando una escalada récord en un solo día desde el inicio del conflicto. Afecta al transporte marítimo y al mercado energético global.",
+   "place": "Golfo Pérsico",
+   "lat": 26.5667,
+   "lon": 53.3333,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Nfc291cmNlPXJzcw",
    "url": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
@@ -30,6 +62,22 @@
    "lat": 34.8021,
    "lon": 38.9968,
    "affected": 4,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797531435000,
+   "cat": "Infraestructura",
+   "sev": 3,
+   "title": "Subvención de Catar busca aliviar la crisis de combustible en Gaza",
+   "summary": "Catar financiará 2,7 millones de litros de combustible para Gaza para mitigar la grave escasez de energía que afecta la atención médica. Afecta a la población civil y servicios de salud de Gaza.",
+   "place": "Gaza, Palestina",
+   "lat": 31.5,
+   "lon": 34.4667,
+   "affected": null,
    "loss": null,
    "ai": null
   },
@@ -912,54 +960,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797396845000,
-   "cat": "Finanzas",
-   "sev": 3,
-   "title": "Incautan 3,4 toneladas de cocaína en un semisumergible en el Pacífico",
-   "summary": "La marina de Colombia, con apoyo de fuerzas estadounidenses, confiscó 3,4 toneladas de droga ocultas en una embarcación en el Océano Pacífico.",
-   "place": "Océano Pacífico, Colombia",
-   "lat": 4.5709,
-   "lon": -74.2973,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797396541000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Tres soldados salvadoreños muertos en Haití durante ofensiva contra pandillas",
-   "summary": "La ONU expresó su preocupación por las muertes durante una operación en Carrefour, al oeste de Puerto Príncipe, afectando la seguridad local.",
-   "place": "Puerto Príncipe, Haití",
-   "lat": 18.5944,
-   "lon": -72.3074,
-   "affected": 3,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NoYXJnZXMuaHRtbA",
-   "url": "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html",
-   "source": "NYT",
-   "t": 1797396241000,
-   "cat": "Infraestructura",
-   "sev": 4,
-   "title": "Cargos de homicidio imprudente por tragedia en mina de carbón en Nueva Zelanda",
-   "summary": "Un sospechoso arrestado en el extranjero será extraditado por la muerte de 29 mineros en uno de los peores desastres del país.",
-   "place": "Greymouth, Nueva Zelanda",
-   "lat": -42.4503,
-   "lon": 171.2107,
-   "affected": 29,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -983,7 +983,7 @@
     "place": "Mar-a-Lago, Estados Unidos",
     "lat": 26.6762,
     "lon": -80.0382,
-    "t": 1797537566209
+    "t": 1797550291893
    }
   },
   {
