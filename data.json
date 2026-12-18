@@ -1,5 +1,5 @@
 {
- "updated": 1797585314624,
+ "updated": 1797609061299,
  "events": [
   {
    "id": "NhbXBhaWduPXJzcw",
@@ -896,70 +896,6 @@
    "affected": null,
    "loss": null,
    "ai": "La demanda busca frenar temporalmente el desarrollo de sistemas de inteligencia artificial por parte de empresas líderes hasta que se implementen regulaciones estrictas."
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797435772000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Ataque militar israelí alcanza por error instalación de la ONU en Siria",
-   "summary": "El ejército israelí disparó un proyectil de artillería que impactó de forma involuntaria en una instalación de la ONU en el sur de Siria.",
-   "place": "Sur de Siria",
-   "lat": 33.5138,
-   "lon": 36.2765,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797432796000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataque a puesto de la ONU en Siria deja 2 muertos",
-   "summary": "Fuerzas israelíes dispararon inadvertidamente contra un puesto de la ONU en Siria, causando la muerte de dos personas y heridas a otras.",
-   "place": "Siria",
-   "lat": 34.802075,
-   "lon": 38.996815,
-   "affected": 2,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Tech",
-   "t": 1797432360000,
-   "cat": "IA",
-   "sev": 3,
-   "title": "Demanda contra OpenAI, Anthropic y Google por IA ultrapeligrosa",
-   "summary": "Varios estados de EE. UU. demandaron a empresas de IA para exigir medidas de seguridad y que asuman responsabilidades por los daños de sus modelos.",
-   "place": "Estados Unidos",
-   "lat": 37.09024,
-   "lon": -95.712891,
-   "affected": null,
-   "loss": null,
-   "ai": "La demanda busca frenar sistemas de inteligencia artificial considerados ultrapeligrosos y establecer responsabilidad legal directa para sus desarrolladores."
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797431159000,
-   "cat": "Infraestructura",
-   "sev": 3,
-   "title": "Hutíes cavan trincheras alrededor de Bab al-Mandeb",
-   "summary": "Imágenes satelitales muestran nuevas fortificaciones de los hutíes en el suroeste de Yemen para dominar una ruta marítima clave.",
-   "place": "Bab al-Mandeb, Yemen",
-   "lat": 12.5833,
-   "lon": 43.3333,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
