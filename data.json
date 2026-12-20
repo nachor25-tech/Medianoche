@@ -1,6 +1,22 @@
 {
- "updated": 1797788821982,
+ "updated": 1797801149412,
  "events": [
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797790195000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Suspenden mina de cobre en Chile tras derrame tóxico",
+   "summary": "Chile ordenó suspender las operaciones de la mina Los Bronces, de Anglo American, tras contaminar el río Mapocho con un derrame tóxico.",
+   "place": "Santiago, Chile",
+   "lat": -33.4489,
+   "lon": -70.6693,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "LXJ1c3NpYS5odG1s",
    "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
@@ -13,6 +29,22 @@
    "place": "Crimea, Ucrania",
    "lat": 45.2,
    "lon": 36.5,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1797781830000,
+   "cat": "Infraestructura",
+   "sev": 4,
+   "title": "Nuevos ataques ucranianos dañan el puente de Crimea",
+   "summary": "Nuevos ataques ucranianos impactaron el puente de Crimea y obligaron a suspender el tráfico ferroviario mientras se inspecciona la estructura.",
+   "place": "Crimea, Ucrania",
+   "lat": 45.2863,
+   "lon": 36.5108,
    "affected": null,
    "loss": null,
    "ai": null
@@ -494,22 +526,6 @@
    "lat": 55.864,
    "lon": -4.251,
    "affected": 3,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797623262000,
-   "cat": "Infraestructura",
-   "sev": 4,
-   "title": "Aumentan a 16 los muertos por explosiones en fábrica de armas en Serbia",
-   "summary": "Explosiones en una fábrica de armas en Serbia dejan 16 muertos, mientras expertos evalúan si los residentes evacuados pueden regresar.",
-   "place": "Serbia",
-   "lat": 44.0165,
-   "lon": 21.0059,
-   "affected": 16,
    "loss": null,
    "ai": null
   }
