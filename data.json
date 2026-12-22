@@ -1,5 +1,5 @@
 {
- "updated": 1797892950655,
+ "updated": 1797910391489,
  "events": [
   {
    "id": "jX3NvdXJjZT1yc3M",
@@ -302,38 +302,6 @@
    "lat": 15,
    "lon": -75,
    "affected": 4,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797737529000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Sismo de magnitud 5.7 sacude el este de Turquía",
-   "summary": "Un terremoto de magnitud 5.7 golpeó la provincia de Van en Turquía, generando daños y alarma en la población local.",
-   "place": "Provincia de Van, Turquía",
-   "lat": 38.4975,
-   "lon": 43.3832,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797724106000,
-   "cat": "Infraestructura",
-   "sev": 3,
-   "title": "Nuevo apagón general en la red eléctrica nacional de Nigeria",
-   "summary": "Un colapso en la red eléctrica nacional dejó sin servicio a Nigeria, afectando a la población y la economía del país.",
-   "place": "Abuya, Nigeria",
-   "lat": 9.0765,
-   "lon": 7.3986,
-   "affected": null,
    "loss": null,
    "ai": null
   }
