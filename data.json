@@ -1,6 +1,54 @@
 {
- "updated": 1797961979859,
+ "updated": 1797979740938,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797977172000,
+   "cat": "Geopolítica",
+   "sev": 2,
+   "title": "Brote de sarampión en Suiza afecta a decenas",
+   "summary": "Más de 70 personas están en cuarentena en una ciudad fronteriza suiza tras un brote de sarampión que afecta a la región.",
+   "place": "Basilea, Suiza",
+   "lat": 47.5596,
+   "lon": 7.5886,
+   "affected": 70,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1797969471000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Deslizamiento de tierra mortal en Perú",
+   "summary": "Un deslizamiento de tierra en Perú barrió vehículos hacia un río, dejando al menos 23 muertos tras intensas lluvias.",
+   "place": "Perú",
+   "lat": -9.19,
+   "lon": -75.0152,
+   "affected": 23,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "LWRyb25lcy5odG1s",
+   "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+   "source": "NYT",
+   "t": 1797967684000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Explosiones en planta de armas en Serbia",
+   "summary": "Drones provocaron explosiones en una planta de armas serbia cerca de Belgrado, matando al menos a 20 personas y afectando a más de 1.700.",
+   "place": "Belgrado, Serbia",
+   "lat": 44.7866,
+   "lon": 20.4489,
+   "affected": 1720,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
@@ -240,70 +288,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797805738000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Sube a 50 la cifra de muertos por explosión en mina de carbón en India",
-   "summary": "La cifra de muertos por una explosión en una mina de carbón en Bengala Occidental aumentó a 50 mientras concluyen las tareas de rescate.",
-   "place": "Bengala Occidental, India",
-   "lat": 23.2986,
-   "lon": 87.855,
-   "affected": 50,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "pib2xsYWguaHRtbA",
-   "url": "https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html",
-   "source": "NYT",
-   "t": 1797798145000,
-   "cat": "Desastre",
-   "sev": 5,
-   "title": "Virus mortal de Ébola llega a una megaciudad en el Congo",
-   "summary": "La violencia de milicias y la huida de médicos paralizaron la respuesta al Ébola, que ahora alcanzó una ruta comercial hacia la capital.",
-   "place": "Kinsasa, República Democrática del Congo",
-   "lat": -4.4419,
-   "lon": 15.2663,
-   "affected": 17000000,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797795177000,
-   "cat": "Geopolítica",
-   "sev": 3,
-   "title": "Tiroteo en Beirut deja un muerto tras mitin de Hezbolá",
-   "summary": "Se desató un tiroteo en Beirut tras una manifestación de partidarios de Hezbolá, dejando una persona muerta y varios heridos.",
-   "place": "Beirut, Líbano",
-   "lat": 33.8938,
-   "lon": 35.5018,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797790195000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Suspenden mina de cobre en Chile tras derrame tóxico",
-   "summary": "Chile ordenó suspender las operaciones de la mina Los Bronces, de Anglo American, tras contaminar el río Mapocho con un derrame tóxico.",
-   "place": "Santiago, Chile",
-   "lat": -33.4489,
-   "lon": -70.6693,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -324,10 +308,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Palm Beach, EE. UU.",
-    "lat": 26.7056,
-    "lon": -80.0364,
-    "t": 1797961979859
+    "place": "Mar-a-Lago, Florida, Estados Unidos",
+    "lat": 26.6762,
+    "lon": -80.0396,
+    "t": 1797979740938
    }
   },
   {
