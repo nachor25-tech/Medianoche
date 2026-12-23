@@ -1,6 +1,38 @@
 {
- "updated": 1797995368650,
+ "updated": 1798020130230,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1798009553000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataques aéreos de Pakistán en Afganistán dejan 19 muertos",
+   "summary": "Fuerzas militares de Pakistán bombardearon dos sitios en la provincia de Paktika, matando a 19 miembros de grupos armados.",
+   "place": "Paktika, Afganistán",
+   "lat": 32.85,
+   "lon": 68.85,
+   "affected": 19,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1798002898000,
+   "cat": "Ciber",
+   "sev": 3,
+   "title": "Alemania arresta a dos letones por presunto complot incendiario",
+   "summary": "La policía alemana detuvo a dos hombres acusados de planear un ataque con bombas molotov contra una empresa de componentes para drones.",
+   "place": "Alemania",
+   "lat": 51.1657,
+   "lon": 10.4515,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Nfc291cmNlPXJzcw",
    "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
@@ -254,38 +286,6 @@
    "lat": 7.567,
    "lon": 31.579,
    "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797830453000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Inundaciones en Ecuador por El Niño dejan 19 muertos",
-   "summary": "Las fuertes lluvias en San Vicente provocaron inundaciones que sepultaron viviendas y dejaron 19 muertos y un desaparecido.",
-   "place": "San Vicente, Ecuador",
-   "lat": -0.5833,
-   "lon": -80.4167,
-   "affected": 19,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797828423000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Científico iraní asesinado cerca de Teherán",
-   "summary": "Dos personas murieron en un aparente asesinato selectivo a las afueras de Teherán, y funcionarios iraníes investigan la posible implicación de Israel.",
-   "place": "Teherán, Irán",
-   "lat": 35.6892,
-   "lon": 51.389,
-   "affected": 2,
    "loss": null,
    "ai": null
   }
