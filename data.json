@@ -1,6 +1,38 @@
 {
- "updated": 1798020130230,
+ "updated": 1798046338493,
  "events": [
+  {
+   "id": "hc2VmaXJlLmh0bWw",
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+   "source": "NYT",
+   "t": 1798044180000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataques rusos en Ucrania dejan muertos y sin luz a Kiev",
+   "summary": "Fuerzas rusas bombardearon Kiev y otras ciudades ucranianas antes de una tregua navideña, causando muertos y apagones en la capital.",
+   "place": "Kiev, Ucrania",
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "MtdmlydXMuaHRtbA",
+   "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
+   "source": "NYT",
+   "t": 1798038619000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Brote de MERS en China deja un muerto y casos confirmados",
+   "summary": "Autoridades investigan la aparición de tres casos de MERS en el noroeste de China, los cuales dejaron un fallecido y dos enfermos.",
+   "place": "China",
+   "lat": 35.8617,
+   "lon": 104.1954,
+   "affected": 3,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
@@ -308,10 +340,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Mar-a-Lago, Estados Unidos",
-    "lat": 26.6762,
-    "lon": -80.0396,
-    "t": 1797995368650
+    "place": "Washington D. C., Estados Unidos",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "t": 1798046338493
    }
   },
   {
