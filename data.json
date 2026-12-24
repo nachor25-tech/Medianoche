@@ -1,6 +1,38 @@
 {
- "updated": 1798063399925,
+ "updated": 1798079974838,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1798070400000,
+   "cat": "Infraestructura",
+   "sev": 4,
+   "title": "Ataques con drones y minas marinas en el Golfo Pérsico",
+   "summary": "Drones hutíes atacaron Riad mientras cuatro petroleros resultaron afectados por minas marinas en el estrecho de Ormuz, generando tensión energética regional.",
+   "place": "Estrecho de Ormuz",
+   "lat": 26.5667,
+   "lon": 56.25,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1798065174000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Cierre de mina de cobre en Chile por crisis ambiental",
+   "summary": "Anglo American suspendió las operaciones de una gran mina de cobre en Chile debido a una grave contaminación ambiental que derivó en acciones legales.",
+   "place": "Santiago, Chile",
+   "lat": -33.4489,
+   "lon": -70.6693,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
@@ -436,10 +468,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Washington D. C., Estados Unidos",
-    "lat": 38.9072,
-    "lon": -77.0369,
-    "t": 1798046338493
+    "place": "Washington D.C., Estados Unidos",
+    "lat": 38.8951,
+    "lon": -77.0364,
+    "t": 1798079974838
    }
   },
   {
