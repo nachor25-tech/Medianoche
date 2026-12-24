@@ -1,5 +1,5 @@
 {
- "updated": 1798079974838,
+ "updated": 1798104373747,
  "events": [
   {
    "id": "Y19zb3VyY2U9cnNz",
@@ -413,38 +413,6 @@
    "place": "Seattle, Estados Unidos",
    "lat": 47.6062,
    "lon": -122.3321,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797926159000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Confirmados casos de MERS en China",
-   "summary": "Tres personas contrajeron el virus MERS en Urumqi, aunque la agencia de salud de la ONU desaconsejó aplicar restricciones de viaje.",
-   "place": "Urumqi, China",
-   "lat": 43.8256,
-   "lon": 87.6169,
-   "affected": 3,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797925400000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Expertos advierten hambruna inminente en Sudán del Sur",
-   "summary": "El Comité de Revisión de Hambruna prevé condiciones de hambre extrema en tres condados controlados por la oposición en el estado de Jonglei.",
-   "place": "Jonglei, Sudán del Sur",
-   "lat": 7.567,
-   "lon": 31.579,
    "affected": null,
    "loss": null,
    "ai": null
