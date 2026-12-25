@@ -1,6 +1,38 @@
 {
- "updated": 1798188120501,
+ "updated": 1798214398367,
  "events": [
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1798211400000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Finlandia derriba misil de crucero ruso armado",
+   "summary": "Finlandia derribó un misil de crucero ruso armado y convocó al embajador de Rusia, mientras investiga el incidente fronterizo.",
+   "place": "Helsinki, Finlandia",
+   "lat": 60.1699,
+   "lon": 24.9384,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1798205186000,
+   "cat": "Infraestructura",
+   "sev": 3,
+   "title": "Tormentas en EE. UU. dejan más de 200.000 hogares sin luz",
+   "summary": "Severas tormentas invernales y vientos en la costa este de EE. UU. provocaron cortes de energía a más de 200.000 clientes y cancelaciones de vuelos en plena Navidad.",
+   "place": "Costa Este, Estados Unidos",
+   "lat": 38.9072,
+   "lon": -77.0369,
+   "affected": 239000,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Nfc291cmNlPXJzcw",
    "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
@@ -254,22 +286,6 @@
    "lat": 50.4501,
    "lon": 30.5234,
    "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "MtdmlydXMuaHRtbA",
-   "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
-   "source": "NYT",
-   "t": 1798038619000,
-   "cat": "Desastre",
-   "sev": 3,
-   "title": "Brote de MERS en China deja un muerto y casos confirmados",
-   "summary": "Autoridades investigan la aparición de tres casos de MERS en el noroeste de China, los cuales dejaron un fallecido y dos enfermos.",
-   "place": "China",
-   "lat": 35.8617,
-   "lon": 104.1954,
-   "affected": 3,
    "loss": null,
    "ai": null
   }
