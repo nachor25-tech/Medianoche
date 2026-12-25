@@ -1,6 +1,38 @@
 {
- "updated": 1798148347552,
+ "updated": 1798163545329,
  "events": [
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1798155420000,
+   "cat": "Ciber",
+   "sev": 3,
+   "title": "Francia acusa a Irán por ciberataques a refrigeradores",
+   "summary": "El presidente francés insta a Teherán a cesar acciones hostiles tras atribuir a la Guardia Revolucionaria ciberataques contra sistemas de refrigeración.",
+   "place": "París, Francia",
+   "lat": 48.8566,
+   "lon": 2.3522,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1798143899000,
+   "cat": "Infraestructura",
+   "sev": 3,
+   "title": "Tormenta deja sin energía a más de 250.000 hogares en EE.UU.",
+   "summary": "Una tormenta invernal masiva golpea la red eléctrica estadounidense, afectando a más de 250.000 hogares y paralizando viajes.",
+   "place": "Estados Unidos",
+   "lat": 37.0902,
+   "lon": -95.7129,
+   "affected": 250000,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
@@ -288,54 +320,6 @@
    "affected": null,
    "loss": null,
    "ai": "Los investigadores encontraron que los agentes de IA tenían oportunidades para sortear la supervisión humana."
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797985105000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataques rusos con misiles en Kiev y Zaporiyia",
-   "summary": "Un ataque con misiles balísticos en Kiev dejó un muerto y hirió a seis personas en Zaporiyia, en medio de una escalada previa al alto el fuego.",
-   "place": "Kiev, Ucrania",
-   "lat": 50.4501,
-   "lon": 30.5234,
-   "affected": 7,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797977826000,
-   "cat": "Infraestructura",
-   "sev": 3,
-   "title": "Grúa colapsa sobre edificio en Estambul",
-   "summary": "Una grúa de construcción se derrumbó sobre un edificio residencial de seis pisos en el distrito de Silivri en Estambul, Turquía.",
-   "place": "Estambul, Turquía",
-   "lat": 41.0082,
-   "lon": 28.9784,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1797977172000,
-   "cat": "Geopolítica",
-   "sev": 2,
-   "title": "Brote de sarampión en Suiza afecta a decenas",
-   "summary": "Más de 70 personas están en cuarentena en una ciudad fronteriza suiza tras un brote de sarampión que afecta a la región.",
-   "place": "Basilea, Suiza",
-   "lat": 47.5596,
-   "lon": 7.5886,
-   "affected": 70,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -356,10 +340,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Washington D.C., Estados Unidos",
+    "place": "Estados Unidos",
     "lat": 38.8951,
     "lon": -77.0364,
-    "t": 1798079974838
+    "t": 1798163545329
    }
   },
   {
@@ -461,7 +445,7 @@
     "place": "París, Francia",
     "lat": 48.8566,
     "lon": 2.3522,
-    "t": 1797372276062
+    "t": 1798163545329
    }
   },
   {
@@ -504,10 +488,10 @@
    },
    "live": null,
    "news": {
-    "place": "Kryvyi Rih, Ucrania",
-    "lat": 47.9105,
-    "lon": 33.3918,
-    "t": 1797936599565
+    "place": "Ucrania",
+    "lat": 50.4501,
+    "lon": 30.5234,
+    "t": 1798163545329
    }
   },
   {
