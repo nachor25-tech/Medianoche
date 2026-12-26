@@ -1,6 +1,70 @@
 {
- "updated": 1798248597877,
+ "updated": 1798271192039,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1798270235000,
+   "cat": "Infraestructura",
+   "sev": 4,
+   "title": "Incendio en hogar de ancianos deja 14 muertos en Brasil",
+   "summary": "Un incendio en un asilo en el estado de Santa Catarina dejó al menos 14 personas mayores muertas y varios heridos.",
+   "place": "Santa Catarina, Brasil",
+   "lat": -27.2423,
+   "lon": -50.2189,
+   "affected": 14,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1798265634000,
+   "cat": "Desastre",
+   "sev": 4,
+   "title": "Aludes y lluvias dejan 17 muertos en Ecuador",
+   "summary": "Inundaciones y deslizamientos de tierra provocados por el fenómeno de El Niño causaron la muerte de al menos 17 personas en el norte de Ecuador.",
+   "place": "Esmeraldas, Ecuador",
+   "lat": 0.9591,
+   "lon": -79.6536,
+   "affected": 17,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1798258741000,
+   "cat": "Desastre",
+   "sev": 3,
+   "title": "Incendio forestal destruye 16 hogares en Nueva Zelanda",
+   "summary": "Un incendio forestal arrasó 16 viviendas y obligó a evacuar a más de 600 personas en el día de Navidad.",
+   "place": "Nueva Zelanda",
+   "lat": -40.9006,
+   "lon": 174.886,
+   "affected": 600,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1798255591000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Ataque con misiles ruso golpea Kiev tras tregua",
+   "summary": "Kiev sufrió un nuevo ataque con misiles minutos después de que finalizara la tregua navideña de 48 horas.",
+   "place": "Kiev, Ucrania",
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "affected": 14,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
@@ -439,10 +503,10 @@
    },
    "live": null,
    "news": {
-    "place": "Pekín, China",
-    "lat": 39.9042,
-    "lon": 116.4074,
-    "t": 1796203807055
+    "place": "Corea del Norte",
+    "lat": 40.3399,
+    "lon": 127.5101,
+    "t": 1798271192039
    }
   },
   {
