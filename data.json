@@ -1,6 +1,22 @@
 {
- "updated": 1798233324226,
+ "updated": 1798248597877,
  "events": [
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1798248447000,
+   "cat": "Infraestructura",
+   "sev": 4,
+   "title": "Ataque con misiles rusos golpea infraestructura en Kiev",
+   "summary": "Un ataque con misiles balísticos impactó contra una instalación de infraestructura en Kiev tras finalizar el alto el fuego navideño. Afecta a los residentes de la ciudad.",
+   "place": "Kiev, Ucrania",
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "jX3NvdXJjZT1yc3M",
    "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
@@ -190,54 +206,6 @@
    "lat": -33.9249,
    "lon": 18.4241,
    "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1798070400000,
-   "cat": "Infraestructura",
-   "sev": 4,
-   "title": "Ataques con drones y minas marinas en el Golfo Pérsico",
-   "summary": "Drones hutíes atacaron Riad mientras cuatro petroleros resultaron afectados por minas marinas en el estrecho de Ormuz, generando tensión energética regional.",
-   "place": "Estrecho de Ormuz",
-   "lat": 26.5667,
-   "lon": 56.25,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1798065174000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Cierre de mina de cobre en Chile por crisis ambiental",
-   "summary": "Anglo American suspendió las operaciones de una gran mina de cobre en Chile debido a una grave contaminación ambiental que derivó en acciones legales.",
-   "place": "Santiago, Chile",
-   "lat": -33.4489,
-   "lon": -70.6693,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1798061521000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Inundaciones en Sudamérica dejan mineros atrapados y desplazados",
-   "summary": "Lluvias torrenciales por El Niño inundan la región, dejando 34 mineros bolivianos atrapados y miles de desplazados en Paraguay y Perú.",
-   "place": "La Paz, Bolivia",
-   "lat": -16.5,
-   "lon": -68.15,
-   "affected": 34,
    "loss": null,
    "ai": null
   }
