@@ -1,5 +1,5 @@
 {
- "updated": 1798325279743,
+ "updated": 1798337936700,
  "events": [
   {
    "id": "NpdGllcy1leGFtcw",
@@ -77,6 +77,22 @@
    "place": "Beirut, Líbano",
    "lat": 33.8938,
    "lon": 35.5018,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1798320348000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Polonia y Finlandia denuncian violaciones de espacio aéreo por Rusia",
+   "summary": "Nuevas incursiones de aeronaves rusas generan preocupación sobre la expansión del conflicto de Ucrania hacia países de la OTAN.",
+   "place": "Varsovia, Polonia",
+   "lat": 52.2297,
+   "lon": 21.0122,
    "affected": null,
    "loss": null,
    "ai": null
@@ -430,22 +446,6 @@
    "lat": 38.9072,
    "lon": -77.0369,
    "affected": 239000,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1798155420000,
-   "cat": "Ciber",
-   "sev": 3,
-   "title": "Francia acusa a Irán por ciberataques a refrigeradores",
-   "summary": "El presidente francés insta a Teherán a cesar acciones hostiles tras atribuir a la Guardia Revolucionaria ciberataques contra sistemas de refrigeración.",
-   "place": "París, Francia",
-   "lat": 48.8566,
-   "lon": 2.3522,
-   "affected": null,
    "loss": null,
    "ai": null
   }
