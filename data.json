@@ -1,6 +1,86 @@
 {
- "updated": 1798655248204,
+ "updated": 1798674946815,
  "events": [
+  {
+   "id": "yYXR0YWNrLmh0bWw",
+   "url": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
+   "source": "NYT",
+   "t": 1798669883000,
+   "cat": "Ciber",
+   "sev": 3,
+   "title": "Ciberataque afecta servicios de identidad y pasaportes en Ecuador",
+   "summary": "Un ataque cibernético detuvo los servicios de identificación y pasaportes en Ecuador, generando alarma entre los legisladores ante el aumento de hackeos impulsados por inteligencia artificial.",
+   "place": "Quito, Ecuador",
+   "lat": -0.1807,
+   "lon": -78.4678,
+   "affected": null,
+   "loss": null,
+   "ai": "El incidente ocurre en medio de una creciente preocupación por el aumento de hackeos impulsados por inteligencia artificial."
+  },
+  {
+   "id": "NlLWZpcmUuaHRtbA",
+   "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+   "source": "NYT",
+   "t": 1798664829000,
+   "cat": "Infraestructura",
+   "sev": 4,
+   "title": "Misiles rusos golpean Kiev y otras ciudades ucranianas causando apagones",
+   "summary": "Ataques con misiles rusos afectaron al menos nueve regiones de Ucrania, provocando importantes cortes de energía y dejando sin calefacción y electricidad a la población.",
+   "place": "Kiev, Ucrania",
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1798663300000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Tres soldados colombianos mueren en ataques con drones",
+   "summary": "Tres miembros del ejército colombiano murieron en ataques con drones atribuidos a grupos armados ilegales, en medio de tensiones regionales.",
+   "place": "Bogotá, Colombia",
+   "lat": 4.711,
+   "lon": -74.0721,
+   "affected": 3,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1798663236000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Ataque aéreo israelí en Trípoli, Líbano",
+   "summary": "Las fuerzas israelíes bombardearon Trípoli en el norte de Líbano en un ataque dirigido contra un presunto cargamento de armas para Hezbolá.",
+   "place": "Trípoli, Líbano",
+   "lat": 34.4332,
+   "lon": 35.8497,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y2hhcmdlcy5odG1s",
+   "url": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
+   "source": "NYT",
+   "t": 1798661108000,
+   "cat": "Transporte",
+   "sev": 4,
+   "title": "Copiloto de FlyDubai enfrenta cargos por intento de atentado en vuelo a Tel Aviv",
+   "summary": "El copiloto de un vuelo de FlyDubai que se dirigía a Tel Aviv intentó secuestrar y atacar al capitán de la aeronave inspirado por Al Qaeda.",
+   "place": "Dubái, Emiratos Árabes Unidos",
+   "lat": 25.2048,
+   "lon": 55.2708,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
@@ -263,7 +343,7 @@
     "place": "Washington D.C., Estados Unidos",
     "lat": 38.8951,
     "lon": -77.0364,
-    "t": 1798628831384
+    "t": 1798674946815
    }
   },
   {
@@ -294,10 +374,10 @@
    },
    "live": null,
    "news": {
-    "place": "Miami, Estados Unidos",
-    "lat": 25.7617,
-    "lon": -80.1918,
-    "t": 1797399632419
+    "place": "Moscú, Rusia",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "t": 1798674946815
    }
   },
   {
