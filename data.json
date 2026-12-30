@@ -1,6 +1,86 @@
 {
- "updated": 1798584693138,
+ "updated": 1798600637694,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1798599957000,
+   "cat": "Ciber",
+   "sev": 4,
+   "title": "Roban código fuente de IA de Google en hackeo navideño",
+   "summary": "Piratas informáticos robaron código avanzado de inteligencia artificial de Google durante Navidad. La brecha de seguridad se suma a una ola de ciberataques vinculados al auge de nuevos sistemas de IA.",
+   "place": "Mountain View, Estados Unidos",
+   "lat": 37.422,
+   "lon": -122.084,
+   "affected": null,
+   "loss": null,
+   "ai": "El ataque cibernético involucró el robo de código fuente de inteligencia artificial altamente avanzada de Google."
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1798597836000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Los hutíes de Yemen reivindican ataques contra instalaciones energéticas saudíes",
+   "summary": "Los rebeldes hutíes de Yemen lanzaron ataques contra sitios energéticos en Arabia Saudita, mientras la coalición liderada por los saudíes respondió bombardeando talleres de misiles y drones.",
+   "place": "Riad, Arabia Saudita",
+   "lat": 24.7136,
+   "lon": 46.6753,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1798588714000,
+   "cat": "Infraestructura",
+   "sev": 3,
+   "title": "Astronautas completan caminata espacial para reparar la EEI",
+   "summary": "Astronautas de la NASA y la CSA completaron una caminata espacial de seis horas para reparar con éxito una bomba de refrigeración defectuosa en la Estación Espacial Internacional.",
+   "place": "Órbita terrestre baja, Espacio",
+   "lat": 0,
+   "lon": 0,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1798587723000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Irán advierte a Seúl por expansión naval cerca del Estrecho de Hormuz",
+   "summary": "Irán emitió una advertencia a Corea del Sur después de que su parlamento votara para extender el mandato de su unidad naval en aguas del sur de Omán para proteger el tránsito de buques.",
+   "place": "Teherán, Irán",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1798586689000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Zelenski advierte que Rusia planea ataque con misiles de Año Nuevo",
+   "summary": "El presidente ucraniano advirtió que Moscú tiene unos 70 misiles listos para un posible ataque masivo antes de una tregua, instando a los residentes a asegurar suministros de agua.",
+   "place": "Kiev, Ucrania",
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "NhbXBhaWduPXJzcw",
    "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
@@ -14,6 +94,22 @@
    "lat": 40.7128,
    "lon": -74.006,
    "affected": 4,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1798580398000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Simpatizantes de Hezbolá bloquean carreteras en Beirut",
+   "summary": "Simpatizantes de Hezbolá bloquearon calles en Beirut con neumáticos incendiados en protesta por la presión para disarmar al grupo, mientras soldados con equipos antidisturbios fueron desplegados.",
+   "place": "Beirut, Líbano",
+   "lat": 33.8938,
+   "lon": 35.5018,
+   "affected": null,
    "loss": null,
    "ai": null
   },
@@ -144,22 +240,6 @@
    "affected": null,
    "loss": null,
    "ai": "La empresa está implicada en el contrabando ilegal de semiconductores avanzados fabricados por Nvidia."
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1798416000000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Irán derriba dron estadounidense y petroleros sufren explosiones en el Estrecho de Hormuz",
-   "summary": "Irán derribó un dron de EE.UU. y dos petroleros sufrieron daños tras golpear minas, intensificando la tensión en la región.",
-   "place": "Estrecho de Hormuz, Irán",
-   "lat": 26.5667,
-   "lon": 56.25,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -180,10 +260,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Washington D.C., Estados Unidos",
-    "lat": 38.8951,
-    "lon": -77.0364,
-    "t": 1798444153987
+    "place": "South Florida, Estados Unidos",
+    "lat": 26.7153,
+    "lon": -80.0534,
+    "t": 1798600637694
    }
   },
   {
@@ -248,10 +328,10 @@
    },
    "live": null,
    "news": {
-    "place": "Sudamérica",
-    "lat": -15.7975,
-    "lon": -47.8919,
-    "t": 1795174857954
+    "place": "Ciudad del Vaticano, Vaticano",
+    "lat": 41.9029,
+    "lon": 12.4534,
+    "t": 1798600637694
    }
   },
   {
