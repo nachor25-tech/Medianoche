@@ -1,5 +1,5 @@
 {
- "updated": 1798628831384,
+ "updated": 1798655248204,
  "events": [
   {
    "id": "Y19zb3VyY2U9cnNz",
@@ -238,22 +238,6 @@
    "lat": 13.4967,
    "lon": 25.352,
    "affected": 69,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Y19zb3VyY2U9cnNz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1798479438000,
-   "cat": "Infraestructura",
-   "sev": 3,
-   "title": "Colapso de edificio en demolición cae sobre autopista en Estambul",
-   "summary": "Un edificio de 11 pisos colapsó sobre una autopista en Estambul mientras era sometido a una demolición controlada, afectando el tránsito y la seguridad vial.",
-   "place": "Estambul, Turquía",
-   "lat": 41.0082,
-   "lon": 28.9784,
-   "affected": null,
    "loss": null,
    "ai": null
   }
