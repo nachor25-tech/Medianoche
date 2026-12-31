@@ -1,6 +1,86 @@
 {
- "updated": 1798723777029,
+ "updated": 1798749586739,
  "events": [
+  {
+   "id": "NhbXBhaWduPXJzcw",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "t": 1798748131000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Adolescente muere por ataque de dron ruso en Járkov pese a tregua",
+   "summary": "Un dron ruso mató a un adolescente en Járkov en el primer día de una tregua de 48 horas, mientras Rusia y Ucrania realizaron un intercambio de prisioneros.",
+   "place": "Járkov, Ucrania",
+   "lat": 49.9935,
+   "lon": 36.2304,
+   "affected": 1,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1798743920000,
+   "cat": "Infraestructura",
+   "sev": 2,
+   "title": "EE.UU. aprueba segundo proyecto de centros de datos espaciales",
+   "summary": "El regulador estadounidense aprobó el plan de Starcloud para desplegar 88.000 satélites orbitales como centros de datos en órbita baja terrestre.",
+   "place": "Washington D.C., Estados Unidos",
+   "lat": 38.9072,
+   "lon": -77.0369,
+   "affected": null,
+   "loss": null,
+   "ai": "El proyecto utiliza constelaciones de satélites en órbita terrestre baja para operar centros de datos de inteligencia artificial en el espacio."
+  },
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1798740995000,
+   "cat": "Geopolítica",
+   "sev": 3,
+   "title": "Cuba despliega vehículo militar en La Habana tras ataque de EE.UU.",
+   "summary": "Autoridades cubanas desplegaron soldados y un vehículo blindado en la Plaza de la Revolución de La Habana tras un ataque estadounidense a un astillero naval.",
+   "place": "La Habana, Cuba",
+   "lat": 23.1136,
+   "lon": -82.3666,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "jX3NvdXJjZT1yc3M",
+   "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1798736332000,
+   "cat": "Finanzas",
+   "sev": 3,
+   "title": "Expresidente de Panamá condenado a 10 años por lavado de dinero",
+   "summary": "Ricardo Martinelli fue condenado por aceptar sobornos de la constructora brasileña Odebrecht durante su mandato presidencial.",
+   "place": "Ciudad de Panamá, Panamá",
+   "lat": 8.9824,
+   "lon": -79.5199,
+   "affected": null,
+   "loss": null,
+   "ai": null
+  },
+  {
+   "id": "Nfc291cmNlPXJzcw",
+   "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1798733131000,
+   "cat": "Geopolítica",
+   "sev": 4,
+   "title": "Rusia y Ucrania intercambian 700 prisioneros en medio de acusaciones",
+   "summary": "Ambos países completaron un intercambio masivo de prisioneros de guerra mientras se acusan mutuamente de violaciones a la tregua en el frente.",
+   "place": "Moscú, Rusia",
+   "lat": 55.7558,
+   "lon": 37.6173,
+   "affected": 700,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "cy1jcmFzaC5odG1s",
    "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
@@ -464,38 +544,6 @@
    "affected": 1,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1798570107000,
-   "cat": "Transporte",
-   "sev": 3,
-   "title": "EE.UU. expande investigación sobre manijas de puertas de Tesla",
-   "summary": "Una agencia estadounidense investiga los modelos de Tesla con manijas de puertas electrónicas, afectando a casi 3,7 millones de vehículos en el país.",
-   "place": "Washington D.C., Estados Unidos",
-   "lat": 38.8951,
-   "lon": -77.0364,
-   "affected": 3700000,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1798569810000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Al menos 69 muertos en prisión administrada por las RSF en Sudán",
-   "summary": "La Red de Médicos de Sudán advierte sobre la muerte de al menos 69 personas en una semana debido a enfermedades en una cárcel superpoblada en Darfur.",
-   "place": "Darfur, Sudán",
-   "lat": 13.4967,
-   "lon": 25.352,
-   "affected": 69,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -635,10 +683,10 @@
    },
    "live": null,
    "news": {
-    "place": "Miami, Estados Unidos",
-    "lat": 25.7617,
-    "lon": -80.1918,
-    "t": 1797391475237
+    "place": "Berlín, Alemania",
+    "lat": 52.52,
+    "lon": 13.405,
+    "t": 1798749586739
    }
   },
   {
