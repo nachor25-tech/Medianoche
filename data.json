@@ -1,6 +1,22 @@
 {
- "updated": 1798885499872,
+ "updated": 1798909196772,
  "events": [
+  {
+   "id": "Y19zb3VyY2U9cnNz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/deadly-strikes-hit-iraq-amid-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "t": 1798904439000,
+   "cat": "Geopolítica",
+   "sev": 5,
+   "title": "Ataques en 10 provincias de Irak dejan al menos 42 muertos",
+   "summary": "Nuevos ataques en el marco del conflicto entre EE. UU., Israel e Irán impactaron posiciones y zonas civiles en Irak, dejando al menos 42 muertos y 165 heridos.",
+   "place": "Bagdad, Irak",
+   "lat": 33.3128,
+   "lon": 44.3615,
+   "affected": 207,
+   "loss": null,
+   "ai": null
+  },
   {
    "id": "Y19zb3VyY2U9cnNz",
    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
@@ -320,86 +336,6 @@
    "affected": null,
    "loss": null,
    "ai": null
-  },
-  {
-   "id": "jX3NvdXJjZT1yc3M",
-   "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1798736332000,
-   "cat": "Finanzas",
-   "sev": 3,
-   "title": "Expresidente de Panamá condenado a 10 años por lavado de dinero",
-   "summary": "Ricardo Martinelli fue condenado por aceptar sobornos de la constructora brasileña Odebrecht durante su mandato presidencial.",
-   "place": "Ciudad de Panamá, Panamá",
-   "lat": 8.9824,
-   "lon": -79.5199,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1798733131000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Rusia y Ucrania intercambian 700 prisioneros en medio de acusaciones",
-   "summary": "Ambos países completaron un intercambio masivo de prisioneros de guerra mientras se acusan mutuamente de violaciones a la tregua en el frente.",
-   "place": "Moscú, Rusia",
-   "lat": 55.7558,
-   "lon": 37.6173,
-   "affected": 700,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "cy1jcmFzaC5odG1s",
-   "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
-   "source": "NYT",
-   "t": 1798722022000,
-   "cat": "Transporte",
-   "sev": 4,
-   "title": "Accidente de autobús turístico en Turquía deja al menos 23 muertos",
-   "summary": "Un autobús de pasajeros rompió las barreras de contención en condiciones de hielo y cayó por un desfiladero nevado, afectando a los viajeros que se dirigían a Georgia.",
-   "place": "Turquía",
-   "lat": 39.9334,
-   "lon": 32.8597,
-   "affected": 48,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "Nfc291cmNlPXJzcw",
-   "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
-   "source": "Al Jazeera",
-   "t": 1798721981000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Ataque hutí en Taiz, Yemen, deja dos muertos y decenas de heridos",
-   "summary": "Un ataque atribuido a los hutíes impactó zonas residenciales en la asediada ciudad de Taiz, causando la muerte de dos personas y heridas a otras 47.",
-   "place": "Taiz, Yemen",
-   "lat": 13.5795,
-   "lon": 44.0211,
-   "affected": 49,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "rYXNobWlyLmh0bWw",
-   "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
-   "source": "NYT",
-   "t": 1798721230000,
-   "cat": "Desastre",
-   "sev": 4,
-   "title": "Avalancha mortal sepulta una aldea en Cachemira",
-   "summary": "Una masiva avalancha golpeó una comunidad remota en el Himalaya, matando al menos a 34 personas y dejando a decenas atrapadas.",
-   "place": "Cachemira",
-   "lat": 34.1526,
-   "lon": 74.5724,
-   "affected": null,
-   "loss": null,
-   "ai": null
   }
  ],
  "leaders": [
@@ -420,10 +356,10 @@
     "callsign": ""
    },
    "news": {
-    "place": "Washington D.C., Estados Unidos",
-    "lat": 38.8951,
-    "lon": -77.0364,
-    "t": 1798674946815
+    "place": "Mar-a-Lago, Estados Unidos",
+    "lat": 26.6762,
+    "lon": -80.0442,
+    "t": 1798909196772
    }
   },
   {
