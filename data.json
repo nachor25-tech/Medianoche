@@ -1,5 +1,5 @@
 {
- "updated": 1798859353559,
+ "updated": 1798885499872,
  "events": [
   {
    "id": "Y19zb3VyY2U9cnNz",
@@ -397,38 +397,6 @@
    "place": "Cachemira",
    "lat": 34.1526,
    "lon": 74.5724,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "cmFuLXdhci5odG1s",
-   "url": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
-   "source": "NYT",
-   "t": 1798693281000,
-   "cat": "Geopolítica",
-   "sev": 5,
-   "title": "Ataque israelí y estadounidense mata al líder supremo iraní",
-   "summary": "Un ataque conjunto mató al ayatolá Alí Jamenei y altos funcionarios militares, desencadenando planes de emergencia del régimen.",
-   "place": "Teherán, Irán",
-   "lat": 35.6892,
-   "lon": 51.389,
-   "affected": null,
-   "loss": null,
-   "ai": null
-  },
-  {
-   "id": "NhbXBhaWduPXJzcw",
-   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "t": 1798689825000,
-   "cat": "Geopolítica",
-   "sev": 4,
-   "title": "Camarógrafo de Al Jazeera muere en ataque con dron en Sudán",
-   "summary": "Al-Tayeb Hassan murió en un ataque con dron contra un hotel en la ciudad de Gedaref en medio de explosiones.",
-   "place": "Gedaref, Sudán",
-   "lat": 14.0333,
-   "lon": 35.3833,
    "affected": null,
    "loss": null,
    "ai": null
